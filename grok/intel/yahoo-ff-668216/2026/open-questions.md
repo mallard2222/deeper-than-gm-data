@@ -306,3 +306,15 @@
   - Yahoo lineup and live W12 score; W12 opponent verification; FAAB; did W12 waivers process anything; Emmett Johnson ownership.
   - Yahoo re-auth (17 straight failures).
   - Trade-deadline hour (Sat 11/28) and keeper rules (still unknown).
+
+## 2026-11-28 (daily — partial, Yahoo 302 login, 18th consecutive on record)
+- Closed:
+  - McMillan Sat designation (none) → W/T call = McMillan.
+  - Marks formal clearance (A. Wilson report).
+  - Trade-deadline date reconfirmed from stored settings (Nov 28); hour still unknown, assumed closed.
+- Open:
+  - Sun inactives (Henry/Marks/Warren ~10:30 AM CT; CMC/WAS ~1:55 PM; Judkins/Mendoza/Gay/Bowers ~5:50 PM; McMillan Mon ~5:45 PM).
+  - Actual Yahoo lineup and live W12 score; W12 opponent verification; FAAB; W12 waiver outcome; Emmett Johnson/Kaleb ownership.
+  - Yahoo re-auth (18 straight failures).
+  - Keeper rules (still unknown).
+  - Jacobs (12/6) and Walker (12/3) status for W13 waivers.

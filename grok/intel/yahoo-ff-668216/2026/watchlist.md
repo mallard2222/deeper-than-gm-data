@@ -357,3 +357,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **RESOLVED — DEN@PIT Final (PIT 27–5):** Nix 169/0/2 INT, 3 sacks (benched).
 - **CLEAR:** Mendoza, Gay, Judkins (Sanders Q hip), Warren (absence-based); WAS DEF vs J. Johnson (Beck out).
 - **League:** Herbert OUT (Uiagalelei starts); Tuten OUT (JAX); Walker Grade-2 groin (Thu 12/3 unconfirmed); Loveland week-to-week; Rodgers FA. Trade end Sat 11/28 (hour unknown). W13 waivers ~Wed 12/2.
+
+## 2026-11-28 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 18th consecutive; public sources OK)
+- **RESOLVED — McMillan:** no designation for MNF (official CAR/TB, LP Fri/Sat). Keep at W/T; Warren bench. Inactives Mon ~5:45 PM CT.
+- **RESOLVED — Marks clearance:** cleared protocol (A. Wilson 11/27). Committee with Montgomery; volume dip expected (analysis).
+- **NEW — Judkins:** R. Sanders activated (no designation), McLaughlin waived; RB3 (analysis). W/R lean Judkins over Marks (inference). CLE SNF rain ~100%, 48F.
+- **WATCH — Mendoza/Gay:** Bowers Q (LV), SNF rain. Inactives ~5:50 PM CT.
+- **CLEAR:** Henry, CMC (SF wind 17-18 mph, rain likely), Warren, WAS DEF (indoor). No RB moves BAL/HOU/SF.
+- **League:** Tua released (ATL); A.J. Brown IR ≥4 games; Nacua not expected back (Pelissero); Loveland avoids IR; Rodgers no suitors; Iosivas activated. Trade end date Nov 28 (hour unknown) — assumed closed.
+- Inactive timing correction: 90 min before kickoff (noon games ~10:30 AM CT).

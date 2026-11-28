@@ -1,0 +1,172 @@
+{
+ "run": "deeper-than-daily-intelligence-report",
+ "league": "yahoo-ff-668216",
+ "team_id": 8,
+ "run_started_ct": "2026-11-28T16:54-06:00",
+ "nfl_week_note": "NFL Week 12; Sunday slate 11/29 noon CT; SEA@SF/WSH@ARI 3:25 PM CT; LV@CLE SNF 7:20 PM CT; CAR@TB Mon 7:15 PM CT",
+ "collection_status": "partial_failure",
+ "yahoo_access": {
+  "cookie_jar_curl": "failed_302_login",
+  "jars_tried": [
+   "seed-built (seed mtime 2026-11-28 16:55 CT)"
+  ],
+  "retrieved_ct": "2026-11-28T16:55:24-06:00",
+  "attempts": 1,
+  "login_attempted": false,
+  "consecutive_failures_on_record": 18
+ },
+ "public_sources": "ok (official CAR/TB, CLE, HOU, BAL, SF club sites; insiders via X API; NWS hourly; ESPN feed secondary)",
+ "collection_window_ct": "2026-11-28T16:55-06:00/2026-11-28T17:05-06:00",
+ "previous_daily_ct": "2026-11-27T16:58-06:00",
+ "previous_daily_commit": "48f8456",
+ "deduped_against": "daily 2026-11-27 (48f8456)",
+ "yahoo_transactions_made": false,
+ "w12_opponent": "FFAmuseBouche (inferred, not Yahoo-verified)",
+ "stale_yahoo_fields": {
+  "lineup_roster": "2026-11-15T11:27-06:00",
+  "faab": "34 (unverified since 2026-11-14)",
+  "ownership": "unknown",
+  "pending_claims": "unknown (none submitted on record)",
+  "w12_live_score": "unknown",
+  "trade_offers": "unknown"
+ },
+ "changes": [
+  {
+   "id": "2026-11-28-mcmillan-cleared",
+   "type": "fact (official)",
+   "confidence": "high",
+   "players": [
+    "Tetairoa McMillan",
+    "Tyler Warren"
+   ],
+   "owner": "Vaqueros W/T",
+   "source": "https://www.panthers.com/news/week-12-saturday-injury-report-two-ruled-out-for-bucs-game-tetairoa-mcmillan-cleared",
+   "recommended_response": "prepare: keep McMillan at W/T; Warren bench; MNF inactive risk has no fallback",
+   "decision_deadline_ct": "2026-11-29T12:00-06:00"
+  },
+  {
+   "id": "2026-11-28-marks-cleared-committee",
+   "type": "report (Aaron Wilson) + analysis",
+   "confidence": "high status / moderate role",
+   "players": [
+    "Woody Marks",
+    "David Montgomery"
+   ],
+   "owner": "Vaqueros W/R",
+   "source": "https://www.fantasypros.com/nfl/news/622928/woody-marks-clears-concussion-protocol-will-play-sunday.php",
+   "recommended_response": "prepare: W/R lean Judkins over Marks (inference, Andrew's call)",
+   "decision_deadline_ct": "2026-11-29T12:00-06:00"
+  },
+  {
+   "id": "2026-11-28-raheim-sanders-activated",
+   "type": "fact (official) + analysis",
+   "confidence": "high / moderate",
+   "players": [
+    "Raheim Sanders",
+    "Quinshon Judkins",
+    "Dylan Sampson"
+   ],
+   "owner": "Judkins Vaqueros BN",
+   "source": "https://www.clevelandbrowns.com/news/browns-activate-rb-raheim-sanders",
+   "recommended_response": "monitor: minor RB3 dilution",
+   "decision_deadline_ct": "2026-11-29T19:20-06:00"
+  },
+  {
+   "id": "2026-11-28-weather",
+   "type": "fact (NWS forecast)",
+   "confidence": "moderate",
+   "players": [
+    "Fernando Mendoza",
+    "Matt Gay",
+    "Quinshon Judkins",
+    "Christian McCaffrey"
+   ],
+   "owner": "Vaqueros",
+   "source": "https://api.weather.gov/gridpoints/CLE/83,65/forecast/hourly",
+   "recommended_response": "monitor: CLE rain ~100% 48F 9mph; SF rain ~60% 17-18mph; TB benign",
+   "decision_deadline_ct": "2026-11-29T12:00-06:00"
+  },
+  {
+   "id": "2026-11-28-bowers-q",
+   "type": "fact (insiders)",
+   "confidence": "high",
+   "players": [
+    "Brock Bowers",
+    "Fernando Mendoza"
+   ],
+   "owner": "Mendoza Vaqueros QB2; Bowers unknown",
+   "source": "https://x.com/AdamSchefter/status/2126787722937249803",
+   "recommended_response": "monitor SNF inactives ~5:50 PM CT",
+   "decision_deadline_ct": "2026-11-29T17:50-06:00"
+  },
+  {
+   "id": "2026-11-28-trade-end",
+   "type": "fact (stored Yahoo settings 11/14)",
+   "confidence": "moderate",
+   "players": [],
+   "owner": "league",
+   "source": "grok/daily/yahoo-ff-668216/2026/league-settings.txt",
+   "recommended_response": "no action (no roster view); exact cutoff hour unknown",
+   "decision_deadline_ct": "2026-11-28"
+  },
+  {
+   "id": "2026-11-28-tua-released",
+   "type": "fact (insiders, official)",
+   "confidence": "high",
+   "players": [
+    "Tua Tagovailoa"
+   ],
+   "owner": "NFL FA",
+   "source": "https://x.com/AdamSchefter/status/2126796644700016754",
+   "recommended_response": "no action",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-28-ajbrown-ir",
+   "type": "fact (insiders)",
+   "confidence": "high",
+   "players": [
+    "A.J. Brown"
+   ],
+   "owner": "unknown",
+   "source": "https://x.com/AdamSchefter/status/2126784248623312933",
+   "recommended_response": "monitor",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-28-nacua",
+   "type": "report (Pelissero)",
+   "confidence": "moderate",
+   "players": [
+    "Puka Nacua"
+   ],
+   "owner": "unknown",
+   "source": "https://x.com/TomPelissero/status/2126683095348736296",
+   "recommended_response": "no action",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-28-loveland",
+   "type": "report (Schefter)",
+   "confidence": "moderate",
+   "players": [
+    "Colston Loveland"
+   ],
+   "owner": "unknown",
+   "source": "https://x.com/AdamSchefter/status/2126740536380018864",
+   "recommended_response": "no action",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-28-yahoo-auth",
+   "type": "fact (collection)",
+   "confidence": "high",
+   "players": [],
+   "owner": "-",
+   "source": "local",
+   "recommended_response": "act: Andrew re-auth Yahoo in box browser",
+   "decision_deadline_ct": "2026-11-29T10:30-06:00"
+  }
+ ],
+ "quarantine": "grok/intel/yahoo-ff-668216/2026/quarantine/2026-11-28-daily-unvalidated.md"
+}
