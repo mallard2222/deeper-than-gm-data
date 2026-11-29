@@ -4,3 +4,4 @@
 - **2026-11-26 daily:** CAR Thursday report is an ESTIMATE (team off): McMillan projected DNP (foot) per Kaye/@PanthersMagpie; ESPN feed Questionable. First real report Fri. Warren W/T hedge; decide by Sun 12:00 PM CT (MNF game).
 - **2026-11-27 daily:** First real CAR report: LIMITED Fri (panthers.com 2:52 PM CT; Thu DNP was a projection). Suited up after team stretch (Person). Sat is last report; MNF 7:15 PM CT @TB. Warren hedge decision by Sun 12:00 PM CT.
 - **2026-11-28 daily:** **No injury designation** for MNF @TB (panthers.com Sat report; Bucs official table DNP est/LP/LP). Keep at W/T; Warren bench. Inactives ~5:45 PM CT Mon (no fallback after Sun). TB weather benign (NWS).
+- **2026-11-29 daily:** No new news; still no designation for MNF @TB. TB weather benign (66-67F, 3 mph, <=10% PoP). Inactives Mon ~5:45 PM CT; no fallback (all bench WR/TE already played).

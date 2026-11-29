@@ -10,3 +10,4 @@
 - **2026-11-26 daily:** Thu: FULL (rest, not injury) per Niners Wire/Maiocco; Wed DNP rest. Purdy DNP again (ankle); Mac Jones would start if out. Watch Fri SF report; Sun 3:25 PM CT.
 - **2026-11-27 daily:** FP Fri (rest). Purdy OUT (ankle); Mac Jones starts vs SEA (Schefter 4:21 PM CT). Sun 3:25 PM CT. Purdy W13 'optimistic'.
 - **2026-11-28 daily:** No change; not on SF report. Levi's forecast rain likely (~60%), SSE 17-18 mph (NWS). Mac Jones starts. Start; inactives ~1:55 PM CT.
+- **2026-11-29 daily:** In progress at collection: 6-34 rush, 3-11 rec at halftime (SEA 17-3; Mac Jones 6/14 36). No injury. Purdy likely back W13 @NYG (Schefter report) — ROS positive.

@@ -1,0 +1,9 @@
+# Yahoo access attempt — daily 2026-11-29 (single attempt, per instructions)
+Retrieved: 2026-11-29 15:01:31 PST = 5:01:31 PM CST (box clock America/Los_Angeles; CT = +2h)
+Target: https://football.fantasysports.yahoo.com/f1/668216/8 (team 8 page), curl, browser UA, no redirect following, no login attempted.
+Jar: Netscape jar built from /home/box/agent-data/chrome-cookie-seed.json (seed mtime 2026-11-29 8:34 AM CT; 57 yahoo-domain cookies; values not printed or stored; temp jar 0600 in /tmp, deleted immediately after the request).
+Result: HTTP 302 -> https://login.yahoo.com/config/login?noprompt=1&.src=Fantasy... (sign-in). FAILED (session signed out).
+No retry, no login, no circumvention. One request total.
+Consecutive Yahoo auth failures on record: 19th.
+Last successful Yahoo pulls: roster/lineup 2026-11-15 ~11:27 AM CT; full league pull 2026-11-14 ~5:05-5:31 PM CT.
+Not collected (UNKNOWN, NOT zero): rosters/ownership, actual W12 lineup (incl. W/R choice Judkins vs Marks), live W12 score, FAAB, pending claims, waiver order, W12 opponent verification, FA pool, transactions, trade offers/status.

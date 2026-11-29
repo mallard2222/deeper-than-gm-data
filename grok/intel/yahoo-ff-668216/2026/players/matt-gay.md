@@ -14,3 +14,4 @@
 - **2026-11-26 daily:** Not listed on Raiders report (Thu); no designation. LV @ CLE SNF; Bowers LP.
 - **2026-11-27 daily:** Not listed on Raiders Fri report (raiders.com 1:45 PM CT). LV@CLE SNF.
 - **2026-11-28 daily:** No designation. CLE SNF forecast light rain ~100% PoP, 48F, S 9 mph (NWS) — mild kicking negative. Bowers Q (Schefter 3:18 PM CT).
+- **2026-11-29 daily:** SNF @CLE: rain 98-99%, 45-46F, SE/S 8-9 mph (NWS 2:01 PM CT; rain observed 4:40 PM CT) — mild kicking negative. No designation. No alternative K known (Yahoo down). KC switched to Justin Tucker over Butker (league K market).

@@ -12,3 +12,4 @@
 - **2026-11-25 daily:** **Not listed** on the Colts' Wed practice report (colts.com, retrieved ~5:04 PM CT). TEs Mallory (hamstring) and Ogletree (knee) DNP. W12 vs NYG Sun 12:00 PM CT (dome). Inference: if LaPorta starts at TE Thu, Warren becomes the **W/T hedge for McMillan** (MNF foot) and can be decided Sunday morning.
 - **2026-11-27 daily:** No designation vs NYG (absence from Colts ruled-out/questionable list, colts.com 1:24 PM CT). W/T hedge vs McMillan; Sun noon CT.
 - **2026-11-28 daily:** McMillan cleared (no designation) → Warren is bench under the stated rule unless Andrew prefers the noon hedge. Indoor vs NYG.
+- **2026-11-29 daily:** 6-63 on 9 tgt (~9.3 computed) with Anthony Richardson starting at QB. Bench under 11/28 rule unless Andrew hedged (unknown).

@@ -30,3 +30,4 @@
 - **2026-11-26 daily:** Thu BAL report: **FULL participant** (Hensley 4:42 PM CT; Zrebiec 3:35 PM CT 'on way out of protocol'); ESPN feed Questionable. Formal clearance not reported; Fri status is the gate. Start Sun 12:00 PM CT @HOU; Judkins fallback.
 - **2026-11-27 daily:** CLEARED — no game designation for Sun noon CT @HOU (official Texans/Ravens table LP/FP/FP; Caplan via RotoWire 2:49 PM CT; A. Wilson 3:06 PM CT 'clearing protocol'). Judkins fallback not needed.
 - **2026-11-28 daily:** No change. BAL Sat moves non-RB (Larvadain, Vannett signed; Jenkins, Olajiga elevated). Start @HOU (indoor); inactives ~10:30 AM CT.
+- **2026-11-29 daily:** Played, no injury: 20-83 rush, 1-3 rec on 3 tgt (~9.1 half-PPR, computed from ESPN box). HOU won 26-23 OT. Justice Hill 8-41-1.

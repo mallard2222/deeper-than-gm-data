@@ -1,0 +1,23 @@
+# ESPN public JSON (site.api.espn.com scoreboard + summary) — secondary source. Retrieved 2026-11-29 ~5:02-5:04 PM CT.
+# ESPN scoreboard reports week.number = 12 (regular season). Live-game lines are snapshots (feed lag observed: SEA@SF still "Halftime" at 5:04 PM CT).
+# Pts = computed by Grok from box score with league half-PPR (0.5/rec) and assumed standard Yahoo yardage/TD values; NOT Yahoo-sourced.
+
+BAL@HOU  Final/OT  HOU 26-23 (Fairbairn 57-yd OT FG)
+  Henry (VAQ RB): 20-83-0 rush, 1-3 rec on 3 tgt -> ~9.1 pts. No injury noted in play-by-play.
+  Marks (VAQ W/R candidate): 7-13-0 rush, 4-35 rec on 7 tgt -> ~6.8 pts.
+  Montgomery (HOU): 13-35-0 rush, 2-14 rec on 3 tgt.  (Committee: Montgomery early-down lead, Marks pass-down; 20 RB carries total)
+  Collins (VAQ WR): 6-102-0 on 8 tgt -> ~13.2 pts.  (Stroud 26/42 346 2 TD, sacked 8x)
+  BAL: Brissett 13/27 251 1 TD; Flowers 5-110-1 (75-yd TD). Bateman stinger/concussion eval (Schefter).
+  HOU in-game: Will Anderson Jr. eye -> OUT, hospital eval; Ed Ingram shoulder Q (returned), Hansen back Q, Rutledge neck OUT.
+NYG@IND  Final  NYG 34-30
+  Warren (VAQ, bench under 11/28 rule unless Andrew hedged): 6-63-0 on 9 tgt -> ~9.3 pts. QB Anthony Richardson started for IND (14/25 198 0 TD 1 INT).
+  J. Taylor 21-133-2 rush, 3-46 rec.
+SEA@SF  in progress (snapshot "Halftime", SEA 17-3)
+  McCaffrey (VAQ RB): 6-34 rush, 3-11 rec on 3 tgt at half (~5.0 pts so far). Mac Jones 6/14 36. No CMC injury entry.
+  Charbonnet shoulder Q-to-return, then returned (Schefter).
+WSH@ARI  in progress (snapshot 12:44 3Q, 7-7)
+  WAS DEF (VAQ): 3 INT of Josh Johnson so far; 7 pts allowed (ARI TD pass). 0 sacks. Burks (WAS WR) hip, carted, Q to return.
+JAX 37 TEN 20 Final: Chris Rodriguez Jr. 12-38-3 TD (Tuten OUT).
+NE@LAC in progress (3Q NE 28-7): Stevenson 14-92-2 + 3-28-1; Hampton 14-89-1; Uiagalelei 3 fumbles (2 lost).
+LV@CLE SNF 7:20 PM CT (not started). ESPN injuries list: Bowers Q (ankle; updated 11/29 9:58 AM CT), D. Boston Q (quad; added 11/29 8:07 AM CT), Luter OUT. ESPN weather: 50F, 66% precip, gust 16.
+CAR@TB MNF Mon 7:15 PM CT: no McMillan entry on ESPN injury list; TB Winfield OUT, Tez Johnson Q (illness), Morrison IR.

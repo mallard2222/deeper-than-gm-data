@@ -318,3 +318,16 @@
   - Yahoo re-auth (18 straight failures).
   - Keeper rules (still unknown).
   - Jacobs (12/6) and Walker (12/3) status for W13 waivers.
+
+## 2026-11-29 (daily — partial, Yahoo 302 login, 19th consecutive on record)
+- Closed:
+  - Noon inactives/participation: Henry, Marks, Warren, Collins all active and played; no injuries.
+  - CMC and WAS DEF active (playing).
+  - McMillan: no new news Sunday (status stands).
+- Open:
+  - SNF inactives ~5:50 PM CT (Bowers, Boston; Judkins/Mendoza/Gay).
+  - Which player actually occupies W/R (Judkins vs Marks) and the live W12 score — Yahoo needed.
+  - McMillan Mon inactive (~5:45 PM CT).
+  - W13 waiver deadline/time, FAAB, ownership of Kaleb / E. Johnson / C. Rodriguez Jr. / Tucker.
+  - Yahoo re-auth (19 straight failures).
+  - Keeper rules (still unknown).

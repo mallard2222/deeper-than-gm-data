@@ -366,3 +366,10 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **CLEAR:** Henry, CMC (SF wind 17-18 mph, rain likely), Warren, WAS DEF (indoor). No RB moves BAL/HOU/SF.
 - **League:** Tua released (ATL); A.J. Brown IR ≥4 games; Nacua not expected back (Pelissero); Loveland avoids IR; Rodgers no suitors; Iosivas activated. Trade end date Nov 28 (hour unknown) — assumed closed.
 - Inactive timing correction: 90 min before kickoff (noon games ~10:30 AM CT).
+
+## 2026-11-29 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 19th consecutive; public sources OK)
+- **RESOLVED — Noon games (box score, secondary):** Henry 20-83 + 1-3 (~9.1); Collins 6-102 (~13.2); Marks 7-13 + 4-35 on 7 tgt (~6.8; Montgomery 13-35 early-down lead); Warren 6-63 on 9 tgt (~9.3, A. Richardson started). No in-game injuries to Vaqueros.
+- **LIVE — CMC** 6-34 + 3-11 at half, SF trails 17-3 (snapshot). **WAS DEF** 3 INT, 7 allowed (3Q snapshot).
+- **WATCH — SNF (Judkins/Mendoza/Gay):** Bowers trending OUT (Rapoport "unlikely", Schefter "guess no-go"; official Q); CLE WR Boston "long shot". Rain 98–99%, 45–46°F, 8–9 mph. Inactives ~5:50 PM CT. Actual W/R slot (Judkins vs Marks) unknown — Andrew to verify.
+- **WATCH — McMillan (MNF):** no change, no designation; TB benign. Inactives Mon ~5:45 PM CT; no fallback.
+- **League:** Purdy likely back W13 (report); Jacobs likely back next week (report) → Kaleb down; KC K Tucker replaces Butker (HC); C. Rodriguez Jr. 3 TD (JAX, Tuten out); Will Anderson Jr. eye OUT/hospital; Bateman & Strange concussion evals; O. Gordon knee; Burks hip (carted); Bailey MRI; Higgins inactive. W13 waivers ~Wed 12/2.
