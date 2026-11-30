@@ -9,3 +9,4 @@
 - **2026-11-25 daily:** Walker **OUT** for Thu (Chiefs official final report; Schefter 10:51 AM CT: "Emmett Johnson will start … third straight game"). E. Johnson W12 value is back up (NWS: rain, NE ~15 mph, gusts to ~36 Thu night). Still trade-only (Good Strongs last-known; ownership disputed).
 - **2026-11-26 daily:** Walker OUT again for KC@BUF (Thu 7:20 PM CT); E. Johnson starts. Rain/wind per NWS. Ownership still disputed/unknown (last-known Good Strongs).
 - **2026-11-27 daily:** KC@BUF: 17-72-1 rushing, 4-24 receiving (ESPN box). Walker Grade-2 groin, Thu 12/3 return unconfirmed (aggregator). Ownership still disputed/unknown; aggregator says unrostered in many leagues (not league-specific).
+- **2026-11-30 daily:** Walker FULL on KC's Monday practice report (Schefter 3:48 PM CT) → E. Johnson back to backup (inference). Ownership last-known Good Strongs.

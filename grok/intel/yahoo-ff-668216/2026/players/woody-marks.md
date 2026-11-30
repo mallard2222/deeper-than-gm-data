@@ -18,3 +18,4 @@
 - **2026-11-27 daily:** Official Texans table FP Wed/Thu/Fri, no game designation (2:42 PM CT). Formal protocol clearance not stated (inferred). W/R candidate vs Judkins; Sun noon CT.
 - **2026-11-28 daily:** Protocol clearance confirmed by Aaron Wilson (KPRC2, 11/27 ~1:32 PM CT, via FantasyPros). Returns to committee with Montgomery (26 car W11); analysts expect volume dip. W/R lean Judkins (inference); Marks lock Sun 12:00 PM CT. Indoor (NRG).
 - **2026-11-29 daily:** 7-13 rush, 4-35 rec on 7 tgt (~6.8 computed). Montgomery 13-35 + 2-14 — committee confirmed (Marks pass-down). Whether he was in W/R is unknown (Yahoo down). ROS: low-end flex while Montgomery healthy (inference).
+- **2026-11-30 daily:** No news. W13 @PIT SNF Sun 7:20 PM CT — RB2/W-R candidate with Henry on bye (committee with Montgomery).

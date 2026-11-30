@@ -1,0 +1,2 @@
+# Matthew Golden (GB WR) — Vaqueros WR (last-known)
+- **2026-11-30 daily:** Hurt ankle on GB's final offensive possession Wed 11/25 @LAR. HC LaFleur Mon: "I'm not concerned about it." (Rob Demovsky X 3:18 PM CT https://x.com/RobDemovsky/status/2127512572555358464; Packers Wire 3:43 PM CT). First GB injury report Wed 12/2. Christian Watson still in concussion protocol. W13 @NO Sun noon CT (dome). Start unless Wed–Fri report changes.

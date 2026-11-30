@@ -5,3 +5,5 @@
 - **2026-11-27 daily:** First real CAR report: LIMITED Fri (panthers.com 2:52 PM CT; Thu DNP was a projection). Suited up after team stretch (Person). Sat is last report; MNF 7:15 PM CT @TB. Warren hedge decision by Sun 12:00 PM CT.
 - **2026-11-28 daily:** **No injury designation** for MNF @TB (panthers.com Sat report; Bucs official table DNP est/LP/LP). Keep at W/T; Warren bench. Inactives ~5:45 PM CT Mon (no fallback after Sun). TB weather benign (NWS).
 - **2026-11-29 daily:** No new news; still no designation for MNF @TB. TB weather benign (66-67F, 3 mph, <=10% PoP). Inactives Mon ~5:45 PM CT; no fallback (all bench WR/TE already played).
+- **2026-11-30 daily:** No new news Monday; last official = no designation (11/28). MNF @TB 7:15 PM CT; inactives ~5:45 PM CT. ESPN/AccuWeather: 69F, gust 7, 43% precip. CAR RB J. Brooks out (IR).
+- **2026-11-30 daily (5:50 PM CT addendum):** **ACTIVE** — not on official Panthers inactive list (panthers.com, page time "06:48 PM"). TB S Winfield Jr. inactive.

@@ -31,3 +31,4 @@
 - **2026-11-27 daily:** CLEARED — no game designation for Sun noon CT @HOU (official Texans/Ravens table LP/FP/FP; Caplan via RotoWire 2:49 PM CT; A. Wilson 3:06 PM CT 'clearing protocol'). Judkins fallback not needed.
 - **2026-11-28 daily:** No change. BAL Sat moves non-RB (Larvadain, Vannett signed; Jenkins, Olajiga elevated). Start @HOU (indoor); inactives ~10:30 AM CT.
 - **2026-11-29 daily:** Played, no injury: 20-83 rush, 1-3 rec on 3 tgt (~9.1 half-PPR, computed from ESPN box). HOU won 26-23 OT. Justice Hill 8-41-1.
+- **2026-11-30 daily:** **BAL bye W13** (ESPN week-13 teamsOnBye). Bench W13. No new injury news.

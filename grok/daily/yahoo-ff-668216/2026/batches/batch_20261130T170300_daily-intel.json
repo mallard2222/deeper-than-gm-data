@@ -1,0 +1,246 @@
+{
+ "run": "deeper-than-daily-intelligence-report",
+ "league": "yahoo-ff-668216",
+ "team_id": 8,
+ "run_started_ct": "2026-11-30T17:03-06:00",
+ "nfl_week_note": "NFL Week 12 final except CAR@TB MNF 7:15 PM CT; upcoming = NFL/fantasy Week 13 (request said Week 14). W13 byes BAL, IND, LV, NYJ (ESPN).",
+ "collection_status": "partial_failure",
+ "yahoo_access": {
+  "cookie_jar_curl": "failed_302_login",
+  "jars_tried": [
+   "seed-built (seed mtime 2026-11-30 17:03 CT)"
+  ],
+  "retrieved_ct": "2026-11-30T17:04:57-06:00",
+  "attempts": 1,
+  "login_attempted": false,
+  "consecutive_failures_on_record": 20
+ },
+ "public_sources": "ok (ESPN JSON secondary; insiders via X API; colts.com, packers.com, jaguars.com; ESPN, SF Chronicle, PFT, Packers Wire, CBS/RotoWire, NBC, NFL.com)",
+ "collection_window_ct": "2026-11-30T17:04-06:00/2026-11-30T17:50-06:00",
+ "previous_daily_ct": "2026-11-29T17:01-06:00",
+ "previous_daily_commit": "3788c3f",
+ "deduped_against": "daily 2026-11-29 (3788c3f)",
+ "yahoo_transactions_made": false,
+ "w12_opponent": "FFAmuseBouche (inferred, not Yahoo-verified)",
+ "w13_opponent": "Baby Arm (inferred from 7-week rotation, not Yahoo-verified; roster last-known 2026-11-10)",
+ "stale_yahoo_fields": {
+  "lineup_roster": "2026-11-15T11:27-06:00",
+  "w12_wr_slot": "unknown (Judkins vs Marks)",
+  "faab": "34 (unverified since 2026-11-14)",
+  "ownership": "unknown",
+  "pending_claims": "unknown (none submitted on record)",
+  "w12_score": "unknown",
+  "w13_claim_deadline": "unknown (inferred Tue 12/1 night)",
+  "fa_kickers": "unknown",
+  "trade_offers": "unknown"
+ },
+ "changes": [
+  {
+   "id": "2026-11-30-w12-finals",
+   "type": "fact (box score, secondary)",
+   "confidence": "high stats / moderate computed pts",
+   "players": [
+    "Christian McCaffrey",
+    "Washington DEF",
+    "Fernando Mendoza",
+    "Matt Gay",
+    "Quinshon Judkins"
+   ],
+   "owner": "Vaqueros",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+   "recommended_response": "no action",
+   "decision_deadline_ct": null,
+   "stats": {
+    "McCaffrey": "13-55 rush, 5-26-1 rec on 6 tgt (~16.6)",
+    "WAS DEF": "4 INT, 1 sack, 2 FR, 1 fumble-return TD, 17 PA (~23)",
+    "Mendoza": "11/15 174 1 TD 0 INT, 8-10 rush (~12.0)",
+    "Gay": "FG 54/38/43, XP 1 (~13)",
+    "Judkins": "12-42 rush, 2-24 rec (~7.6)"
+   }
+  },
+  {
+   "id": "2026-11-30-bowers-inactive",
+   "type": "fact (official inactives, relayed)",
+   "confidence": "high",
+   "players": [
+    "Brock Bowers",
+    "Fernando Mendoza"
+   ],
+   "owner": "Mendoza Vaqueros (indirect)",
+   "source": "https://x.com/RapSheet/status/2127189184096166255",
+   "recommended_response": "none (resolved)",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-30-mcmillan-mnf",
+   "type": "fact (official inactives)",
+   "confidence": "high",
+   "players": [
+    "Tetairoa McMillan"
+   ],
+   "owner": "Vaqueros W/T",
+   "source": "https://www.panthers.com/news/week-12-inactives-at-tampa-bay-two-defensive-starters-out-against-bucs",
+   "recommended_response": "none — McMillan ACTIVE (not on CAR inactive list ~5:48 PM CT)",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-30-w13-byes",
+   "type": "fact (schedule feed)",
+   "confidence": "high",
+   "players": [
+    "Derrick Henry",
+    "Tyler Warren",
+    "Fernando Mendoza",
+    "Matt Gay"
+   ],
+   "owner": "Vaqueros",
+   "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?week=13&seasontype=2&dates=2026",
+   "recommended_response": "act: K add (drop Wan'Dale Robinson) needs Andrew approval + Yahoo; prepare lineup: QB2 Caleb (lean)/Nix, TE LaPorta, RB2 Judkins/Marks",
+   "decision_deadline_ct": "2026-12-01T23:59-06:00 (claim, inferred) / before chosen K kickoff (FA add); lineup 2026-12-06T12:00-06:00 (KC 2026-12-03T19:15-06:00)"
+  },
+  {
+   "id": "2026-11-30-watson-out-shedeur-qb1",
+   "type": "fact (team + HC)",
+   "confidence": "high fact / low-moderate impact",
+   "players": [
+    "Quinshon Judkins",
+    "Deshaun Watson",
+    "Shedeur Sanders",
+    "Denzel Boston"
+   ],
+   "owner": "Judkins Vaqueros; Boston Baby Arm (last-known)",
+   "source": "https://x.com/TomPelissero/status/2127476573997613101",
+   "recommended_response": "monitor (CLE offense downgrade inference)",
+   "decision_deadline_ct": "2026-12-06T12:00-06:00"
+  },
+  {
+   "id": "2026-11-30-golden-ankle",
+   "type": "fact (HC quote)",
+   "confidence": "moderate-high",
+   "players": [
+    "Matthew Golden"
+   ],
+   "owner": "Vaqueros WR",
+   "source": "https://x.com/RobDemovsky/status/2127512572555358464",
+   "recommended_response": "monitor Wed GB report",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-30-purdy-practice",
+   "type": "fact (HC quote)",
+   "confidence": "moderate",
+   "players": [
+    "Brock Purdy",
+    "Christian McCaffrey"
+   ],
+   "owner": "CMC Vaqueros",
+   "source": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+   "recommended_response": "monitor",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-30-jacobs-w13",
+   "type": "fact (HC quote)",
+   "confidence": "moderate",
+   "players": [
+    "Josh Jacobs",
+    "Kaleb Johnson"
+   ],
+   "owner": "unknown",
+   "source": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/11/30/packers-injury-updates-entering-week-13-watson-golden-jacobs/93024089007/",
+   "recommended_response": "no Kaleb claim / $0-2 max",
+   "decision_deadline_ct": "2026-12-01T23:59-06:00"
+  },
+  {
+   "id": "2026-11-30-walker-fp",
+   "type": "fact (team practice report)",
+   "confidence": "high",
+   "players": [
+    "Kenneth Walker III",
+    "Emmett Johnson"
+   ],
+   "owner": "Baby Arm (W13 opp, last-known); E. Johnson Good Strongs (last-known)",
+   "source": "https://x.com/AdamSchefter/status/2127520152526934062",
+   "recommended_response": "monitor",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-30-j-love-ari",
+   "type": "fact (HC plan via reporter)",
+   "confidence": "moderate",
+   "players": [
+    "Jeremiyah Love"
+   ],
+   "owner": "Baby Arm IR (last-known)",
+   "source": "https://www.cbssports.com/fantasy/football/news/cardinals-jeremiyah-love-may-return-to-practice-thursday/",
+   "recommended_response": "monitor",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-30-k-tucker",
+   "type": "fact (HC 11/29) + framing (secondary, quarantined)",
+   "confidence": "high Thu / low beyond",
+   "players": [
+    "Justin Tucker",
+    "Harrison Butker"
+   ],
+   "owner": "unknown",
+   "source": "https://x.com/AdamSchefter/status/2127098867820966021",
+   "recommended_response": "prepare (one-week K option)",
+   "decision_deadline_ct": "2026-12-03T19:15-06:00"
+  },
+  {
+   "id": "2026-11-30-c-rodriguez",
+   "type": "fact (no timeline)",
+   "confidence": "moderate",
+   "players": [
+    "Chris Rodriguez Jr.",
+    "Bhayshul Tuten"
+   ],
+   "owner": "unknown",
+   "source": "https://www.jaguars.com/news/day-after-week-12-win-over-titans-little-jones-out-for-season",
+   "recommended_response": "monitor (conditional add)",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-30-a-williams",
+   "type": "report",
+   "confidence": "moderate-high",
+   "players": [
+    "Antonio Williams"
+   ],
+   "owner": "unknown",
+   "source": "https://x.com/RapSheet/status/2127462632819216643",
+   "recommended_response": "no action (remove from add list)",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-30-league-moves",
+   "type": "fact",
+   "confidence": "high",
+   "players": [
+    "Malik Washington",
+    "Jauan Jennings",
+    "Tua Tagovailoa",
+    "Daniel Jones",
+    "Sam Darnold",
+    "Will Anderson Jr."
+   ],
+   "owner": "unknown",
+   "source": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30",
+   "recommended_response": "monitor",
+   "decision_deadline_ct": null
+  },
+  {
+   "id": "2026-11-30-yahoo-auth",
+   "type": "fact (collection)",
+   "confidence": "high",
+   "players": [],
+   "owner": "—",
+   "source": "local",
+   "recommended_response": "act (Andrew re-auth)",
+   "decision_deadline_ct": "2026-12-01T23:59-06:00"
+  }
+ ],
+ "quarantine": "grok/intel/yahoo-ff-668216/2026/quarantine/2026-11-30-daily-unvalidated.md"
+}

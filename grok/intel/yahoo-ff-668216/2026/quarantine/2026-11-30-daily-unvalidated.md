@@ -1,0 +1,11 @@
+# Quarantine — daily 2026-11-30 (unvalidated signals)
+- **Tucker "one-game reset" for Butker:** seen only via aggregators/non-original accounts (fantasyfootballdesk, atozsports, X users); Reid's original 11/29 statement (relayed by Schefter/Rapoport) only says Tucker kicks Thursday. Beyond-W13 kicker role unknown.
+- **W13 opponent = Baby Arm:** inferred from the 7-week rotation (league-rules.md); Baby Arm roster is last-known 2026-11-10 (Yahoo).
+- **W13 claim deadline "Tue 12/1 night":** inferred from W10 processing (Wed ~3:53 AM CT) and "Game Time – Tuesday" setting; not verified this week.
+- **Computed fantasy points:** from ESPN box scores using league-settings.txt; DEF total (~23) depends on how Yahoo credits the fumble-return TD and the second fumble recovery (Duvernay muff vs Johnson fumble).
+- **Purdy W13 / Jacobs W13:** coach language is conditional ("a chance", "potential"); not statuses.
+- **Watson impact on Judkins:** analysis only.
+- **Jeremiyah Love W13 pessimism:** NBC (Rivers McCown) analysis, not team statement.
+- **McMillan "not inactive" (SI synthesis via search):** search-engine summary only, pre-inactives; ignored until the official list.
+- **Ownership / FAAB / claims / lineup / W12 score / FA kickers:** UNKNOWN (Yahoo 302, 20th straight).
+- Ignored: DFS/prop/parlay accounts, AI-reply posts, political replies, ranking/projection posts.

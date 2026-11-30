@@ -373,3 +373,13 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **WATCH — SNF (Judkins/Mendoza/Gay):** Bowers trending OUT (Rapoport "unlikely", Schefter "guess no-go"; official Q); CLE WR Boston "long shot". Rain 98–99%, 45–46°F, 8–9 mph. Inactives ~5:50 PM CT. Actual W/R slot (Judkins vs Marks) unknown — Andrew to verify.
 - **WATCH — McMillan (MNF):** no change, no designation; TB benign. Inactives Mon ~5:45 PM CT; no fallback.
 - **League:** Purdy likely back W13 (report); Jacobs likely back next week (report) → Kaleb down; KC K Tucker replaces Butker (HC); C. Rodriguez Jr. 3 TD (JAX, Tuten out); Will Anderson Jr. eye OUT/hospital; Bateman & Strange concussion evals; O. Gordon knee; Burks hip (carted); Bailey MRI; Higgins inactive. W13 waivers ~Wed 12/2.
+
+## 2026-11-30 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 20th consecutive; public sources OK)
+- **RESOLVED — Sunday late/SNF (box score, secondary):** CMC 13-55 + 5-26-1 TD (~16.6); WAS DEF 4 INT/1 sack/2 FR/1 TD/17 PA (~23); Mendoza 174-1-0 + 8-10 (~12.0); Gay 3/3 54/38/43 (~13); Judkins 12-42 + 2-24 (~7.6). Bowers officially inactive (5:53 PM CT 11/29).
+- **RESOLVED — McMillan (MNF tonight 7:15 PM CT):** ACTIVE (not on official CAR inactive list ~5:48 PM CT). TB S Winfield inactive.
+- **ACT — W13 byes (BAL, IND, LV, NYJ):** Henry, Warren, Mendoza, Gay out. K add needed (drop Wan'Dale Robinson) — Andrew approval + Yahoo; claim likely due Tue 12/1 night (inferred) or FA add Wed–Sun. Lineup fills: QB2 Caleb (lean)/Nix, TE LaPorta, RB2 Judkins/Marks, W/R other/Odunze/Rice.
+- **WATCH — Judkins:** Watson out for season (official); Shedeur Sanders QB1 (Monken). CLE offense downgrade (inference).
+- **WATCH — Golden:** ankle, LaFleur "not concerned"; GB report Wed.
+- **WATCH — CMC/Purdy:** Purdy "chance" to practice Wed.
+- **Opponent (Baby Arm, inferred; roster last-known 11/10):** Walker FULL Mon; J. Love practice Thu; Darnold stays SEA starter (MNF 12/7); Dak/Lamb/Aubrey MNF 12/7; Higgins not practicing Wed (Chase up); Boston QB now Shedeur.
+- **League:** Jacobs "potential" W13 (Thu padded test) → Kaleb down; Walker back → E. Johnson down; C. Rodriguez Jr. (no Tuten timeline) conditional; A. Williams meniscus few weeks (remove); M. Washington ACL; Jennings waived (MIN); Tua FA; D. Jones ATL PS; Tucker kicks Thu (KC).

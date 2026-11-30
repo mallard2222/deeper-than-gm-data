@@ -331,3 +331,18 @@
   - W13 waiver deadline/time, FAAB, ownership of Kaleb / E. Johnson / C. Rodriguez Jr. / Tucker.
   - Yahoo re-auth (19 straight failures).
   - Keeper rules (still unknown).
+
+## 2026-11-30 (daily — partial, Yahoo 302 login, 20th consecutive on record)
+- Closed:
+  - SNF inactives: Bowers inactive, Boston OUT; Judkins/Mendoza/Gay played.
+  - W12 Sunday finals for all Vaqueros except McMillan (MNF).
+  - W13 bye map (ESPN): BAL, IND, LV, NYJ → Henry, Warren, Mendoza, Gay.
+- Open:
+  - McMillan MNF result (ACTIVE per official inactives ~5:48 PM CT).
+  - W12 matchup result vs FFAmuseBouche; which player was in W/R — Yahoo needed.
+  - W13 claim deadline/time, FAAB, FA kicker pool; Andrew's decision on K add + Wan'Dale drop.
+  - W13 opponent verification (Baby Arm inferred) and current Baby Arm roster.
+  - Wed reports: Golden (ankle), Purdy practice, Jacobs, Tuten.
+  - Whether Tucker keeps KC kicking job beyond Thu.
+  - Yahoo re-auth (20 straight failures).
+  - Keeper rules (still unknown).
