@@ -1,0 +1,21 @@
+# Sources — daily 2026-12-01 (retrieved ~4:55-5:05 PM CT)
+X times converted to CT. Club-page/web times shown as published (zone noted where given).
+
+| # | URL | Published | Retrieved (CT) | Note |
+|---|---|---|---|---|
+| 1 | Yahoo team 8 (curl w/ seed-built jar) | — | 4:55:32 PM | FAILED 302 login (22nd) |
+| 2 | https://www.chiefs.com/news/week-13-injury-report-chiefs-vs-rams-2026 ; https://www.chiefs.com/team/injury-report/ | "Dec 01, 2026 at 02:09 PM" (zone not shown; chiefs.com, presumably CT) | ~4:58 PM | **official** KC/LAR Tue report: Rice FP (knee), Downs/Worthy not listed, Walker FP, Royals/T. Smith DNP |
+| 3 | https://www.kmbc.com/article/kansas-city-chiefs-los-angeles-rams-injury-report-december-1-2026/74581103 ; https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-again-list-kenneth-walker-as-full-participant-for-tuesdays-practice ; https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/reid-kenneth-walker-expected-to-play-thursday | KMBC 4:16 PM CST; PFT 3:32 PM (ET page) | ~4:58 PM | corroboration of #2; Reid "He did a nice job" |
+| 4 | https://x.com/bynatetaylor/status/2127842480619942281 (quoted by https://x.com/MikeGarafolo/status/2127842729392484770) | 1:09 PM CT | ~4:57 PM | Reid: T. Smith "good chance" out; Walker expected to play |
+| 5 | https://x.com/TomPelissero/status/2127839025524523305 ; https://x.com/AdamSchefter/status/2127846202586825005 ; https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least ; https://x.com/RobDemovsky/status/2127846544963522628 | 12:55 PM / 1:24 PM / 1:54 PM CT | ~4:57 PM | Shough out indefinitely (~6 wk); Rattler starts vs GB |
+| 6 | https://x.com/JFowlerESPN/status/2127836425009959418 ; https://x.com/AdamSchefter/status/2127855807077482925 ; https://www.espn.com/nfl/story/_/id/50656072/panthers-plan-activate-rb-jonathon-brooks-groin-ir | 12:45 PM / 2:02 PM / 3:15 PM CT | ~4:57 PM | CAR to activate RB Jonathon Brooks this week |
+| 7 | https://x.com/TomPelissero/status/2127886011405369802 ; https://x.com/RapSheet/status/2127888291349561640 ; https://www.espn.com/nfl/story/_/id/50657236/seahawks-put-qb-drew-lock-ir-due-lingering-elbow-injury | 4:02 PM / 4:11 PM / 4:24 PM CT | ~4:57 PM | Lock IR (min 4 games); Darnold stays SEA QB |
+| 8 | https://x.com/FieldYates/status/2127864454553506100 | 2:36 PM CT | ~4:57 PM | analysis: DAL allows most QB fantasy pts (Darnold MNF) |
+| 9 | https://x.com/RapSheet/status/2127877443625103473 ; https://x.com/RapSheet/status/2127883401176694800 ; https://x.com/MikeGarafolo/status/2127880777631400361 ; https://x.com/AdamSchefter/status/2127867501631459365 | 2:48-3:51 PM CT | ~4:57 PM | league wire: Jennings FA; Duvernay, J. Blue, Pinnock waived/released; Von Miller waived |
+| 10 | https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/01/broncos-news-running-out-of-injured-reserve-returns/93024822007/ | 12/01 9:00 AM MT | ~4:59 PM | Harvey eligible this week = DEN's 6th of 8 IR-return designations (no activation yet) |
+| 11 | https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries ; .../scoreboard?week=13&seasontype=2&dates=2026 ; .../news?limit=100 | live | 4:55:51 PM | secondary: injury rows, W13 kickoffs/venues/forecast text/lines; see espn-extract.txt |
+| 12 | https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50648493/nfl-fantasy-football-rankings-2026-k-kicker | 12/01 10:06 AM ET | ~4:59 PM | intro text only (table is JS): "no games to flag for inclement weather"; game totals |
+| 13 | https://x.com/RobDemovsky/status/2127830165434568768 ; https://x.com/CourtneyRCronin/status/2127839918634279344 | 12:20 PM / 12:59 PM CT | ~5:00 PM | GB/CHI Tuesday media: no Golden/Love/Caleb/Odunze injury news |
+| 14 | Repo: daily 2026-11-30 (21400e4); W13 desk 2026-12-01 (43bd839, e5286ab); league-rules.md; W13 data/rosters-lastknown (Baby Arm 11/10) | — | reused | prior Grok output, not independent evidence; used for dedupe and last-known ownership |
+
+Gaps: no Yahoo data; no Wed practice reports yet (first reports Wed 12/2 afternoon for all Sunday/Monday teams); no NWS pull (forecasts 5 days out); Purdy "50/50" and KC Butker-inactive framing not traced to originals (quarantined).

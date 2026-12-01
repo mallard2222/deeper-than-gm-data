@@ -1,0 +1,2 @@
+# RJ Harvey (DEN RB) — Vaqueros IR (last-known)
+- **2026-12-01 daily:** Eligible to return from IR this week (knee; IR since 10/31, denverbroncos.com). Broncos Wire (12/01 9:00 AM MT): would be DEN's 6th of 8 IR-return designations. No practice-window or activation transaction as of ~5 PM CT. Coleman RB1, Dobbins reinstated → low W13 value. If activated, Yahoo IR slot may become illegal → needs a bench spot (drop Worthy first; Andrew approval). Watch DEN Wed practice.

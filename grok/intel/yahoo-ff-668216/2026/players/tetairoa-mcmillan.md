@@ -7,3 +7,4 @@
 - **2026-11-29 daily:** No new news; still no designation for MNF @TB. TB weather benign (66-67F, 3 mph, <=10% PoP). Inactives Mon ~5:45 PM CT; no fallback (all bench WR/TE already played).
 - **2026-11-30 daily:** No new news Monday; last official = no designation (11/28). MNF @TB 7:15 PM CT; inactives ~5:45 PM CT. ESPN/AccuWeather: 69F, gust 7, 43% precip. CAR RB J. Brooks out (IR).
 - **2026-11-30 daily (5:50 PM CT addendum):** **ACTIVE** — not on official Panthers inactive list (panthers.com, page time "06:48 PM"). TB S Winfield Jr. inactive.
+- **2026-12-01 daily:** CAR to activate RB Jonathon Brooks from IR this week (Fowler 12:45 PM CT) — no effect on McMillan. W13 @MIN Sun 3:25 PM CT (dome).

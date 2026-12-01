@@ -12,3 +12,4 @@
 - **2026-11-28 daily:** No change; not on SF report. Levi's forecast rain likely (~60%), SSE 17-18 mph (NWS). Mac Jones starts. Start; inactives ~1:55 PM CT.
 - **2026-11-29 daily:** In progress at collection: 6-34 rush, 3-11 rec at halftime (SEA 17-3; Mac Jones 6/14 36). No injury. Purdy likely back W13 @NYG (Schefter report) — ROS positive.
 - **2026-11-30 daily:** W12 final: 13-55 rush, 5-26-1 TD rec on 6 tgt (~16.6 computed; ESPN box). SF 20-17. Shanahan Mon: Purdy "a chance" to practice Wed, "not sure yet" (ESPN Wagoner/SF Chronicle). W13 @NYG Sun noon CT.
+- **2026-12-01 daily:** No new SF report (first Wed). Purdy "50/50" for W13 @NYG attributed to Garafolo via fan relay only — quarantined. Start W13.

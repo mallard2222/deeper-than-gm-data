@@ -358,3 +358,17 @@
   6. FAAB balances (Vaqueros $34 last read 11/14), waiver order, transactions since 11/14, FA pool pagination.
   7. Caleb Williams Wed status (ESPN still "Questionable"); Golden ankle (Wed GB report).
   8. Keeper rules/costs and traded-pick obligations (never shown on settings page).
+
+## 2026-12-01 (daily — partial, Yahoo 302 login, 22nd consecutive on record)
+- Closed:
+  - KC WRs for TNF: Rice FP (knee) Mon/Tue; Downs/Worthy not on report (official chiefs.com).
+  - Walker (opp, last-known Baby Arm) expected to play Thu (Reid; FP x2).
+  - SEA QB: Lock on IR; Darnold remains starter.
+- Open:
+  - Yahoo re-auth (22 straight failures) — blocks FA kicker pool, FAAB, claim cutoff, lineup.
+  - Andrew's decision on K add + Wan'Dale drop (claim tonight vs FA Wed).
+  - Wed reports: Caleb, Golden, Jacobs, Purdy, LaPorta, Judkins, Tuten.
+  - Harvey practice window / activation (DEN).
+  - W13 opponent verification (Baby Arm inferred) and current Baby Arm roster.
+  - Purdy "50/50" (fan relay) — needs original or SF report.
+  - Keeper rules (still unknown).

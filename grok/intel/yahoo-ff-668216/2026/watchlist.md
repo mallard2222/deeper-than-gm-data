@@ -388,3 +388,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **Kickers (need):** Bass (BUF @NE, L4 12.3), Stevens (WAS @TEN, 11.5), Elliott (PHI @ARI, 11.3), Zvada (NYG vs SF, 11.5), McManus (LAR vs KC Thu, 12.0, 3 g), Szmyt (CLE vs CIN, 10.3). Tucker KC Thu one-week (quarantined framing). Table: [kickers](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/data/kickers-W01-W12-league-points.csv).
 - **Vaqueros own:** Odunze up (99% snaps W12, 20% TS, L4 14.7) → W/R start; Worthy down (0.0 twice in 3 wk) → next drop; Downs 30% snaps; Harvey eligible from IR (Coleman RB1, Dobbins reinstated).
 - **Market (low value to us):** Kaleb Johnson (Jacobs Q, $0–2/skip); C. Rodriguez Jr. (3 TD W12, Tuten Q; $1–3 only if Tuten out); Malachi Fields (22.0, 8 tgt); Joe Milton (30.7); Emmett Johnson (17.6 but Walker FP).
+
+## 2026-12-01 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 22nd consecutive; public sources OK)
+- **CLEAR — KC WRs (TNF Thu 7:15 PM CT):** official Tue report: Rice FP (knee) Mon/Tue; Downs, Worthy not listed. Bench in W13 plan; Rice = W/R fallback only (locks Thu).
+- **ACT — K add (unchanged):** no availability data (Yahoo). Bass (BUF −9.5 @NE 3:25) ≈ Stevens (WAS −5.5 @TEN noon, total 49.5) > Elliott (indoor @ARI) > Zvada. ESPN: no W13 weather flags. Drop Wan'Dale. Claim tonight before Wed ~3:40 AM CT processing ($0–1) or $0 FA Wed+.
+- **WATCH — Harvey (IR):** eligible; no DEN window/activation yet (6th of 8 IR-return slots). Wed practice.
+- **WATCH — Love/Golden:** Shough out indefinitely; Rattler starts vs GB (mild plus, inference). Golden ankle → Wed GB report.
+- **WATCH — Wed reports (none out yet):** Caleb (CHI), Golden/Jacobs (GB), Purdy (SF), LaPorta (DET), Judkins (CLE), Tuten (JAX).
+- **Opponent (Baby Arm, inferred; roster last-known 11/10):** Walker FP x2, Reid expects him to play; Lock IR → Darnold locked in vs DAL MNF; CAR activating J. Brooks (Hubbard −); J. Love rest Wed / re-eval Thu.
+- **League:** Jennings FA; PHI waived RB Jaydon Blue; ARI released Duvernay; NYG Haener to active; W14 KC-CIN flexed to noon CT 12/13.
