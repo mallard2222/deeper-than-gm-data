@@ -346,3 +346,15 @@
   - Whether Tucker keeps KC kicking job beyond Thu.
   - Yahoo re-auth (20 straight failures).
   - Keeper rules (still unknown).
+
+## 2026-12-01 W13 Tuesday desk (PARTIAL — Yahoo 302 login, 21st consecutive) — ranked by decision impact
+- Closed: McMillan MNF result (6/6-77, ~10.7 computed, fumble recovered by CAR); W13 bye map re-confirmed via nflverse games.csv (BAL, IND, LV, NYJ).
+- Open (ranked):
+  1. **Yahoo re-auth** (blocks everything below). Seed refreshed 11/30 5:37 PM CT but still signed out.
+  2. **Which kickers are free** + Andrew's approval for K add / Wan'Dale drop (needed by W13 kickoffs; claim cutoff before Wed ~3:40 AM CT processing, exact time unknown).
+  3. Vaqueros record/standing after W10–W12 and playoff math (season ends W14).
+  4. Harvey NFL activation → Yahoo IR-slot legality → second drop.
+  5. W13 opponent verification (Baby Arm inferred) + current Baby Arm roster.
+  6. FAAB balances (Vaqueros $34 last read 11/14), waiver order, transactions since 11/14, FA pool pagination.
+  7. Caleb Williams Wed status (ESPN still "Questionable"); Golden ankle (Wed GB report).
+  8. Keeper rules/costs and traded-pick obligations (never shown on settings page).

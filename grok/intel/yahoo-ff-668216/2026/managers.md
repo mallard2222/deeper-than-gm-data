@@ -39,3 +39,5 @@ The second Brad identity (**brad95652**) is kept **separate**. Nothing here prov
 - Good Strongs was the most active, with 44 moves by 11/10 and 6 adds between 11/4 and 11/14.
 - FFAmuseBouche paid up for a QB (Brissett 1) and holds the most remaining FAAB of any contender for Kaleb Johnson (9, last-known). They also roster Jacobs.
 - Big Balls is nearly out of FAAB ( as of 11/11).
+
+**2026-12-01 (W13 desk):** no new manager-behavior evidence — Yahoo transactions/FAAB not readable since 11/14. Inference only: **Deepest** (Shrader, IND bye) is the other identifiable W13 kicker buyer; Deepest had the most FAAB ($92, 11/11). Baby Arm (W13 opp, inferred) last-known FAAB $65.

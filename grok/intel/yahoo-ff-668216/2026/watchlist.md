@@ -383,3 +383,8 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **WATCH — CMC/Purdy:** Purdy "chance" to practice Wed.
 - **Opponent (Baby Arm, inferred; roster last-known 11/10):** Walker FULL Mon; J. Love practice Thu; Darnold stays SEA starter (MNF 12/7); Dak/Lamb/Aubrey MNF 12/7; Higgins not practicing Wed (Chase up); Boston QB now Shedeur.
 - **League:** Jacobs "potential" W13 (Thu padded test) → Kaleb down; Walker back → E. Johnson down; C. Rodriguez Jr. (no Tuten timeline) conditional; A. Williams meniscus few weeks (remove); M. Washington ACL; Jennings waived (MIN); Tua FA; D. Jones ATL PS; Tucker kicks Thu (KC).
+
+## 2026-12-01 (W13 Tuesday desk — public sources only; availability UNKNOWN)
+- **Kickers (need):** Bass (BUF @NE, L4 12.3), Stevens (WAS @TEN, 11.5), Elliott (PHI @ARI, 11.3), Zvada (NYG vs SF, 11.5), McManus (LAR vs KC Thu, 12.0, 3 g), Szmyt (CLE vs CIN, 10.3). Tucker KC Thu one-week (quarantined framing). Table: [kickers](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/data/kickers-W01-W12-league-points.csv).
+- **Vaqueros own:** Odunze up (99% snaps W12, 20% TS, L4 14.7) → W/R start; Worthy down (0.0 twice in 3 wk) → next drop; Downs 30% snaps; Harvey eligible from IR (Coleman RB1, Dobbins reinstated).
+- **Market (low value to us):** Kaleb Johnson (Jacobs Q, $0–2/skip); C. Rodriguez Jr. (3 TD W12, Tuten Q; $1–3 only if Tuten out); Malachi Fields (22.0, 8 tgt); Joe Milton (30.7); Emmett Johnson (17.6 but Walker FP).

@@ -1,0 +1,25 @@
+{
+ "run_id": "intel-yahoo-ff-668216-2026-W13-2026-12-01-001",
+ "routine": "Deeper Than Tuesday intelligence desk (weekly refresh)",
+ "automation_id": "42c782ff-cae1-5af6-a771-a1a964d6d0a0",
+ "fired_at_utc": "2026-12-01T14:00:45Z",
+ "collected_at_ct": {
+  "yahoo_attempt": "2026-12-01T08:01:41-06:00",
+  "nflverse": "2026-12-01T08:02:00..08:02:03-06:00",
+  "espn_injuries": "2026-12-01T08:02:59-06:00",
+  "web_news": "~2026-12-01T08:04-06:00"
+ },
+ "status": "PARTIAL",
+ "errors": [
+  "Yahoo auth failed (21st consecutive, 302 -> login)",
+  "Yahoo-dependent fields not refreshed"
+ ],
+ "last_successful_source_refresh": {
+  "yahoo": "2026-11-15T11:27-06:00 (lineup) / 2026-11-14 (full league)",
+  "nflverse": "2026-12-01T08:02-06:00",
+  "espn": "2026-12-01T08:02:59-06:00"
+ },
+ "yahoo_actions_taken": [],
+ "package": "grok/waivers/yahoo-ff-668216/2026/W13-2026-12-01/",
+ "commit_sha": "see git log for commit message 'grok: Deeper Than W13 Tuesday desk 2026-12-01'"
+}

@@ -112,3 +112,15 @@
 - **Evidence:** [RECOMMENDATION](../../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/RECOMMENDATION.md) · [weekly-package.json](../../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/weekly-package.json) · [sources](../../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/evidence/sources.md)
 - **Supersedes (does not rewrite)** the 11/23 daily's "prepare Emmett Johnson waiver claim". Last Yahoo evidence puts him on Good Strongs. See [quarantine](./quarantine/2026-11-24-emmett-johnson-ownership-dispute.md).
 - **Approval:** none. **Execution:** none. **Outcome:** pending (to reconcile Wed 11/25 if Yahoo is restored).
+
+## `intel-yahoo-ff-668216-2026-W13-2026-12-01-001` — W13 Tuesday desk (docs only)
+- **Date:** 2026-12-01, ~8:01–8:30 AM CT. Automation 42c782ff-cae1-5af6-a771-a1a964d6d0a0 (fired 2026-12-01T14:00:45Z).
+- **Status:** PARTIAL. Yahoo 302 login (21st consecutive). **No Yahoo actions.**
+- **Recommendation (needs Andrew + Yahoo verification):** add a kicker for W13 (Gay bye; no K on bench), **drop Wan'Dale Robinson**; preferred path FA add after Wed processing at $0; waiver claim $0–1 (max $2) only for a contested K. Shortlist Bass > Stevens > Elliott > Zvada > McManus > Szmyt (availability unknown).
+  - Alternatives: drop Worthy instead (not preferred); Harvey activation contingency → move to BN, drop Worthy/Downs.
+  - Lineup (bye swaps, standing-rule eligible, not executed): Caleb QB2, Judkins RB2, LaPorta TE, Odunze W/R.
+  - **Hold** = no K (K slot 0).
+  - Confidence: high on the need; moderate on the K choice.
+- **Evidence:** [RECOMMENDATION](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/RECOMMENDATION.md) · [weekly-package.json](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/weekly-package.json) · [sources](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/evidence/sources.md) · [kickers](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/data/kickers-W01-W12-league-points.csv)
+- **W12 review:** Kaleb Johnson $3–8 rec (11/24) was never submitted; he scored 3.7 → no-claim outcome fine. See [learning loop](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/learning-loop.md).
+- **Approval:** none. **Actor:** none. **Execution:** none. **Outcome:** pending.

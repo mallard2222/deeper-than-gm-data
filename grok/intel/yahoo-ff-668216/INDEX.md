@@ -14,6 +14,15 @@ Scope: Deeper Than / Vaqueros, Yahoo league `668216`. This index is additive; so
 - [Decision log](./2026/decision-log.md) — stable links from analysis to approved execution state.
 - [Runs](./2026/runs/) — collection/analysis run manifests.
 
+## W13 Tuesday desk (2026-12-01, ~8:01–8:30 AM CT) — PARTIAL, Yahoo 302 login (21st consecutive)
+
+- [W13 package](../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/) · [recommendation](../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/RECOMMENDATION.md) · [learning loop](../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/learning-loop.md) · [weekly-package.json](../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/weekly-package.json) · [evidence](../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/evidence/) · [kickers table](../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/data/kickers-W01-W12-league-points.csv)
+- [Run manifest](./2026/runs/run-2026-W13-20261201T0800CT.json) · [usage W1–W12](./2026/usage/usage-2026-W01-W12.csv) ([sources](./2026/usage/usage-2026-W01-W12-sources.json))
+- Daily chain since the last desk: [11/24](../../daily/yahoo-ff-668216/2026/daily-report-2026-11-24.md) … [11/30](../../daily/yahoo-ff-668216/2026/daily-report-2026-11-30.md) · prior desk: [W12](../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/README.md) · [W12 reconciliation 11/25](../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/reconciliation-2026-11-25-0800.md)
+- Execution: [transaction ledger](../../transactions/yahoo-ff-668216/2026/ledger-2026.csv) — still nothing after 2026-11-14.
+- Outcomes: W10 computed 141.32 (likely L); W11/W12 scenario-only (unknown). Record 3-6 verified (W9); now unknown.
+- Headline: W13 byes Henry/Warren/Mendoza/Gay; **K add required** (drop Wan'Dale, $0 FA after Wed processing; claim $0–1); lineup Caleb/Judkins/LaPorta/Odunze; Harvey IR-return contingency.
+
 ## W12 Tuesday desk (2026-11-24, ~7:57–8:20 AM CT) — PARTIAL, Yahoo 302 login (13th consecutive)
 
 - [W12 package](../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/) · [recommendation](../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/RECOMMENDATION.md) · [learning loop](../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/learning-loop.md) · [weekly-package.json](../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/weekly-package.json) · [evidence](../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/evidence/)

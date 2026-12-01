@@ -1,0 +1,9 @@
+# Yahoo access attempt — W13 Tuesday desk 2026-12-01 (single attempt)
+Retrieved: 2026-12-01 06:01:41 PST = 8:01:41 AM CST (box clock America/Los_Angeles; CT = +2h)
+Target: https://football.fantasysports.yahoo.com/f1/668216/8 (team 8 page), curl, browser UA, no redirect following, no login attempted.
+Jar: Netscape jar built from /home/box/agent-data/chrome-cookie-seed.json (seed mtime 2026-11-30 3:37 PM PST = 5:37 PM CT, i.e. refreshed AFTER the 11/30 daily attempt; 57 yahoo-domain cookies; values not printed or stored; temp jar 0600 in /tmp, deleted immediately after the request).
+Result: HTTP 302 -> https://login.yahoo.com/config/login?noprompt=1&.src=Fantasy... (sign-in). FAILED (session signed out).
+No retry, no login, no circumvention. One request total.
+Consecutive Yahoo auth failures on record: 21st.
+Last successful Yahoo pulls: roster/lineup 2026-11-15 ~11:27 AM CT; full league pull (rosters, FA pool, standings, FAAB, transactions) 2026-11-14 ~5:05-5:31 PM CT; standings/FAAB/waiver order snapshot 2026-11-10 (Yahoo label "Tue Nov 10 02:15am CST").
+Not collected (UNKNOWN, NOT zero): all 8 rosters/ownership now, starters/bench/IR, Yahoo injury tags, standings/records W10-W12, official W10-W12 scores, FAAB balances, waiver order, transactions since 11/14, FA pool + pagination, pending claims, W13 opponent confirmation, Yahoo projections, settings re-verification (keepers/traded picks still unknown).

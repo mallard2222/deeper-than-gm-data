@@ -48,3 +48,7 @@ Source of truth: Yahoo settings page captures. Last verified: **2026-09-29 ~08:1
 - **Schedule rotation (inference):** 2026 matchups repeat on a 7-week cycle. W8 equals W1 (verified), W9 Big Balls and W10 Wet Serapas match W2/W3. That implies **W11 Deepest, W12 FFAmuseBouche, W13 Baby Arm, W14 DUGASM**. Moderate confidence until Yahoo confirms.
 - Keepers, keeper costs and traded-pick obligations are still **unknown**. Historical settings (2014, 2019, 2024) show "Keeper tools enabled" but no cost rules.
 - Scoring was reproduced from public stats with 143/144 exact matches vs Yahoo W9 ([validation](../../../waivers/yahoo-ff-668216/2026/W12-2026-11-24/evidence/scoring-validation.md)).
+
+## 2026-12-01 W13 desk — not re-verified (Yahoo blocked, 21st consecutive)
+- Rules as of 11/10 stand. Bench count **9** (resolved 11/10). Trade end Nov 28 has passed. Regular season W1–W14; playoffs W15–16 (4 teams).
+- W13 opponent still inferred (Baby Arm). Keepers/traded picks still **unknown**.
