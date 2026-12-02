@@ -1,0 +1,275 @@
+{
+ "run": "deeper-than-daily-intelligence-report",
+ "league": "yahoo-ff-668216",
+ "team_id": 8,
+ "run_started_ct": "2026-12-02T16:55-06:00",
+ "nfl_week_note": "NFL Week 13: TNF KC@LAR Thu 12/3 7:15 PM CT; Sunday 12/6; MNF DAL@SEA. Byes BAL, IND, LV, NYJ.",
+ "collection_status": "partial_failure",
+ "yahoo_access": {
+  "cookie_jar_curl": "failed_302_login",
+  "jars_tried": [
+   "seed-built (seed mtime 2026-11-30 17:37 CT, not refreshed)"
+  ],
+  "retrieved_ct": "2026-12-02T16:55:56-06:00",
+  "attempts": 1,
+  "login_attempted": false,
+  "consecutive_failures_on_record": "23+"
+ },
+ "public_sources": "ok (nfl.com official league injury report; official club injury-report pages CHI/GB/DET/CLE/CAR/BUF-NE/NYG/TEN; X API insiders/beat writers; NWS api.weather.gov; ESPN JSON secondary)",
+ "collection_window_ct": "2026-12-02T16:55-06:00/2026-12-02T17:10-06:00",
+ "news_window_ct": "2026-12-01T17:05-06:00/2026-12-02T17:10-06:00",
+ "previous_daily_ct": "2026-12-01T16:54-06:00",
+ "previous_daily_commit": "e0908f3",
+ "deduped_against": "daily 2026-12-01 (e0908f3); W13 waiver reconciliation 2026-12-02 (e260bd5)",
+ "yahoo_transactions_made": false,
+ "w13_opponent": "Baby Arm (inferred, not Yahoo-verified; roster last-known 2026-11-10)",
+ "wednesday_practice_reports": "published for all Sunday teams except SF club table not captured (Purdy LP via HC); CHI/CAR are estimates",
+ "stale_yahoo_fields": {
+  "lineup_roster": "2026-11-15T11:27-06:00",
+  "faab": "34 (unverified since 2026-11-14)",
+  "ownership": "unknown",
+  "pending_claims": "none on record; outcome of Wed processing unknown",
+  "fa_kickers": "unknown"
+ },
+ "changes": [
+  {
+   "id": "2026-12-02-harvey-designated",
+   "type": "fact (team transaction via insider) + official practice participation",
+   "confidence": "high",
+   "players": [
+    "RJ Harvey",
+    "Jonah Coleman",
+    "J.K. Dobbins"
+   ],
+   "owner": "Harvey Vaqueros IR (last-known); Coleman Baby Arm BN (last-known 11/10)",
+   "source": "https://x.com/AdamSchefter/status/2128260868945444925",
+   "published": "2026-12-02T16:51-06:00",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "DEN designated Harvey for return from IR; FP Wed (Gabriel 4:54 PM: 'on a good track to return Sunday vs. Miami'); Dobbins waived (non-injury settlement). Harvey not yet activated to 53.",
+   "recommended_response": "prepare: K add first (before activation can make Yahoo IR illegal); on activation drop Worthy to move Harvey to bench (Andrew approval); W13 start Judkins unless DEN signals Harvey workload",
+   "decision_deadline_ct": "activation could come any day through Sat 12/5 (~4 PM CT roster deadline, inferred)",
+   "would_change": "DEN activation + Payton workload comments Fri; Yahoo status flip"
+  },
+  {
+   "id": "2026-12-02-caleb-finger",
+   "type": "fact (official estimated report)",
+   "confidence": "high (report) / moderate (finger impact)",
+   "players": [
+    "Caleb Williams"
+   ],
+   "owner": "Vaqueros BN -> W13 QB2 plan",
+   "source": "https://www.chicagobears.com/team/injury-report/",
+   "published": "2026-12-02 (CHI did not practice; estimate)",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "Right finger (throwing hand) added; estimated FP. Abdomen no longer listed.",
+   "recommended_response": "no action (start Caleb QB2); monitor Thu/Fri actual practice",
+   "decision_deadline_ct": "Sun 12/6 12:00 CT",
+   "would_change": "LP/DNP Thu-Fri or Q designation -> Nix"
+  },
+  {
+   "id": "2026-12-02-golden-lp",
+   "type": "fact (official report)",
+   "confidence": "high",
+   "players": [
+    "Matthew Golden",
+    "Christian Watson",
+    "Josh Jacobs"
+   ],
+   "owner": "Golden Vaqueros WR (last-known)",
+   "source": "https://www.packers.com/team/injury-report/",
+   "published": "2026-12-02",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "Golden ankle LP; Watson concussion/rib LP; Jacobs finger LP",
+   "recommended_response": "monitor; if Thu GB report DNP -> pivot to Rice before Thu 7:15 PM CT",
+   "decision_deadline_ct": "Thu 12/3 19:15 CT (Rice lock)",
+   "would_change": "Thu DNP or 'questionable' with setback quotes"
+  },
+  {
+   "id": "2026-12-02-purdy-lp",
+   "type": "fact (HC via insiders)",
+   "confidence": "high",
+   "players": [
+    "Brock Purdy",
+    "Mac Jones",
+    "Christian McCaffrey"
+   ],
+   "owner": "CMC Vaqueros RB",
+   "source": "https://x.com/RapSheet/status/2128209048159895724",
+   "published": "2026-12-02T13:25-06:00",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "Purdy (ankle) returned to practice limited; Mac Jones also limited (ankle). CMC not reported injured.",
+   "recommended_response": "no action (start CMC)",
+   "decision_deadline_ct": null,
+   "would_change": "SF names starter Fri"
+  },
+  {
+   "id": "2026-12-02-vaqueros-clean",
+   "type": "fact (official reports)",
+   "confidence": "high",
+   "players": [
+    "Sam LaPorta",
+    "Quinshon Judkins",
+    "Rome Odunze",
+    "Tetairoa McMillan",
+    "Nico Collins",
+    "Jordan Love"
+   ],
+   "owner": "Vaqueros",
+   "source": "official club pages (DET, CLE, CHI, CAR, GB) + Texans report (Wexler)",
+   "published": "2026-12-02",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "None listed. Texans RB Montgomery (foot) LP = minor Marks note.",
+   "recommended_response": "no action (lineup plan stands)",
+   "decision_deadline_ct": "Sun 12/6 12:00 CT",
+   "would_change": null
+  },
+  {
+   "id": "2026-12-02-maye-dnp",
+   "type": "fact (official report) / report (status)",
+   "confidence": "high (DNP) / low (OUT claim quarantined)",
+   "players": [
+    "Drake Maye",
+    "Tyler Bass"
+   ],
+   "owner": "Bass FA? (unverified)",
+   "source": "https://x.com/MikeReiss/status/2128248718541414781",
+   "published": "2026-12-02T16:03-06:00",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "NE QB Maye DNP (fibula). Aggregator claims OUT/DeVito start (untraced).",
+   "recommended_response": "K add: Bass now top choice (inference: BUF -9.5, NE QB downgrade, Foxborough partly sunny 46F light wind)",
+   "decision_deadline_ct": "Sun 12/6 15:25 CT (Bass kickoff); but before Harvey activation (preferred)",
+   "would_change": "Yahoo shows Bass rostered"
+  },
+  {
+   "id": "2026-12-02-nashville-storms",
+   "type": "forecast (NWS)",
+   "confidence": "moderate (4 days out)",
+   "players": [
+    "Stevens (WAS K)",
+    "Washington DEF"
+   ],
+   "owner": "WAS DEF Vaqueros; Stevens FA? (unverified)",
+   "source": "https://api.weather.gov/gridpoints/OHX/50,57/forecast",
+   "published": "NWS update 2026-12-02T18:31Z",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "Sun Nashville: showers and thunderstorms, 100%, S 5-15 mph gusts to 30",
+   "recommended_response": "downgrade Stevens to 3rd; keep WAS DEF",
+   "decision_deadline_ct": "Sun 12/6 12:00 CT",
+   "would_change": "NWS Fri/Sat drier"
+  },
+  {
+   "id": "2026-12-02-k-market",
+   "type": "analysis on public data",
+   "confidence": "moderate",
+   "players": [
+    "Tyler Bass",
+    "Jake Elliott",
+    "Stevens (WAS K)",
+    "Dominic Zvada",
+    "Brandon McManus"
+   ],
+   "owner": "Gay Vaqueros (bye)",
+   "source": "official reports + NWS + ESPN",
+   "published": "2026-12-02",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "Re-rank: Bass > Elliott (ARI roof; ARI to start Kedon Slovis per ESPN) > Stevens (storms) > Zvada (right heel FP) ; McManus only if add before Thu 19:15 CT",
+   "recommended_response": "act (Andrew approval + Yahoo access): $0 FA add, drop Wan'Dale",
+   "decision_deadline_ct": "ASAP; before Harvey activation; hard stop = chosen K kickoff",
+   "would_change": "Yahoo availability"
+  },
+  {
+   "id": "2026-12-02-opp-hubbard-rest",
+   "type": "fact (official report)",
+   "confidence": "high",
+   "players": [
+    "Chuba Hubbard"
+   ],
+   "owner": "Baby Arm (last-known)",
+   "source": "https://www.panthers.com/team/injury-report/",
+   "published": "2026-12-02",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "DNP not-injury-related/rest (walk-through estimate)",
+   "recommended_response": "no action",
+   "decision_deadline_ct": null,
+   "would_change": null
+  },
+  {
+   "id": "2026-12-02-opp-misc",
+   "type": "fact",
+   "confidence": "high",
+   "players": [
+    "Kenneth Walker III",
+    "Justin Jefferson",
+    "Stefon Diggs",
+    "Dalton Kincaid",
+    "Ja'Marr Chase",
+    "Tee Higgins",
+    "Jeremiyah Love",
+    "Sam Darnold"
+   ],
+   "owner": "Baby Arm (last-known 11/10; inferred W13 opp)",
+   "source": "nfl.com report; Pelissero 12:12 PM; Rapoport 1:33 PM",
+   "published": "2026-12-02",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "Walker off report (plays Thu); Jefferson LP; Diggs DNP; Kincaid FP; Higgins DNP (Chase target bump); J. Love window opened, not before W15; Mullens signed as SEA QB2",
+   "recommended_response": "monitor",
+   "decision_deadline_ct": null,
+   "would_change": "Yahoo opponent/roster verification"
+  },
+  {
+   "id": "2026-12-02-shough-few-weeks",
+   "type": "fact (HC via insider)",
+   "confidence": "high",
+   "players": [
+    "Tyler Shough",
+    "Spencer Rattler"
+   ],
+   "owner": "Love/Golden opp QB",
+   "source": "https://x.com/RapSheet/status/2128239599914746211",
+   "published": "2026-12-02T15:27-06:00",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "Moore: 'a few weeks', no IR for now; Rattler still the W13 starter (inference from 12/01 reports)",
+   "recommended_response": "no action",
+   "decision_deadline_ct": null,
+   "would_change": null
+  },
+  {
+   "id": "2026-12-02-league-wire",
+   "type": "fact",
+   "confidence": "high",
+   "players": [
+    "J.K. Dobbins",
+    "Kenny Gainwell",
+    "Dallas Goedert",
+    "Xavier Legette",
+    "Jonathon Brooks",
+    "Isiah Pacheco",
+    "Bhayshul Tuten",
+    "Najee Harris"
+   ],
+   "owner": "unknown (Yahoo)",
+   "source": "insider X posts (sources.md #19)",
+   "published": "2026-12-02",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "Dobbins waived; Gainwell IR (Irving up); Goedert out W13; Legette IR; Brooks activated; Pacheco window opened; Tuten DNP; Najee Harris LAC workout",
+   "recommended_response": "monitor (no claims; W14 waiver market only)",
+   "decision_deadline_ct": null,
+   "would_change": null
+  },
+  {
+   "id": "2026-12-02-yahoo-auth",
+   "type": "fact (collection)",
+   "confidence": "high",
+   "players": [],
+   "owner": "Vaqueros",
+   "source": "local curl",
+   "published": "2026-12-02T16:55:56-06:00",
+   "retrieved_ct": "2026-12-02T17:00-06:00/17:10",
+   "detail": "302 login; 23rd+ failure",
+   "recommended_response": "act (Andrew re-auth)",
+   "decision_deadline_ct": "before K add",
+   "would_change": null
+  }
+ ],
+ "quarantine": "grok/intel/yahoo-ff-668216/2026/quarantine/2026-12-02-daily-unvalidated.md"
+}

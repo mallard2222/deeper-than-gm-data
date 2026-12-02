@@ -19,3 +19,4 @@
 - **2026-11-26 daily:** CHI@DET Final: Caleb Williams 30/44, 345 yds, 2 TD, 0 INT, 3-15 rush; Odunze 6-87-2 on 9 tgt (ESPN box). Whether either was in our lineup is unknown (Yahoo blocked).
 - **2026-11-30 daily:** QB2 lean for W13 (Mendoza LV bye) vs Nix. CHI vs JAX Sun noon CT. No injury news.
 - **2026-12-01 daily:** No CHI injury news Tuesday (Cronin/Hoge media pieces only); ESPN status still "Questionable" (abdomen bruise, 11/26). First CHI report Wed. W13 QB2 lean unchanged; ESPN forecast shows rain at Soldier Field 5 days out (low confidence).
+- **2026-12-02 daily:** Official CHI Wed report (estimated; no practice): Right finger — FP. Abdomen no longer listed. Start as W13 QB2; NWS Chicago Sun rain 53°F. Nix fallback only if LP/DNP Thu–Fri.

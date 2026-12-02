@@ -1,0 +1,11 @@
+# Quarantine — daily 2026-12-02 (unvalidated signals)
+- **Drake Maye "OUT (fractured fibula); Tommy DeVito starts (ESPN)":** betting aggregator (BlazingXs 12:19 PM CT); not traced to ESPN or the team. Confirmed only: DNP (fibula) on Wed official report (Reiss 4:03 PM CT).
+- **Harvey "on track to play Sunday":** beat-writer read (Gabriel, Z. Stevens 4:53–4:54 PM CT), not an activation. DEN must activate him to the 53 (inferred deadline Sat ~4 PM CT). Workload unknown.
+- **Yahoo illegal-IR roster lock on Harvey activation:** Yahoo platform behavior from prior experience — not verified for this league this season.
+- **Caleb Williams FP:** Bears did NOT practice Wed; participation is an estimate. Right-finger issue new; severity unknown.
+- **Purdy "more spry than the other":** Barrows tease, ambiguous which QB. SF club table not captured.
+- **Kicker ranking (Bass > Elliott > Stevens > Zvada):** inference from lines/forecast/reports; K availability UNKNOWN (Yahoo).
+- **Weather:** NWS Sunday forecasts 4 days out (Nashville storms most material).
+- **W13 opponent = Baby Arm:** still inferred; roster last-known 2026-11-10.
+- **Ownership / FAAB / claims outcome / lineup / FA kickers:** UNKNOWN (Yahoo 302, 23rd+).
+- Ignored: fantasy rankers, Underdog reply spam, fan accounts, "Laporta" (FC Barcelona) noise.

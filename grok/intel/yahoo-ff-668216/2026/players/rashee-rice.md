@@ -1,2 +1,3 @@
 # Rashee Rice (KC WR) — Vaqueros BN (last-known)
 - **2026-12-01 daily:** KC official Tue report (chiefs.com 2:09 PM page time): Knee — FP Mon and Tue (no game status issued yet). Available for TNF @LAR Thu 7:15 PM CT. Bench in W13 plan (Odunze W/R); W/R fallback only, decision must be made before Thu lock. W14: KC-CIN flexed to noon CT 12/13.
+- **2026-12-02 daily:** FP again on official KC Wed report (all week). W/R fallback only if Golden DNP Thu; locks Thu 7:15 PM CT @LAR.

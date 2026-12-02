@@ -397,3 +397,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **WATCH — Wed reports (none out yet):** Caleb (CHI), Golden/Jacobs (GB), Purdy (SF), LaPorta (DET), Judkins (CLE), Tuten (JAX).
 - **Opponent (Baby Arm, inferred; roster last-known 11/10):** Walker FP x2, Reid expects him to play; Lock IR → Darnold locked in vs DAL MNF; CAR activating J. Brooks (Hubbard −); J. Love rest Wed / re-eval Thu.
 - **League:** Jennings FA; PHI waived RB Jaydon Blue; ARI released Duvernay; NYG Haener to active; W14 KC-CIN flexed to noon CT 12/13.
+
+## 2026-12-02 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 23rd+; public sources OK)
+- **PREPARE — Harvey (IR):** DEN designated for return (Schefter 4:51 PM CT), FP Wed; Dobbins waived. On activation → Yahoo IR likely illegal → drop Worthy (approval). Do K add BEFORE activation. W13: Judkins over Harvey unless Fri workload signal.
+- **ACT — K add (re-ranked):** Bass (Maye DNP fibula; Foxborough fair) > Elliott (roof; ARI Slovis) > Stevens (Nashville t-storms 100%, gusts 30) > Zvada (right heel FP). McManus only before Thu 7:15 PM CT. Drop Wan'Dale. Availability unknown.
+- **WATCH — Golden:** ankle LP Wed (official). Thu DNP → Rice before Thu 7:15 PM CT.
+- **WATCH — Caleb:** right finger, est. FP (no CHI practice). Thu/Fri real practice.
+- **CLEAR — LaPorta, Judkins, Odunze, McMillan, Collins, Love, CMC:** not on reports. Purdy LP (ankle), Mac Jones LP.
+- **Opponent (Baby Arm, inferred):** Walker off report; Hubbard rest DNP; Jefferson LP; Diggs DNP; Kincaid FP; Higgins DNP (Chase +); J. Love window opened, not before W15; Coleman (BN) ± (Dobbins gone, Harvey back).
+- **League:** Dobbins waived; Gainwell IR (Irving +); Goedert out W13; Legette IR; Brooks active; Pacheco window (DET); Tuten DNP; Mullens SEA QB2; Najee Harris LAC workout.

@@ -372,3 +372,17 @@
   - W13 opponent verification (Baby Arm inferred) and current Baby Arm roster.
   - Purdy "50/50" (fan relay) — needs original or SF report.
   - Keeper rules (still unknown).
+
+## 2026-12-02 (daily — partial, Yahoo 302 login, 23rd+ on record)
+- Closed:
+  - Harvey practice window: opened (designated for return 4:51 PM CT), FP Wed.
+  - Purdy: practiced (LP). "50/50" rumor superseded by official participation.
+  - LaPorta, Judkins: not on Wed reports. Caleb abdomen: off report (now right finger, est. FP).
+- Open:
+  - Yahoo re-auth (23rd+ failures) — blocks K pool, Wed processing outcome, FAAB, lineup.
+  - Andrew's decision on K add (Bass first) + Wan'Dale drop; sequence before Harvey activation.
+  - Harvey activation timing/workload; Worthy drop approval for IR fix.
+  - Golden Thu participation (Rice decision by Thu 7:15 PM CT).
+  - Caleb right finger — first real CHI practice Thu.
+  - Maye official status (Fri).
+  - W13 opponent verification (Baby Arm inferred); keeper rules (still unknown; Harvey keeper value TBD).
