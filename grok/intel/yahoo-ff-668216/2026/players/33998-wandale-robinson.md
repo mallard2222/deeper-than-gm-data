@@ -13,3 +13,4 @@
 - **2026-11-23 daily:** Default drop candidate for a W12 Emmett Johnson claim (needs Andrew approval + Yahoo). Claims due Tue night 11/24 (inferred).
 - **2026-11-30 daily:** Season over (no change). **Default drop for the W13 K add** (Gay on LV bye) — needs Andrew approval + Yahoo.
 - **2026-12-02 daily:** Still the planned K-add drop (season over). Needs Andrew approval + Yahoo.
+- **2026-12-03 daily:** Still the planned drop for the K add (season over). Approval pending.

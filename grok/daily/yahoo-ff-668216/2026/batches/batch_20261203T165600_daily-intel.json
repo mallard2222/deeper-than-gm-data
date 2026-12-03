@@ -1,0 +1,31 @@
+{
+ "run": "deeper-than-daily-intelligence-report",
+ "league": "yahoo-ff-668216",
+ "team_id": 8,
+ "run_started_ct": "2026-12-03T16:56-06:00",
+ "nfl_week_note": "NFL Week 13: TNF KC@LAR Thu 12/3 7:15 PM CT; Sunday 12/6; MNF DAL@SEA. Byes BAL, IND, LV, NYJ.",
+ "collection_status": "partial_failure",
+ "yahoo_access": {"cookie_jar_curl": "failed_302_login", "retrieved_ct": "2026-12-03T16:58:07-06:00", "attempts": 1, "login_attempted": false, "seed_mtime_ct": "2026-11-30T17:37-06:00", "consecutive_failures_on_record": "24+"},
+ "public_sources": "ok (official club injury reports Thu; KC/LAR final; X API insiders/beat; NWS; ESPN JSON secondary)",
+ "collection_window_ct": "2026-12-03T16:58-06:00/2026-12-03T17:01-06:00",
+ "news_window_ct": "2026-12-02T16:55-06:00/2026-12-03T17:01-06:00",
+ "previous_daily_commit": "42ab22760c557137e74b0e7ffc1bb13c919dbf80",
+ "yahoo_transactions_made": false,
+ "w13_opponent": "Baby Arm (inferred, not Yahoo-verified)",
+ "stale_yahoo_fields": {"lineup_roster": "2026-11-15T11:27-06:00", "faab": "34 (unverified since 2026-11-14)", "ownership": "2026-11-10 rosters-lastknown"},
+ "changes": [
+  {"id": "golden-lp-thu", "player": "Matthew Golden", "team": "GB", "owner_lastknown": "Vaqueros", "kind": "fact", "detail": "Ankle LP Wed, LP Thu (packers.com)", "source": "https://www.packers.com/team/injury-report/", "retrieved_ct": "2026-12-03T16:58-06:00", "recommendation": "keep Golden; Rice stays BN (trigger was DNP Thu)", "deadline": "2026-12-03T19:15-06:00", "confidence": "high facts / moderate play"},
+  {"id": "harvey-fp-thu", "player": "RJ Harvey", "team": "DEN", "owner_lastknown": "Vaqueros IR", "kind": "fact", "detail": "FP Thu; not on active roster yet", "source": "https://x.com/ParkerJGabriel/status/2128621128843395135", "published_ct": "2026-12-03T16:43-06:00", "recommendation": "prepare: K add first; on activation drop Worthy (approval) and move Harvey IR->BN", "deadline": "activation <= Sat ~15:00 CT (inferred)", "confidence": "high"},
+  {"id": "dobbins-fa", "player": "J.K. Dobbins", "kind": "fact", "detail": "cleared waivers, free agent", "source": "https://x.com/AdamSchefter/status/2128597189664411730", "published_ct": "2026-12-03T15:08-06:00", "recommendation": "no action", "confidence": "high"},
+  {"id": "caleb-fp-thu", "player": "Caleb Williams", "team": "CHI", "owner_lastknown": "Vaqueros", "kind": "fact", "detail": "Right finger FP/FP; Thu actual practice", "source": "https://www.chicagobears.com/team/injury-report/ ; https://x.com/BradBiggs/status/2128584932389712281", "recommendation": "start at QB2", "confidence": "high"},
+  {"id": "purdy-good", "player": "Brock Purdy", "team": "SF", "kind": "report", "detail": "seems good to go (Barrows)", "source": "https://x.com/mattbarrows/status/2128600756119097852", "published_ct": "2026-12-03T15:22-06:00", "recommendation": "no action (CMC env stable)", "confidence": "moderate"},
+  {"id": "maye-dnp2", "player": "Drake Maye", "team": "NE", "kind": "fact DNP / unverified OUT", "detail": "DNP Wed+Thu fibula", "source": "https://www.buffalobills.com/team/injury-report/ ; https://x.com/DougKyed/status/2128570706631823517", "recommendation": "supports Bass as K #1", "confidence": "high/low"},
+  {"id": "k-market", "kind": "analysis", "detail": "Bass > Elliott > Stevens > Zvada; McManus only before TNF lock", "recommendation": "act (Andrew approval): $0 FA K add, drop Wan'Dale", "deadline": "ASAP; McManus 2026-12-03T19:15-06:00", "confidence": "moderate"},
+  {"id": "kc-tnf-final", "players": ["Rashee Rice", "Kenneth Walker III"], "kind": "fact", "detail": "Rice FP x3 no designation; Walker FP x3 no designation (opp)", "source": "https://www.chiefs.com/team/injury-report/", "confidence": "high"},
+  {"id": "weather-sun", "kind": "forecast", "detail": "Nashville t-storms 100% gusts 30; Chicago rain ENE 10-25; Denver snow 1-3in; Foxborough partly sunny 45 light", "source": "api.weather.gov", "confidence": "moderate"},
+  {"id": "opp-baby-arm", "kind": "fact", "detail": "Hubbard FP Thu; Higgins LP Thu (Chase minus); Jeremiyah Love designated, not before W15", "confidence": "high facts / moderate ownership"},
+  {"id": "league-wire", "kind": "fact", "detail": "James Cook illness DNP Thu; Skattebo DNP x2; Nabers DNP x2; Montgomery LP x2; DeShon Elliott IR; Luke McCaffrey DNP", "confidence": "high"},
+  {"id": "yahoo-auth", "kind": "collection", "detail": "302 login; 24th+", "recommendation": "Andrew re-auth Yahoo in box browser", "confidence": "high"}
+ ],
+ "not_collected": ["TNF inactives (posted ~17:45 CT)", "Friday game designations", "DEN Thu official column", "SF official table", "all Yahoo data"]
+}

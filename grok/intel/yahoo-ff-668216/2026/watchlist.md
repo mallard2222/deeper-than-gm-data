@@ -406,3 +406,11 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **CLEAR — LaPorta, Judkins, Odunze, McMillan, Collins, Love, CMC:** not on reports. Purdy LP (ankle), Mac Jones LP.
 - **Opponent (Baby Arm, inferred):** Walker off report; Hubbard rest DNP; Jefferson LP; Diggs DNP; Kincaid FP; Higgins DNP (Chase +); J. Love window opened, not before W15; Coleman (BN) ± (Dobbins gone, Harvey back).
 - **League:** Dobbins waived; Gainwell IR (Irving +); Goedert out W13; Legette IR; Brooks active; Pacheco window (DET); Tuten DNP; Mullens SEA QB2; Najee Harris LAC workout.
+
+## 2026-12-03 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 24th+; public sources OK)
+- **DECIDE by Thu 7:15 PM CT / 5:15 PM PT — Golden vs Rice:** Golden ankle LP/LP (packers.com) → not DNP → keep Golden; Rice (FP x3, no designation) stays BN. If Golden ruled out Fri → Odunze WR, Marks W/R.
+- **PREPARE — Harvey (IR):** FP Thu (Gabriel 4:43 PM CT), still not on active 53. K add first; on activation drop Worthy (approval). Judkins RB2 W13. Dobbins cleared waivers (FA).
+- **ACT — K add:** Bass > Elliott > Stevens > Zvada (Maye DNP x2; Nashville storms unchanged). McManus only before TNF lock. Drop Wan'Dale. Availability unknown.
+- **CLEAR — Caleb** (right finger FP/FP, real practice Thu), **Purdy** "good to go" (CMC), LaPorta/Judkins/McMillan/Collins/Love/Odunze not listed.
+- **Opponent (Baby Arm, inferred):** Walker no TNF designation; Hubbard FP; Higgins LP (Chase −); J. Love designated, not before W15.
+- **League:** James Cook illness DNP Thu; Skattebo DNP x2; Nabers DNP x2; Montgomery LP x2; Jacobs expected to play (glove).

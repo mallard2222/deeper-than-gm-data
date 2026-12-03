@@ -386,3 +386,16 @@
   - Caleb right finger — first real CHI practice Thu.
   - Maye official status (Fri).
   - W13 opponent verification (Baby Arm inferred); keeper rules (still unknown; Harvey keeper value TBD).
+
+## 2026-12-03 (daily — partial, Yahoo 302 login, 24th+ on record)
+- Closed:
+  - Golden Thu participation: LP (not DNP) → keep Golden over Rice (Rice trigger not met).
+  - Caleb first real practice: FP Thu.
+  - Purdy: practicing, "seems good to go" (beat report; official status Fri).
+- Open:
+  - Yahoo re-auth (24th+) — blocks K pool, FAAB, lineup, whether any K add/drop already happened.
+  - Andrew's decision on K add (Bass first) + Wan'Dale drop; must precede Harvey activation.
+  - Harvey activation timing (by Sat ~3 PM CT, NFL 4 PM ET deadline — inferred) and W13 workload; Worthy drop approval.
+  - Golden Friday game status (Q expected?) — fallback Odunze→WR / Marks→W/R after TNF.
+  - Maye official status (Fri); TNF inactives (~5:45 PM CT).
+  - W13 opponent verification; keeper rules.
