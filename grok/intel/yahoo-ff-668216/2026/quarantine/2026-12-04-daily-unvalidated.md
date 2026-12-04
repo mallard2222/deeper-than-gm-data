@@ -1,0 +1,11 @@
+# Quarantine — daily 2026-12-04 (unvalidated signals)
+- **Harvey activation Saturday:** Gabriel (beat) says "would happen tomorrow"; the club has not announced it. Roster move not confirmed; Sunday role/workload UNKNOWN.
+- **Harvey Q is a technicality:** Q tag attributed to IR status by Gabriel; official table lists FP x3. Confirmed only that he is on the report.
+- **Golden plays Sunday:** LP x3 + Q does not guarantee he plays; fan/pundit "expected to play" not original.
+- **Maye backup / Bass effect:** NE backup QB not identified; effect on Bass is inference only.
+- **Yahoo illegal-IR lock on Harvey activation:** platform behavior from experience; not verified for this league this season.
+- **TNF post-game injuries:** not searched; no injury found in sources read (absence of evidence).
+- **Weather:** NWS Sunday forecasts 2 days out; Nashville gusts could shift.
+- **W13 opponent = Baby Arm; ownership columns:** last-known (11/10-11/15), not Yahoo-verified.
+- **Kicker team assignments and ranking:** carried forward; K availability UNKNOWN.
+- Ignored: betting/prop spam, aggregator reposts, fan accounts, "ruled out" ESPN feed statuses that are not official.

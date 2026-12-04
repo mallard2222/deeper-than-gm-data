@@ -3,3 +3,4 @@
 - **2026-12-01 daily:** No GB report until Wed 12/2. Saints QB Shough out indefinitely (separated shoulder; Pelissero 12:55 PM CT) → Rattler starts vs GB Sun noon (dome, GB −6.5) — mild matchup plus (inference). Start unless Wed–Fri report changes.
 - **2026-12-02 daily:** Official GB Wed report: Ankle — LP. Watson (concussion/rib) LP, Jacobs (finger) LP. Thu GB report decides; if DNP Thu → Rice in before Thu 7:15 PM CT. Otherwise start @NO (dome, Rattler; Shough 'a few weeks').
 - **2026-12-03 daily:** Official GB Thu report: Ankle LP (Wed LP, Thu LP; Schneidman same). Not DNP → keep Golden over Rice (trigger not met). Fri game status pending; if ruled out after TNF lock → Odunze to WR, Marks to W/R. @NO dome, Rattler QB (Shough DNP x2).
+- **2026-12-04 daily:** Official GB Fri: Ankle LP/LP/LP, QUESTIONABLE (10 GB Q incl. Watson, Jacobs). Keep in; Rice played TNF (locked) so no longer a fallback. If inactive Sun: Odunze WR, Marks W/R. @NO dome, Rattler QB, GB -6.

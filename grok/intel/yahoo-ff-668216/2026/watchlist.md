@@ -414,3 +414,11 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **CLEAR — Caleb** (right finger FP/FP, real practice Thu), **Purdy** "good to go" (CMC), LaPorta/Judkins/McMillan/Collins/Love/Odunze not listed.
 - **Opponent (Baby Arm, inferred):** Walker no TNF designation; Hubbard FP; Higgins LP (Chase −); J. Love designated, not before W15.
 - **League:** James Cook illness DNP Thu; Skattebo DNP x2; Nabers DNP x2; Montgomery LP x2; Jacobs expected to play (glove).
+
+## 2026-12-04 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 25th+; public sources OK; Friday final designations)
+- **WATCH — Golden:** ankle LP x3, **QUESTIONABLE**. Keep in. Rice already played TNF (locked, not a fallback). If inactive Sun: Odunze WR, Marks W/R. GB inactives ~10:30 AM CT / 8:30 AM PT.
+- **PREPARE — Harvey (IR):** FP x3, Q only for IR status; DEN activation expected Sat (Gabriel). K add first; on activation drop Worthy (approval). Deadline ~Sat 3 PM CT / 1 PM PT (inferred).
+- **ACT — K add:** Bass > Elliott > Stevens > Zvada. Maye OUT (NE backup UNKNOWN). Nashville gusts 35. Drop Wan'Dale. Availability unknown. Stops: Stevens/Zvada noon CT, Elliott 3:05 PM CT, Bass 3:25 PM CT.
+- **CLEAR — Caleb** (FP x3, no status), Odunze (not listed; Loveland OUT), Purdy good to go (CMC; Deebo OUT), LaPorta/Judkins/McMillan/Collins/Marks/Love not listed.
+- **Opponent (Baby Arm, inferred):** Walker played TNF (20-60-1, 3-40); Hubbard FP; Higgins Q/FP; Burrow Q; J. Love out to W15+.
+- **League:** Skattebo OUT, Tracy DOUBTFUL, Nabers Q; Cook/Montgomery FP; Penix Q; Beck OUT (Slovis); Lock out for season (SEA).

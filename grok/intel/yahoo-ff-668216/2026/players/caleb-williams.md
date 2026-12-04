@@ -1,0 +1,1 @@
+- **2026-12-04 daily:** CHI Fri: right finger FP x3, no game status. Start. Loveland OUT; JAX WR Washington/RB Tuten/TE Strange out. Chicago Sun rain, ENE 5-20 mph.

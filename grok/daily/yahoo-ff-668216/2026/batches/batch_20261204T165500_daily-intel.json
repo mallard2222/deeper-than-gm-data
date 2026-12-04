@@ -1,0 +1,37 @@
+{
+ "run": "deeper-than-daily-intelligence-report",
+ "league": "yahoo-ff-668216",
+ "team_id": 8,
+ "run_started_ct": "2026-12-04T16:55-06:00",
+ "nfl_week_note": "NFL Week 13: Sunday 12/6; SNF HOU@PIT; MNF DAL@SEA. TNF KC 17 LAR 10. Byes BAL, IND, LV, NYJ.",
+ "collection_status": "partial_failure",
+ "yahoo_access": {
+  "result": "302 to login.yahoo.com",
+  "retrieved_ct": "2026-12-04T16:55:20-06:00",
+  "consecutive_failures": "25th+",
+  "attempts": 1,
+  "login_attempted": false
+ },
+ "public_sources": "ok (Friday official club reports with game statuses; X API insiders/beat; NWS; ESPN JSON secondary)",
+ "collection_window_ct": "2026-12-04T16:55-06:00/2026-12-04T17:02-06:00",
+ "news_window_ct": "2026-12-03T17:01-06:00/2026-12-04T17:02-06:00",
+ "previous_daily_commit": "b6727eae",
+ "yahoo_transactions_made": false,
+ "w13_opponent": "Baby Arm (inferred, not Yahoo-verified)",
+ "changes": [
+  "Golden QUESTIONABLE (LP x3); Rice locked/no fallback",
+  "Harvey FP x3, Q (IR); activation expected Sat per Gabriel",
+  "Maye OUT (official)",
+  "K ranking unchanged Bass>Elliott>Stevens>Zvada; Nashville gusts 35",
+  "Caleb FP x3 no status; Loveland OUT",
+  "Purdy good to go; Deebo OUT",
+  "TNF: KC 17-10; Downs 8-86, Rice 4-52, Worthy 3-55",
+  "League: Skattebo OUT, Nabers Q, Penix Q, Beck OUT, Lock season-ending"
+ ],
+ "not_collected": [
+  "all Yahoo data",
+  "TNF post-game injuries",
+  "NE backup QB",
+  "Harvey Sunday role"
+ ]
+}

@@ -2,3 +2,4 @@
 - **2026-12-01 daily:** KC official Tue report (chiefs.com 2:09 PM page time): Knee — FP Mon and Tue (no game status issued yet). Available for TNF @LAR Thu 7:15 PM CT. Bench in W13 plan (Odunze W/R); W/R fallback only, decision must be made before Thu lock. W14: KC-CIN flexed to noon CT 12/13.
 - **2026-12-02 daily:** FP again on official KC Wed report (all week). W/R fallback only if Golden DNP Thu; locks Thu 7:15 PM CT @LAR.
 - **2026-12-03 daily:** KC final TNF report: Knee FP x3, no game designation. Bench (Golden LP/LP, not DNP). Lock 7:15 PM CT tonight.
+- **2026-12-04 daily:** Played TNF KC 17-10 W: 4 rec / 52 yds on 7 tgts (ESPN box, secondary). FP x3, no designation. BN, locked; no longer a Golden fallback.

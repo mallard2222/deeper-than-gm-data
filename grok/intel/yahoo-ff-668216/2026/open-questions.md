@@ -399,3 +399,12 @@
   - Golden Friday game status (Q expected?) — fallback Odunze→WR / Marks→W/R after TNF.
   - Maye official status (Fri); TNF inactives (~5:45 PM CT).
   - W13 opponent verification; keeper rules.
+
+## 2026-12-04 daily
+- Resolved: Maye official OUT (fibula); Golden Fri status = QUESTIONABLE; Purdy good to go; Caleb/Odunze/LaPorta/Judkins/McMillan/Collins clean.
+- Open:
+  - Yahoo re-auth (25th+) — blocks K pool, FAAB, lineup, whether any K add/drop already happened.
+  - Andrew's decision on K add (Bass first) + Wan'Dale drop; must precede Harvey activation (expected Sat).
+  - Harvey activation (Sat, ~3 PM CT deadline inferred) and W13 role; Worthy drop approval.
+  - Golden active/inactive Sun (~10:30 AM CT); fallback Odunze WR / Marks W/R.
+  - NE backup QB and Bass impact; TNF post-game injuries; W13 opponent verification; keeper rules.

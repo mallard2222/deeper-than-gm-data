@@ -14,3 +14,4 @@
 - **2026-11-30 daily:** W12 final: 13-55 rush, 5-26-1 TD rec on 6 tgt (~16.6 computed; ESPN box). SF 20-17. Shanahan Mon: Purdy "a chance" to practice Wed, "not sure yet" (ESPN Wagoner/SF Chronicle). W13 @NYG Sun noon CT.
 - **2026-12-01 daily:** No new SF report (first Wed). Purdy "50/50" for W13 @NYG attributed to Garafolo via fan relay only — quarantined. Start W13.
 - **2026-12-02 daily:** Not on SF injury reporting; Purdy returned to practice LP (ankle), Mac Jones LP (ankle) (Shanahan via Rapoport 1:25 PM CT). Start W13 @NYG.
+- **2026-12-04 daily:** SF Fri: CMC rest FP/FP, no designation. Purdy FP Fri, good to go (Shanahan/Schefter); Deebo OUT; Mac Jones Q.
