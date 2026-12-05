@@ -422,3 +422,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **CLEAR — Caleb** (FP x3, no status), Odunze (not listed; Loveland OUT), Purdy good to go (CMC; Deebo OUT), LaPorta/Judkins/McMillan/Collins/Marks/Love not listed.
 - **Opponent (Baby Arm, inferred):** Walker played TNF (20-60-1, 3-40); Hubbard FP; Higgins Q/FP; Burrow Q; J. Love out to W15+.
 - **League:** Skattebo OUT, Tracy DOUBTFUL, Nabers Q; Cook/Montgomery FP; Penix Q; Beck OUT (Slovis); Lock out for season (SEA).
+
+## 2026-12-05 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 26th+; public sources OK; Saturday roster moves)
+- **ACT — Harvey activated from IR (official 3:38 PM CT).** Fix Yahoo IR first: drop Worthy, Harvey IR→BN (approval). BN in W13 (Judkins RB2); late-swap option (DEN 3:05 PM CT). ROS/keeper up.
+- **ACT — K add (after IR fix):** Bass > Elliott > Stevens > Zvada. DeVito starts for NE; BUF −8.5/44.5, Foxborough fair. Nashville storms, gusts 30. Drop Wan'Dale. Stops: noon / 3:05 / 3:25 PM CT.
+- **WATCH — Golden:** no Sat change, Q. GB elevated only DT Mazi Smith. Inactives ~10:30 AM CT / 8:30 AM PT.
+- **WATCH — Purdy (not ours; CMC context):** Q personal; Inman says flying Sat, presumes start.
+- **CLEAR — Caleb, Odunze, LaPorta, Judkins, McMillan (CAR), Collins, Marks, Love, WAS DEF:** no Sat changes.
+- **Opponent (Baby Arm, inferred):** Burrow/Higgins Q, expected to play; CIN elevated Clifford (secondary).
+- **League:** Jadarian Price ACL (Charbonnet up); Herbert starts; Pacheco OUT; Bigsby OUT; Doubs/Jalen McMillan/Dyami Brown activated; Aiyuk W14; Carlson MIA.

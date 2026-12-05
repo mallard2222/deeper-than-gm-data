@@ -5,3 +5,4 @@
 - **2026-11-30 daily:** W12 final: 12-42 rush, 2-24 rec on 2 tgt (~7.6 computed) vs Marks ~6.8. Watson out for season (Browns official 11/30); Shedeur Sanders QB1 (Monken), no veteran expected. W13 vs CIN Sun noon CT — RB2 candidate with Henry on bye. Role intact; offense downgrade (inference).
 - **2026-12-02 daily:** Not on CLE Wed report. W13 RB2 vs CIN (noon CT); NWS Cleveland rain likely after 1 PM ET. Harvey (DEN) return is the only competing option.
 - **2026-12-03 daily:** Not on CLE Thu report. RB2 W13 (Cleveland rain after 1 PM, NWS). Harvey not yet activated.
+- **2026-12-05 daily:** No Sat change. RB2 vs CIN noon CT; Harvey now on BN as late-swap option (DEN 3:05 PM CT).

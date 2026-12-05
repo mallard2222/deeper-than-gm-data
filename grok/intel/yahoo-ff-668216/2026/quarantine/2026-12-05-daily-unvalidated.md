@@ -1,0 +1,11 @@
+# Quarantine — daily 2026-12-05 (unvalidated signals)
+- **Yahoo IR-slot lock after Harvey activation:** platform behavior from experience; not verified for this league (Yahoo blocked).
+- **Yahoo drop of TNF-locked players (Worthy/Rice/Downs):** not verified whether Yahoo allows it mid-week.
+- **Harvey W13 role/workload:** "expected to play" (Schefter) / "good to go" (Gabriel); no snap/role info.
+- **Purdy starts:** Inman "presume[s]"; team has not confirmed; aggregator claims baby born — not original.
+- **Golden plays Sunday:** no-WR-elevation inference only; still Q.
+- **CIN elevated Clifford / Burrow "expected to play" / Knight OUT:** secondary accounts (CincyJungle, CBoxSports, BJCooper859); official CIN post not retrieved.
+- **Watson cleared protocol; Wan'Dale Robinson on IR, done for year; Dobbins could sign Mon:** fantasycouch aggregator only.
+- **W13 opponent = Baby Arm; ownership columns:** last-known (11/10–11/15), not Yahoo-verified.
+- **Kicker team assignments and ranking:** carried forward; K availability UNKNOWN.
+- Ignored: betting/prop spam, AI-generated "update" replies, syndicated NY Post/CA Post repeats, unrelated spam surfaced by keyword search.

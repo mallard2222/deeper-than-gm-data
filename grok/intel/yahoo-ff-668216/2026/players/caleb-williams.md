@@ -1,1 +1,2 @@
 - **2026-12-04 daily:** CHI Fri: right finger FP x3, no game status. Start. Loveland OUT; JAX WR Washington/RB Tuten/TE Strange out. Chicago Sun rain, ENE 5-20 mph.
+- **2026-12-05 daily:** No Sat change. Start. Chicago Sun rain 80-95%, NE/NNE 10-15 mph, 51F (NWS 3:31 PM CT). CHI −3, total 43.5.

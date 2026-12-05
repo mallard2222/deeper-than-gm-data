@@ -9,3 +9,4 @@
 - **2026-11-30 daily (5:50 PM CT addendum):** **ACTIVE** — not on official Panthers inactive list (panthers.com, page time "06:48 PM"). TB S Winfield Jr. inactive.
 - **2026-12-01 daily:** CAR to activate RB Jonathon Brooks from IR this week (Fowler 12:45 PM CT) — no effect on McMillan. W13 @MIN Sun 3:25 PM CT (dome).
 - **2026-12-02 daily:** Not on CAR report. Legette IR (rest of reg season) → target share +; Brooks activated, Hubbard rest DNP. W13 @MIN (dome).
+- **2026-12-05 daily:** No Sat change. Note: TB activated *Jalen* McMillan (different player). W13 @MIN 3:25 PM CT (dome).

@@ -408,3 +408,11 @@
   - Harvey activation (Sat, ~3 PM CT deadline inferred) and W13 role; Worthy drop approval.
   - Golden active/inactive Sun (~10:30 AM CT); fallback Odunze WR / Marks W/R.
   - NE backup QB and Bass impact; TNF post-game injuries; W13 opponent verification; keeper rules.
+
+## 2026-12-05 daily
+- Resolved: Harvey activated from IR (official, Sat 3:38 PM CT); NE starter = Tommy DeVito (patriots.com Fri); Sat roster-move deadline behaved as inferred (~3 PM CT).
+- Open:
+  - Yahoo re-auth (26th+) — blocks IR fix, K add, FAAB, lineup verification.
+  - Andrew's approval: drop Worthy + Harvey IR→BN, then $0 K add (Bass first) dropping Wan'Dale. Does Yahoo allow dropping TNF-locked Worthy?
+  - Golden active/inactive Sun (~10:30 AM CT); Purdy team confirmation; Harvey W13/ROS role.
+  - W13 opponent verification; keeper rules.

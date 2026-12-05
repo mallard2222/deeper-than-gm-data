@@ -1,0 +1,6 @@
+# Yahoo access attempt — daily 2026-12-05 (single attempt, per instructions)
+Retrieved: 2026-12-05 14:57:54 PST (box clock America/Los_Angeles) = 4:57:54 PM CT
+Target: https://football.fantasysports.yahoo.com/f1/668216/8 (team 8 page), curl, browser UA, no redirect following, no login attempted.
+Jar: Netscape jar built from /home/box/agent-data/chrome-cookie-seed.json (seed mtime 2026-11-30 3:37 PM PST = 5:37 PM CT, NOT refreshed; 57 yahoo-domain cookies; values not printed or stored; temp jar 0600 in /tmp, deleted immediately).
+Result: HTTP 302 -> https://login.yahoo.com/config/login?noprompt=1&.src=Fantasy&.intl=us&... (login redirect; query params beyond .src/.intl omitted)
+No retry, no login, no circumvention. One request total. 26th+ consecutive failure.

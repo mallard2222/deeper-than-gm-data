@@ -16,3 +16,4 @@
 - **2026-11-28 daily:** No designation. CLE SNF forecast light rain ~100% PoP, 48F, S 9 mph (NWS) — mild kicking negative. Bowers Q (Schefter 3:18 PM CT).
 - **2026-11-29 daily:** SNF @CLE: rain 98-99%, 45-46F, SE/S 8-9 mph (NWS 2:01 PM CT; rain observed 4:40 PM CT) — mild kicking negative. No designation. No alternative K known (Yahoo down). KC switched to Justin Tucker over Butker (league K market).
 - **2026-11-30 daily:** W12 final: FG 54/38/43 (3/3), XP 1/1 (~13 computed). **LV bye W13** → no other K on roster; K add needed (drop Wan'Dale Robinson; Andrew approval + Yahoo).
+- **2026-12-05 daily:** LV bye W13; still no other K. K add after Harvey IR fix (Bass > Elliott > Stevens > Zvada). Possible fallback drop if Worthy can't be dropped (Andrew's call).

@@ -14,3 +14,4 @@
 - **2026-11-30 daily:** Season over (no change). **Default drop for the W13 K add** (Gay on LV bye) — needs Andrew approval + Yahoo.
 - **2026-12-02 daily:** Still the planned K-add drop (season over). Needs Andrew approval + Yahoo.
 - **2026-12-03 daily:** Still the planned drop for the K add (season over). Approval pending.
+- **2026-12-05 daily:** Still the planned K-add drop, now step 2 after the Harvey IR fix. Aggregator says on IR, done for year (unverified; moot).

@@ -4,3 +4,4 @@
 - **2026-12-02 daily:** Official GB Wed report: Ankle — LP. Watson (concussion/rib) LP, Jacobs (finger) LP. Thu GB report decides; if DNP Thu → Rice in before Thu 7:15 PM CT. Otherwise start @NO (dome, Rattler; Shough 'a few weeks').
 - **2026-12-03 daily:** Official GB Thu report: Ankle LP (Wed LP, Thu LP; Schneidman same). Not DNP → keep Golden over Rice (trigger not met). Fri game status pending; if ruled out after TNF lock → Odunze to WR, Marks to W/R. @NO dome, Rattler QB (Shough DNP x2).
 - **2026-12-04 daily:** Official GB Fri: Ankle LP/LP/LP, QUESTIONABLE (10 GB Q incl. Watson, Jacobs). Keep in; Rice played TNF (locked) so no longer a fallback. If inactive Sun: Odunze WR, Marks W/R. @NO dome, Rattler QB, GB -6.
+- **2026-12-05 daily:** No Sat update; still QUESTIONABLE (ankle LP x3). GB elevated only DT Mazi Smith (no WR). Keep in; if inactive: Odunze WR, Marks W/R. GB inactives ~10:30 AM CT / 8:30 AM PT Sun.
