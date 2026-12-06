@@ -431,3 +431,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **CLEAR — Caleb, Odunze, LaPorta, Judkins, McMillan (CAR), Collins, Marks, Love, WAS DEF:** no Sat changes.
 - **Opponent (Baby Arm, inferred):** Burrow/Higgins Q, expected to play; CIN elevated Clifford (secondary).
 - **League:** Jadarian Price ACL (Charbonnet up); Herbert starts; Pacheco OUT; Bigsby OUT; Doubs/Jalen McMillan/Dyami Brown activated; Aiyuk W14; Carlson MIA.
+
+## 2026-12-06 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 27th+; public sources OK; W13 game day, late games in progress)
+- **CLEAR — Golden:** active, 6-136-1; ankle Q-to-return 2:46 PM CT, returned ~2:51 PM CT. Watch GB Wed report.
+- **WATCH — Harvey:** active, 3-16 rush + 3-16 rec through Q3; Coleman 10-51 leads (timeshare). Yahoo IR/BN status UNKNOWN.
+- **PREPARE — W14 waivers (~Wed 12/9 3:40 AM CT, inferred):** verify IR fix/K add happened; Gay back from bye (K stream maybe unnecessary); candidates Pat Bryant (DEN WR), Mariota (if Daniels out).
+- **K results (box):** Bass 1 FG + XP (half); Elliott 4 XP (Q3); Stevens 2/2 FG + 2 XP; **Zvada = NYG** (correction).
+- **CLEAR — Love/Caleb/CMC/Judkins/Odunze/LaPorta:** played, final. Collins SNF. McMillan in progress.
+- **Opponent (Baby Arm, inferred):** Higgins late scratch; Chase 12-172; Jefferson big half; Dak/Lamb/Darnold MNF, Metcalf SNF.
+- **League:** Daniels ankle (tests Mon); Penix shoulder (Dalton); Gibbs ankle likely OK; Sewell MCL; Schwesinger out for season.

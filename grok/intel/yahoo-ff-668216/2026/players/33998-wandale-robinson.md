@@ -15,3 +15,4 @@
 - **2026-12-02 daily:** Still the planned K-add drop (season over). Needs Andrew approval + Yahoo.
 - **2026-12-03 daily:** Still the planned drop for the K add (season over). Approval pending.
 - **2026-12-05 daily:** Still the planned K-add drop, now step 2 after the Harvey IR fix. Aggregator says on IR, done for year (unverified; moot).
+- **2026-12-06 daily:** Drop status UNKNOWN (Yahoo blocked).

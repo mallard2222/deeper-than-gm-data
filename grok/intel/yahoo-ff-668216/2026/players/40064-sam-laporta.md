@@ -7,3 +7,4 @@
 - **2026-11-26 daily:** CHI@DET Final (CHI 39-35): LaPorta 4 rec 44 yds 1 TD on 5 tgt (ESPN box). Bears TE Loveland out (knee).
 - **2026-11-30 daily:** TE fill for W13 (Warren IND bye). DET @ATL Sun noon CT (dome). No new injury news.
 - **2026-12-02 daily:** Not on DET Wed report. W13 TE start @ATL (dome). Pacheco practice window opened (DET RB).
+- **2026-12-06 daily:** Final @ATL: 3-23 on 7 tgt. Gibbs ankle (likely OK), Sewell MCL.

@@ -416,3 +416,11 @@
   - Andrew's approval: drop Worthy + Harvey IR→BN, then $0 K add (Bass first) dropping Wan'Dale. Does Yahoo allow dropping TNF-locked Worthy?
   - Golden active/inactive Sun (~10:30 AM CT); Purdy team confirmation; Harvey W13/ROS role.
   - W13 opponent verification; keeper rules.
+
+## 2026-12-06 daily
+- Resolved: Golden active and played (6-136-1; brief ankle scare, returned); Purdy played (Q removed Sat night); Harvey active W13; Zvada's team = NYG (prior Nashville grouping wrong).
+- Open:
+  - Yahoo re-auth (27th+) — did Worthy drop / Harvey IR→BN / K add happen? Actual W13 lineup and score?
+  - Golden ankle severity (GB Wed report); Daniels tests Mon; Harvey snap share.
+  - W14 K need given Gay returns from bye; W14 waiver targets and processing clock (Wed ~3:40 AM CT inferred).
+  - How/when Allgeier joined ARI (box only). W13 opponent verification; keeper rules.

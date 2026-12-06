@@ -6,3 +6,4 @@
 - **2026-12-02 daily:** Not on CLE Wed report. W13 RB2 vs CIN (noon CT); NWS Cleveland rain likely after 1 PM ET. Harvey (DEN) return is the only competing option.
 - **2026-12-03 daily:** Not on CLE Thu report. RB2 W13 (Cleveland rain after 1 PM, NWS). Harvey not yet activated.
 - **2026-12-05 daily:** No Sat change. RB2 vs CIN noon CT; Harvey now on BN as late-swap option (DEN 3:05 PM CT).
+- **2026-12-06 daily:** Final vs CIN: 12-57 rush, 2-27 rec (CLE won 27-10).

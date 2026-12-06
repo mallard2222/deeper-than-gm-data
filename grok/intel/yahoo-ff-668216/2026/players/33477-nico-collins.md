@@ -19,3 +19,4 @@
 - **2026-11-23 daily:** W12 vs BAL Sun 11/29 12:00 PM CT. No injury news.
 - **2026-11-25 daily:** No designation per an aggregator (statgrades, which cites ESPN + nflverse official). The official HOU table wasn't populated at retrieval, so this is secondary only. W12 vs BAL Sun 12:00 PM CT (dome). Start.
 - **2026-12-02 daily:** Not on Texans Wed report. SNF @PIT; NWS Pittsburgh rain Sun evening.
+- **2026-12-06 daily:** SNF @PIT 7:20 PM CT; no designation; HOU inactives after this report.
