@@ -6,3 +6,4 @@
 - **2026-12-04 daily:** Official GB Fri: Ankle LP/LP/LP, QUESTIONABLE (10 GB Q incl. Watson, Jacobs). Keep in; Rice played TNF (locked) so no longer a fallback. If inactive Sun: Odunze WR, Marks W/R. @NO dome, Rattler QB, GB -6.
 - **2026-12-05 daily:** No Sat update; still QUESTIONABLE (ankle LP x3). GB elevated only DT Mazi Smith (no WR). Keep in; if inactive: Odunze WR, Marks W/R. GB inactives ~10:30 AM CT / 8:30 AM PT Sun.
 - **2026-12-06 daily:** Active W13 (official inactives did not list him). Final 6-136-1 on 9 tgt @NO (GB 33-20). Ankle: Q to return 2:46 PM CT (@packers), returned ~2:51 PM CT (ESPN PBP Q4 6:55). Watch GB Wed report.
+- **2026-12-07 daily:** ESPN/NFL.com/packers.com: aggravated LEFT ankle (first hurt 11/25 @LAR) in Q4 Sun, limped off twice, medical tent, returned; said ankle felt good. 1,028 yds season. No Mon GB injury news. W14 vs BUF SNF 7:20 PM CT; watch Wed 12/9 report.

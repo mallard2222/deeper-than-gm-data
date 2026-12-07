@@ -17,3 +17,4 @@
 - **2026-12-04 daily:** SF Fri: CMC rest FP/FP, no designation. Purdy FP Fri, good to go (Shanahan/Schefter); Deebo OUT; Mac Jones Q.
 - **2026-12-05 daily:** Purdy Q (personal; didn't travel Fri). Inman Sat 2:14 PM CT: flying, presumes he starts (team unconfirmed). CMC starts regardless @NYG noon CT.
 - **2026-12-06 daily:** Final @NYG: 15-95 rush, 5-43-1 rec. Purdy played (Q removed Sat night), 4 TD.
+- **2026-12-07 daily:** No new injury news (search). W14 vs LAR.

@@ -20,3 +20,4 @@
 - **2026-11-29 daily:** 7-13 rush, 4-35 rec on 7 tgt (~6.8 computed). Montgomery 13-35 + 2-14 — committee confirmed (Marks pass-down). Whether he was in W/R is unknown (Yahoo down). ROS: low-end flex while Montgomery healthy (inference).
 - **2026-11-30 daily:** No news. W13 @PIT SNF Sun 7:20 PM CT — RB2/W-R candidate with Henry on bye (committee with Montgomery).
 - **2026-12-02 daily:** Texans RB Montgomery (foot) LP on Wed report — minor workload note. Bench.
+- **2026-12-07 daily:** Final @PIT: 10-45 rush, 2-14 rec. W14 @WSH.

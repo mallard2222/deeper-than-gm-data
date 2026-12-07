@@ -440,3 +440,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **CLEAR — Love/Caleb/CMC/Judkins/Odunze/LaPorta:** played, final. Collins SNF. McMillan in progress.
 - **Opponent (Baby Arm, inferred):** Higgins late scratch; Chase 12-172; Jefferson big half; Dak/Lamb/Darnold MNF, Metcalf SNF.
 - **League:** Daniels ankle (tests Mon); Penix shoulder (Dalton); Gibbs ankle likely OK; Sewell MCL; Schwesinger out for season.
+
+## 2026-12-07 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 28th+; public sources OK; W13 Monday, MNF not started)
+- **WATCH — Caleb:** mallet finger (R middle, throwing), taped 4–6 wk; HC unconcerned (ESPN 12/7). Start W14 @MIA; check CHI Wed report.
+- **WATCH — Golden:** aggravated L ankle Q4 Sun, returned, "felt good"; no Mon update. GB Wed 12/9 report decides W14 (BUF @ GB SNF).
+- **PREPARE — W14 waivers (~Wed 12/9 3:40 AM CT, inferred):** IR fix first if not done; **Pat Bryant** (DEN WR, 8-115-2) if FA — drop Wan'Dale, FAAB TBD (approval). Mariota OFF (Daniels MRI clean). Gay back (LAC @ LV) → K streamer droppable.
+- **Harvey:** final 4-17 + 5-49-1 (TD); Coleman 18-90-1 leads; timeshare (snap split unverified).
+- **CLEAR — McMillan** 5-94-1; **Collins** 3-15 healthy; **Marks** 10-45; **Nix** (BN) 3 TD; CMC/Henry/Warren/Downs no news.
+- **Opponent W14 DUGASM (inferred, 11/10 roster):** Kyren toe (secondary); Bijan w/ Dalton (Penix OUT); Pickens/Myers MNF.
+- **League:** Gibbs low-ankle DTD; Sewell ~6 wk; Hurts IR; KC Tucker; LAC fired OC McDaniel. W14 byes ARI, DAL.

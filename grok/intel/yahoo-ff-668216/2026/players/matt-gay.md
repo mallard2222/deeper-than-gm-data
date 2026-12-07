@@ -18,3 +18,4 @@
 - **2026-11-30 daily:** W12 final: FG 54/38/43 (3/3), XP 1/1 (~13 computed). **LV bye W13** → no other K on roster; K add needed (drop Wan'Dale Robinson; Andrew approval + Yahoo).
 - **2026-12-05 daily:** LV bye W13; still no other K. K add after Harvey IR fix (Bass > Elliott > Stevens > Zvada). Possible fallback drop if Worthy can't be dropped (Andrew's call).
 - **2026-12-06 daily:** Bye W13 (IND). Returns W14 → K stream may be unnecessary; decide once Yahoo visible.
+- **2026-12-07 daily:** Back from W13 bye; W14 LAC @ LV. Streamer K (if added) droppable.

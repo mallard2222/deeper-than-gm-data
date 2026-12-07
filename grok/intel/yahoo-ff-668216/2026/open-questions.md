@@ -424,3 +424,12 @@
   - Golden ankle severity (GB Wed report); Daniels tests Mon; Harvey snap share.
   - W14 K need given Gay returns from bye; W14 waiver targets and processing clock (Wed ~3:40 AM CT inferred).
   - How/when Allgeier joined ARI (box only). W13 opponent verification; keeper rules.
+
+## 2026-12-07 daily
+- Resolved: Daniels MRI clean, expected to practice (Mariota no longer relevant); Caleb finger = mallet finger, 4–6 wk taped, HC unconcerned; Penix OUT W14; Gibbs low-ankle sprain DTD; Collins healthy post-SNF.
+- Open:
+  - Yahoo re-auth (28th+) — IR fix / K add / Wan'Dale drop status; W13 result; FAAB; Pat Bryant availability.
+  - Golden ankle on GB Wed 12/9 report; Caleb CHI Wed report.
+  - Harvey snap share (primary source); W14 waiver clock (Wed ~3:40 AM CT inferred).
+  - MNF DAL@SEA outcome (7:15 PM CT) for W13 vs Baby Arm; W14 opponent DUGASM verification; keeper rules.
+  - How/when Allgeier→ARI and Montgomery→HOU happened (box/injury table only).
