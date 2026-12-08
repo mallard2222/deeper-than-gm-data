@@ -433,3 +433,12 @@
   - Harvey snap share (primary source); W14 waiver clock (Wed ~3:40 AM CT inferred).
   - MNF DAL@SEA outcome (7:15 PM CT) for W13 vs Baby Arm; W14 opponent DUGASM verification; keeper rules.
   - How/when Allgeier→ARI and Montgomery→HOU happened (box/injury table only).
+
+## 2026-12-08 daily
+- Resolved: MNF final SEA 36–10 (Baby Arm's Dak/Lamb/Darnold modest; no injuries); DAL bye W14 confirmed (Pickens out for DUGASM); Nacua out for season (confirmed old news, ESPN 11/21); McVay confirmed Kyren's toe limits workload.
+- Open:
+  - Yahoo re-auth (29th+) — IR fix / K add / Wan'Dale drop status; W13 result vs Baby Arm; FAAB; Pat Bryant availability; actual waiver clock.
+  - Andrew's call on a Pat Bryant claim (+ FAAB amount) before ~Wed 3:40 AM CT.
+  - Golden ankle and Caleb finger on Wed 12/9 GB/CHI reports; Harvey snap share (primary source).
+  - Gibbs W14 status (Pacheco activation); Mixon to SEA?; W14 opponent DUGASM verification; keeper rules.
+  - Allgeier→ARI and Montgomery→HOU history still not researched.

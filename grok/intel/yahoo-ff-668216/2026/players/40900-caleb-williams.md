@@ -21,3 +21,4 @@
 - **2026-12-01 daily:** No CHI injury news Tuesday (Cronin/Hoge media pieces only); ESPN status still "Questionable" (abdomen bruise, 11/26). First CHI report Wed. W13 QB2 lean unchanged; ESPN forecast shows rain at Soldier Field 5 days out (low confidence).
 - **2026-12-02 daily:** Official CHI Wed report (estimated; no practice): Right finger — FP. Abdomen no longer listed. Start as W13 QB2; NWS Chicago Sun rain 53°F. Nix fallback only if LP/DNP Thu–Fri.
 - **2026-12-03 daily:** Right finger FP Wed (est.) / FP Thu (actual practice; Biggs X 2:19 PM CT). Start at QB2 W13. Chicago Sun rain, ENE 10–25 mph (NWS) — mild passing downgrade.
+- **2026-12-08 daily:** No new finger news Tue (mallet finger, taped 4–6 wk; HC unconcerned 12/7). CHI Wed report next. W14 @MIA noon CT, 78°F. Lean QB2 over Mendoza (LAC @ LV).

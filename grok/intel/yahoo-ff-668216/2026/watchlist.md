@@ -449,3 +449,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **CLEAR — McMillan** 5-94-1; **Collins** 3-15 healthy; **Marks** 10-45; **Nix** (BN) 3 TD; CMC/Henry/Warren/Downs no news.
 - **Opponent W14 DUGASM (inferred, 11/10 roster):** Kyren toe (secondary); Bijan w/ Dalton (Penix OUT); Pickens/Myers MNF.
 - **League:** Gibbs low-ankle DTD; Sewell ~6 wk; Hurts IR; KC Tucker; LAC fired OC McDaniel. W14 byes ARI, DAL.
+
+## 2026-12-08 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 29th+ (plain fetch, no creds); public OK; W13 complete)
+- **ACT — Yahoo check before W14 waivers (~Wed 12/9 3:40 AM CT, inferred):** IR fix first if not done.
+- **PREPARE — Pat Bryant** claim (drop Wan'Dale; FAAB your call, suggested ~$8–15, low confidence), if FA. Public rostered 6.4–13%; Deeper Than UNKNOWN.
+- **WATCH — Golden / Caleb:** no Mon/Tue news; GB + CHI Wed 12/9 reports. BUF@GB SNF 32°F; CHI@MIA 78°F.
+- **Harvey:** Payton praised receiving; Coleman featured (Gazette). PPR flex W14 @NYJ.
+- **MNF final SEA 36–10:** Dak 193/1/2 INT, Lamb 5-99-1, Darnold 137 (Baby Arm); W13 result UNKNOWN.
+- **Opponent W14 DUGASM (inferred):** Pickens on DAL bye; Kyren toe limiting workload (McVay), Corum 78%; Bijan w/ Dalton; Nacua out for season (old, confirmed).
+- **League:** Gibbs DTD, Pacheco activation hinges on him (Vaki handcuff); SEA worked out Mixon; Van Ginkel out for season; K Gay back W14 (LAC @ LV).
