@@ -1,0 +1,10 @@
+# Yahoo access attempt — W14 Wednesday waiver reconciliation 2026-12-09
+Retrieved: 2026-12-09 ~7:57 AM CT (box clock America/Chicago)
+Method: plain public HTTP GET (bot httpFetch), no cookies, no credentials, redirects followed to the login page.
+Targets:
+1. https://football.fantasysports.yahoo.com/f1/668216/8
+   Result: final URL https://login.yahoo.com/ (Fantasy src). HTTP status of the login page: 200. No team data.
+2. https://football.fantasysports.yahoo.com/f1/668216/transactions
+   Result: final URL https://login.yahoo.com/ (Fantasy src). HTTP status of the login page: 200. No transaction data.
+No retry. No login. No cookie jar. League pages are private.
+Streak: continues 29th+ consecutive Yahoo failure recorded 2026-12-08 daily.

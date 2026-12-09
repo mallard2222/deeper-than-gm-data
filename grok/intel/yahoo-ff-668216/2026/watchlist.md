@@ -458,3 +458,10 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **MNF final SEA 36–10:** Dak 193/1/2 INT, Lamb 5-99-1, Darnold 137 (Baby Arm); W13 result UNKNOWN.
 - **Opponent W14 DUGASM (inferred):** Pickens on DAL bye; Kyren toe limiting workload (McVay), Corum 78%; Bijan w/ Dalton; Nacua out for season (old, confirmed).
 - **League:** Gibbs DTD, Pacheco activation hinges on him (Vaki handcuff); SEA worked out Mixon; Van Ginkel out for season; K Gay back W14 (LAC @ LV).
+
+
+## 2026-12-09 (W14 Wednesday waiver reconciliation ~7:57 AM CT — PENDING: Yahoo login wall)
+- **PENDING — W14 waiver results:** not observed. Submitted none on record; success/fail/pending unknown. Pending is not acquired.
+- **PREPARE (unchanged, needs OK) — Pat Bryant:** still the recorded W14 idea (drop Wan'Dale; ~$8–15 suggested, low confidence). Availability and outcome UNKNOWN.
+- **FAAB:** last known $34 (11/14), unverified.
+- **Carry:** IR fix / Worthy drop / K add / Wan'Dale drop still unverified. Golden and Caleb Wed practice reports still the W14 health check (not collected this run).

@@ -1,0 +1,26 @@
+{
+ "run_id": "outcome-yahoo-ff-668216-2026-W14-2026-12-09-001",
+ "routine": "Deeper Than Wednesday waiver reconciliation",
+ "automation_id": "a7ca1e13-ea7a-5a46-8e0d-5d8e2bef007b",
+ "fired_at_utc": "2026-12-09T13:56:08Z",
+ "checked_at_ct": "2026-12-09T07:57-06:00",
+ "league": "yahoo-ff-668216",
+ "team_id": 8,
+ "nfl_week": 14,
+ "status": "PENDING",
+ "yahoo_access": "plain GET ended on login.yahoo.com; no league data",
+ "execution_record": "none for W14",
+ "claims": {
+  "recommended": "Pat Bryant, drop Wan'Dale Robinson, suggested ~$8-15 (daily 2026-12-08; needs Andrew OK)",
+  "submitted": "none on record",
+  "processed_successfully": "none verified",
+  "failed": "none verified",
+  "pending": "unknown"
+ },
+ "faab_remaining_last_known": "$34 (2026-11-14, unverified)",
+ "yahoo_actions_taken": [],
+ "bounded_later_retry": "daily intelligence report 2026-12-09 4:54 PM CT",
+ "package": "grok/waivers/yahoo-ff-668216/2026/W14-2026-12-08/",
+ "commit_sha": null,
+ "push": null
+}

@@ -124,3 +124,15 @@
 - **Evidence:** [RECOMMENDATION](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/RECOMMENDATION.md) · [weekly-package.json](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/weekly-package.json) · [sources](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/evidence/sources.md) · [kickers](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/data/kickers-W01-W12-league-points.csv)
 - **W12 review:** Kaleb Johnson $3–8 rec (11/24) was never submitted; he scored 3.7 → no-claim outcome fine. See [learning loop](../../../waivers/yahoo-ff-668216/2026/W13-2026-12-01/learning-loop.md).
 - **Approval:** none. **Actor:** none. **Execution:** none. **Outcome:** pending.
+
+
+## `outcome-yahoo-ff-668216-2026-W14-2026-12-09-001` — W14 Wednesday waiver reconciliation (pending)
+- **Date:** 2026-12-09, ~7:56–8:00 AM CT. Automation a7ca1e13-ea7a-5a46-8e0d-5d8e2bef007b (fired 2026-12-09T13:56:08Z). **No Yahoo actions.**
+- **Execution record:** none for W14. No W14 Tuesday desk folder (Tuesday desk paused). Ledger has no rows after W10.
+- **Recommended (daily 2026-12-08, unchanged):** Pat Bryant, drop Wan'Dale Robinson, suggested ~$8–15, needs Andrew's OK. Not an approval.
+- **Submitted:** none on record. **Processed successfully:** none verified. **Failed:** none verified. **Pending:** unknown.
+- **Yahoo:** plain GET of team 8 and transactions ended on login.yahoo.com at ~7:57 AM CT. No league data.
+- **FAAB:** last known $34 (2026-11-14), unverified.
+- **League-wide claims, competing bids, new drops:** not collected.
+- **Record:** [W14 reconciliation](../../../waivers/yahoo-ff-668216/2026/W14-2026-12-08/waiver-reconciliation-2026-12-09-0754CT.md)
+- **Boundary:** earlier recommendations and snapshots unchanged. Does not authorize claims, drops, IR, or lineup moves.

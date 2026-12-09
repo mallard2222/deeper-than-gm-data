@@ -442,3 +442,14 @@
   - Golden ankle and Caleb finger on Wed 12/9 GB/CHI reports; Harvey snap share (primary source).
   - Gibbs W14 status (Pacheco activation); Mixon to SEA?; W14 opponent DUGASM verification; keeper rules.
   - Allgeier→ARI and Montgomery→HOU history still not researched.
+
+
+## 2026-12-09 W14 Wednesday waiver reconciliation (PENDING — Yahoo login wall, ~7:57 AM CT)
+- Open:
+  - Did Yahoo process W14 waivers, and what were Vaqueros' results? Unknown. No W14 execution record; no submitted claim on record.
+  - Pat Bryant: recommended, not approved on record, outcome unknown.
+  - FAAB remaining (last known $34 on 11/14).
+  - League-wide winning claims, competing bids, newly dropped players, waiver-clear time.
+  - Whether the IR fix, Worthy drop, K add, and Wan'Dale drop happened.
+  - Yahoo sign-in in the box browser still needed for a read-only reconcile.
+- Later bounded check: daily intelligence report 2026-12-09 4:54 PM CT.

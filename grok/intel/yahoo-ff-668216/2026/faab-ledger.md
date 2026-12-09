@@ -49,3 +49,9 @@ All changes match visible winning prices. Details: [W10 reconciliation](../../..
 ## 2026-11-24 W12 Tuesday desk — NO NEW SNAPSHOT (Yahoo blocked since 11/15)
 - Vaqueros: last read **$34** (11/14, unchanged after the $0 Worthy FA add). It hasn't been re-verified, and no Vaqueros spend is known since then.
 - League: last full snapshot is the W10 table above (11/11). W11 (11/18) claims and spends are **unknown**, not $0.
+
+
+## 2026-12-09 W14 Wednesday waiver reconciliation — NO NEW SNAPSHOT
+- Yahoo plain GET ended on the login page (~7:57 AM CT). No FAAB column read.
+- Vaqueros: last known **$34** (2026-11-14). Unverified. No Vaqueros spend is known since then; unknown is not $0.
+- League: last full snapshot remains the W10 table (2026-11-11). W11–W14 spends unknown.
