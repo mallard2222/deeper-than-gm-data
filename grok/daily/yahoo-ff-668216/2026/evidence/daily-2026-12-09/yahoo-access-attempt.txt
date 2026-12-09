@@ -1,0 +1,5 @@
+# Yahoo access attempt — daily 2026-12-09 (single attempt)
+Retrieved: 2026-12-09 16:58:52 CST (box clock America/Chicago) = 4:58 PM CT
+Target: https://football.fantasysports.yahoo.com/f1/668216/8 (team 8 page), plain curl, browser UA, NO cookies/credentials (per dispatch: plain public HTTP fetch only), no redirect following.
+Result: HTTP 302 -> https://login.yahoo.com/config/login (query params omitted); empty body.
+League pages are private; no public data returned. No retry, no login, no cookie jar used. 30th+ consecutive Yahoo failure (31st+ counting this morning's W14 reconciliation attempt ~7:57 AM CT). Last successful Yahoo pull: 2026-11-15 ~11:27 AM CT.

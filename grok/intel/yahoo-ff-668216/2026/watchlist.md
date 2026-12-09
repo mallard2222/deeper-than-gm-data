@@ -465,3 +465,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **PREPARE (unchanged, needs OK) — Pat Bryant:** still the recorded W14 idea (drop Wan'Dale; ~$8–15 suggested, low confidence). Availability and outcome UNKNOWN.
 - **FAAB:** last known $34 (11/14), unverified.
 - **Carry:** IR fix / Worthy drop / K add / Wan'Dale drop still unverified. Golden and Caleb Wed practice reports still the W14 health check (not collected this run).
+
+## 2026-12-09 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 30th+ (plain fetch, no creds); public OK; W14 Wed reports)
+- **ACT — Yahoo check:** W14 waiver results (incl. Pat Bryant), IR fix, FAAB — all UNKNOWN.
+- **PREPARE — W/R: Marks** (Montgomery season-ending IR → HOU lead RB) over **Judkins (concussion protocol, DNP Wed)** / Harvey. Deadline Sun 12/13 noon CT.
+- **PREPARE — Golden:** LP (est., walkthrough), LaFleur "doing fine." Start if Fri FP/no designation; if Q after LP, swap Odunze/Rice pre-noon (SNF, no late pivot).
+- **CLEAR — Caleb** off report (start QB2 @MIA); DEN all FP (Harvey, Nix, Bryant); Rice FP; CMC vet rest; Love/Collins/Warren/LaPorta/Henry/McMillan/Odunze/Downs not listed. Gay: LV report pending.
+- **PREPARE (if FA) — Pat Bryant** FA add, drop Wan'Dale; your OK; before Sun noon CT.
+- **Opponent W14 DUGASM (inferred):** Kyren DNP Wed (toe, McVay); Bijan w/ Dalton (Penix IR); Kelce/Purdy not listed; Pickens bye.
+- **League:** Gibbs no walkthrough, Pacheco FP; Tyreek Hill suspended rest of 2026; Mixon SEA PS; Skattebo/Kamara/Hubbard DNP.

@@ -19,3 +19,4 @@
 - **2026-12-05 daily:** LV bye W13; still no other K. K add after Harvey IR fix (Bass > Elliott > Stevens > Zvada). Possible fallback drop if Worthy can't be dropped (Andrew's call).
 - **2026-12-06 daily:** Bye W13 (IND). Returns W14 → K stream may be unnecessary; decide once Yahoo visible.
 - **2026-12-07 daily:** Back from W13 bye; W14 LAC @ LV. Streamer K (if added) droppable.
+- **2026-12-09 daily:** LV 'No Injuries Reported' on NFL.com at retrieval (may be unposted). W14 vs LAC 3:05 PM CT, dome. Check Thu LV report.

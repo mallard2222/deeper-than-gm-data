@@ -453,3 +453,14 @@
   - Whether the IR fix, Worthy drop, K add, and Wan'Dale drop happened.
   - Yahoo sign-in in the box browser still needed for a read-only reconcile.
 - Later bounded check: daily intelligence report 2026-12-09 4:54 PM CT.
+
+## 2026-12-09 daily (~5 PM CT — PARTIAL, Yahoo 302 30th+)
+- Open:
+  - W14 waiver results (Pat Bryant; any Vaqueros claim), FAAB, IR fix/Worthy/K/Wan'Dale — still UNKNOWN (Yahoo).
+  - Judkins: clears concussion protocol by Fri/Sat?
+  - Golden: Thu/Fri participation and Friday game status.
+  - Gay: LV Thu report (not posted Wed).
+  - Who owns David Montgomery in Deeper Than (IR slot impact for that manager)?
+  - Kyren Thu/Fri (opponent); Gibbs W14 status (league).
+  - W14 opponent DUGASM verification; keeper rules.
+- Resolved: Caleb finger off the injury report (CHI Wed); Montgomery season over (IR); Penix IR (Dalton starts); Harvey/Nix/Bryant healthy (DEN all FP).

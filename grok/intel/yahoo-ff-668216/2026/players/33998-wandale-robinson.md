@@ -17,3 +17,4 @@
 - **2026-12-05 daily:** Still the planned K-add drop, now step 2 after the Harvey IR fix. Aggregator says on IR, done for year (unverified; moot).
 - **2026-12-06 daily:** Drop status UNKNOWN (Yahoo blocked).
 - **2026-12-08 daily:** Still the natural drop for a W14 claim (Pat Bryant), if still rostered. Yahoo status UNKNOWN.
+- **2026-12-09 daily:** Still the natural drop for any add (Pat Bryant if FA). Yahoo status UNKNOWN.

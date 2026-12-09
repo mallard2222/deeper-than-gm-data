@@ -21,3 +21,4 @@
 - **2026-11-30 daily:** No news. W13 @PIT SNF Sun 7:20 PM CT — RB2/W-R candidate with Henry on bye (committee with Montgomery).
 - **2026-12-02 daily:** Texans RB Montgomery (foot) LP on Wed report — minor workload note. Bench.
 - **2026-12-07 daily:** Final @PIT: 10-45 rush, 2-14 rec. W14 @WSH.
+- **2026-12-09 daily:** David Montgomery to season-ending IR (foot; Schefter 10:48 AM CT). Marks not on HOU report. Secondary: ~16 carries/g in 4 Montgomery absences; 449 yds on 124 car season. Now HOU lead RB: W14 @WAS noon CT → W/R lean over Judkins (protocol)/Harvey. ROS + keeper value up.

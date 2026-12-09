@@ -18,3 +18,4 @@
 - **2026-12-05 daily:** Purdy Q (personal; didn't travel Fri). Inman Sat 2:14 PM CT: flying, presumes he starts (team unconfirmed). CMC starts regardless @NYG noon CT.
 - **2026-12-06 daily:** Final @NYG: 15-95 rush, 5-43-1 rec. Purdy played (Q removed Sat night), 4 TD.
 - **2026-12-07 daily:** No new injury news (search). W14 vs LAR.
+- **2026-12-09 daily:** Wed DNP = routine vet rest day (Barrows 3:33 PM CT; Wagoner 4:57 PM CT). W14 vs LAR 3:25 PM CT. Start.

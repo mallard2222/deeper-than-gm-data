@@ -8,3 +8,4 @@
 - **2026-12-06 daily:** Active W13 (official inactives did not list him). Final 6-136-1 on 9 tgt @NO (GB 33-20). Ankle: Q to return 2:46 PM CT (@packers), returned ~2:51 PM CT (ESPN PBP Q4 6:55). Watch GB Wed report.
 - **2026-12-07 daily:** ESPN/NFL.com/packers.com: aggravated LEFT ankle (first hurt 11/25 @LAR) in Q4 Sun, limped off twice, medical tent, returned; said ankle felt good. 1,028 yds season. No Mon GB injury news. W14 vs BUF SNF 7:20 PM CT; watch Wed 12/9 report.
 - **2026-12-08 daily:** No Mon/Tue GB injury news found. First W14 report Wed 12/9. BUF @ GB SNF Sun 7:20 PM CT; forecast 32°F mostly cloudy (ESPN/AccuWeather, 5 days out). Public ranks still WR1-tier upside.
+- **2026-12-09 daily:** Official GB Wed report (estimated; walkthrough only): ankle — LIMITED. LaFleur 'doing fine' (Demovsky 11:30 AM CT). Lean start vs BUF SNF 7:20 PM CT (31°F mostly clear). SNF = no late pivot; Fri report decides (Q after LP → consider Odunze/Rice pre-noon).
