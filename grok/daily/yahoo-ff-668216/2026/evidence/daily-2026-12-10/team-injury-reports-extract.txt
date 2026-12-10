@@ -1,0 +1,325 @@
+# Official team injury reports, Week 14 (Wed 12/9 + Thu 12/10 participation) — team-site pages https://www.<team>.com/team/injury-report/week/reg-14
+Retrieved: 2026-12-10 ~5:07-5:09 PM CT (plain curl, HTTP 200 all). Each page shows both teams in that game. Blank Thu column = that team's Thursday report not yet ingested on the page at retrieval (LAR, HOU, DEN). Friday column/game statuses not yet issued (Fri 12/11).
+NOTE: the NFL.com league page https://www.nfl.com/injuries/league/2026/reg14 (retrieved 5:05 and 5:06 PM CT) still showed WEDNESDAY participation for most teams (e.g., Tank Dell DNP, Deebo DNP, CMC DNP), so team-site pages + team/beat posts were used for Thursday.
+
+## Parsed tables (player | pos | injury | Wed | Thu | Fri | game status)
+== ir-49ers.com.html 20
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Keenan Allen | WR | Not injury related - resting player | DNP | FP |  | UNSPECIFIED
+Mike Evans | WR | Achilles | DNP | DNP |  | UNSPECIFIED
+Dre Greenlaw | LB | Not injury related - resting player | DNP | FP |  | UNSPECIFIED
+Mac Jones | QB | Ankle | LP | LP |  | UNSPECIFIED
+Christian McCaffrey | RB | Not injury related - resting player | DNP | FP |  | UNSPECIFIED
+Siran Neal | DB | Knee, Foot | LP | LP |  | UNSPECIFIED
+Dominick Puni | OL | Knee | DNP | DNP |  | UNSPECIFIED
+Deebo Samuel Sr. | WR | Shoulder | DNP | LP |  | UNSPECIFIED
+Upton Stout | CB | Shoulder | LP | LP |  | UNSPECIFIED
+Fred Warner | LB | Not injury related - resting player | DNP | FP |  | UNSPECIFIED
+Trent Williams | T | Not injury related - resting player | DNP | FP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Matthew Stafford | QB | Right Elbow | FP |  |  | UNSPECIFIED
+Coleman Shelton | C | Hamstring | LP |  |  | UNSPECIFIED
+Kam Curl | SAF | Toe | LP |  |  | UNSPECIFIED
+Kyren Williams | RB | Toe | DNP |  |  | UNSPECIFIED
+Myles Garrett | LB | Hamstring/Knee | DNP |  |  | UNSPECIFIED
+Omar Speights | LB | Knee | DNP |  |  | UNSPECIFIED
+Tutu Atwell | WR | Illness | DNP |  |  | UNSPECIFIED
+== ir-chicagobears.com.html 18
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Josh Blackwell | DB | Ankle | DNP | DNP |  | UNSPECIFIED
+Colston Loveland | TE | Knee | DNP | DNP |  | UNSPECIFIED
+D'Andre Swift | RB | Knee | LP | LP |  | UNSPECIFIED
+Kyler Gordon | DB | Shoulder | FP | FP |  | UNSPECIFIED
+Hayden Large | TE | Abdomen | FP | FP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Ollie Gordon II | RB | Ankle | DNP | DNP |  | (-)
+Austin Jackson | OT | Elbow / Knee | DNP | DNP |  | (-)
+Jared Wayne | WR | Quad | DNP | DNP |  | (-)
+Zayne Anderson | SAF | Neck | LP | LP |  | (-)
+Julius Brents | CB | Neck / Shoulder | LP | LP |  | (-)
+Trey Moore | LB | Ankle | LP | LP |  | (-)
+Dante Trader Jr. | SAF | Groin / Quad | LP | LP |  | (-)
+Malik Willis | QB | Groin | LP | LP |  | (-)
+Jackson Woodard | LB | Shoulder | LP | LP |  | (-)
+Aaron Brewer | C | Shoulder | FP | FP |  | (-)
+Chop Robinson | LB | Knee | FP | FP |  | (-)
+== ir-clevelandbrowns.com.html 29
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Derek Barnett | DE | Hamstring | LP | LP |  | UNSPECIFIED
+Denzel Boston | WR | Quad | LP | LP |  | UNSPECIFIED
+KC Concepcion | WR | Hamstring | LP | LP |  | UNSPECIFIED
+Malachi Corley | WR | Quad | LP | LP |  | UNSPECIFIED
+Harold Fannin Jr. | TE | Groin | DNP | LP |  | UNSPECIFIED
+Mason Graham | DT | Shoulder, Ankle | DNP | LP |  | UNSPECIFIED
+Mike Hall Jr. | DT | Ankle | LP | LP |  | UNSPECIFIED
+Tytus Howard | T | Knee | DNP | LP |  | UNSPECIFIED
+Elgton Jenkins | C/G | Knee, Groin | DNP | LP |  | UNSPECIFIED
+Jerry Jeudy | WR | Hip | LP | LP |  | UNSPECIFIED
+Quinshon Judkins | RB | Concussion | DNP | DNP |  | UNSPECIFIED
+Toriano Pride Jr. | CB | Concussion | DNP | LP |  | UNSPECIFIED
+Quincy Williams | LB | Ankle | LP | LP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Matthew Bergeron | G | Back | FP | LP |  | UNSPECIFIED
+Zachariah Branch | WR | Hamstring | LP | LP |  | UNSPECIFIED
+Sydney Brown | SAF | Calf | LP | LP |  | UNSPECIFIED
+Gervon Dexter Sr. | DT | Knee | LP | DNP |  | UNSPECIFIED
+Jahan Dotson | WR | Hamstring | LP | LP |  | UNSPECIFIED
+Samson Ebukam | DE | Hamstring | LP | LP |  | UNSPECIFIED
+DeMarcco Hellams | SAF | Foot | LP | LP |  | UNSPECIFIED
+Kyle Pitts | TE | Foot | LP | DNP |  | UNSPECIFIED
+Billy Bowman Jr. | CB | Hamstring | DNP | DNP |  | UNSPECIFIED
+Beaux Collins | WR | Concussion | DNP | DNP |  | UNSPECIFIED
+LaCale London | DE | Hip | DNP | DNP |  | UNSPECIFIED
+Za'Darius Smith | DE | Not injury related - resting player | DNP | FP |  | UNSPECIFIED
+Jawaan Taylor | OT | Not injury related - resting player | (-) | DNP |  | UNSPECIFIED
+Cameron Williams | OT | Illness | (-) | DNP |  | UNSPECIFIED
+== ir-packers.com.html 16
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Aaron Banks | G | Elbow / Shoulder | DNP | LP |  | UNSPECIFIED
+Jonathan Ford | DT | Calf | LP | LP |  | UNSPECIFIED
+Matthew Golden | WR | Ankle | LP | LP |  | UNSPECIFIED
+Josh Jacobs | RB | Finger / Ankle | LP | LP |  | UNSPECIFIED
+Jacob Monk | C/G | Quadricep | LP | LP |  | UNSPECIFIED
+Skyy Moore | WR | Rib | DNP | DNP |  | UNSPECIFIED
+Collin Oliver | EDGE | Calf | LP | LP |  | UNSPECIFIED
+Micah Parsons | EDGE | Knee | LP | LP |  | UNSPECIFIED
+Lukas Van Ness | EDGE | Toe / Biceps | DNP | DNP |  | UNSPECIFIED
+Christian Watson | WR | Rib | LP | LP |  | UNSPECIFIED
+Kevin Zeitler | G | Back / Ankle | FP | FP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Dion Dawkins | OT | Personal | DNP | FP |  | UNSPECIFIED
+Greg Rousseau | LB | Knee | DNP | DNP |  | UNSPECIFIED
+T.J. Sanders | DT | Shoulder | FP | FP |  | UNSPECIFIED
+== ir-houstontexans.com.html 23
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Kayshon Boutte | WR |  | DNP |  |  | UNSPECIFIED
+Trent Brown | T |  | DNP |  |  | UNSPECIFIED
+Tank Dell | WR |  | DNP |  |  | UNSPECIFIED
+Aireontae Ersery | T |  | DNP |  |  | UNSPECIFIED
+Blake Fisher | T |  | FP |  |  | UNSPECIFIED
+Jake Hansen | LB |  | DNP |  |  | UNSPECIFIED
+Danielle Hunter | DE |  | DNP |  |  | UNSPECIFIED
+Brevin Jordan | TE |  | FP |  |  | UNSPECIFIED
+Kamari Lassiter | CB |  | FP |  |  | UNSPECIFIED
+Kayden McDonald | DT |  | LP |  |  | UNSPECIFIED
+Nikko Remigio | WR |  | LP |  |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Treylon Burks | WR | Hip | FP | FP |  | UNSPECIFIED
+Sam Cosmi | OT | Knee | DNP | FP |  | UNSPECIFIED
+Jayden Daniels | QB | Ankle/Left Hand/Left Elbow | LP | FP |  | UNSPECIFIED
+Austin Ekeler | RB | Knee | FP | FP |  | UNSPECIFIED
+Frankie Luvu | LB | Illness | DNP | LP |  | UNSPECIFIED
+Jordan Magee | LB | Ankle | LP | DNP |  | UNSPECIFIED
+Luke McCaffrey | WR | Neck | DNP | DNP |  | UNSPECIFIED
+Lucas Patrick | C | Back | LP | FP |  | UNSPECIFIED
+Amik Robertson | CB | Ankle | DNP | LP |  | UNSPECIFIED
+Antonio Williams | WR | Knee | DNP | DNP |  | UNSPECIFIED
+== ir-denverbroncos.com.html 4
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Nate Adkins | TE | Neck | FP |  |  | UNSPECIFIED
+Eyioma Uwazurike | DL | Shoulder | FP |  |  | UNSPECIFIED
+Zach Allen | DL | NIR - Rest | LP |  |  | UNSPECIFIED
+== ir-chiefs.com.html 17
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Chamarri Conner | DB | Hand | FP | FP |  | UNSPECIFIED
+Joshua Ezeudu | OL | Foot | LP | FP |  | UNSPECIFIED
+Patrick Mahomes | QB | Knee/ Right Elbow | FP | FP |  | UNSPECIFIED
+Jaylon Moore | OL | Ankle | LP | FP |  | UNSPECIFIED
+Rashee Rice | WR | Knee | FP | FP |  | UNSPECIFIED
+Trey Smith | G | Ankle | FP | FP |  | UNSPECIFIED
+L'Jarius Sneed | CB | Knee | LP | LP |  | UNSPECIFIED
+R Mason Thomas | DE | Ankle / Quad | FP | FP |  | UNSPECIFIED
+Peter Woods | DL | Neck / Ankle | FP | FP |  | UNSPECIFIED
+Omarr Norman-Lott | DT | Knee | LP | LP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Jonathan Allen | DT | NIR - Rest | DNP | DNP |  | UNSPECIFIED
+Joe Burrow | QB | Ankle / Ribs | LP | FP |  | UNSPECIFIED
+Tee Higgins | WR | Hamstring | LP | FP |  | UNSPECIFIED
+B.J. Hill | DT | NIR - Rest |  | LP |  | UNSPECIFIED
+Demetrius Knight Jr. | LB | Knee | LP | FP |  | UNSPECIFIED
+== ir-panthers.com.html 20
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Patrick Jones II | OLB | Ankle | DNP | DNP |  | UNSPECIFIED
+Darren Waller | TE | Knee | DNP | LP |  | UNSPECIFIED
+Chuba Hubbard | RB | Not injury-related/rest | DNP | FP |  | UNSPECIFIED
+Tommy Tremble | TE | Knee | FP | LP |  | UNSPECIFIED
+Bryce Young | QB | Foot | FP | FP |  | UNSPECIFIED
+Feleipe Franks | TE | Wrist | FP | LP |  | UNSPECIFIED
+Robert Hunt | G | Knee | LP | LP |  | UNSPECIFIED
+Damien Lewis | G | Toe | LP | LP |  | UNSPECIFIED
+Ikem Ekwonu | T | Knee | LP | LP |  | UNSPECIFIED
+Devin Lloyd | LB | Ankle |  | LP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Barion Brown | WR | Knee | DNP | DNP |  | UNSPECIFIED
+CJ Donaldson | RB | Knee | DNP | DNP |  | UNSPECIFIED
+David Edwards | G | Shoulder | LP | FP |  | UNSPECIFIED
+Martin Emerson | CB | Shin | DNP | DNP |  | UNSPECIFIED
+Alvin Kamara | RB | Not injury related - resting player | DNP | FP |  | UNSPECIFIED
+Quincy Riley | CB | Back | LP | FP |  | UNSPECIFIED
+Tyler Shough | QB | Right Shoulder | DNP | DNP |  | UNSPECIFIED
+Charlie Smyth | K | Hip | LP | LP |  | UNSPECIFIED
+== ir-colts.com.html 38
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Micheal Clemons | DE | Toe | FP | FP |  | UNSPECIFIED
+Arden Key | DE | Ankle | DNP | DNP |  | UNSPECIFIED
+Will Mallory | TE | Hamstring | DNP | DNP |  | UNSPECIFIED
+Seth McGowan | RB | Hamstring | LP | DNP |  | UNSPECIFIED
+Andrew Ogletree | TE | Knee | FP | LP |  | UNSPECIFIED
+Grover Stewart | DT | NIR - Rest | (-) | DNP |  | UNSPECIFIED
+Jerry Tillery | DT | Calf | FP | FP |  | UNSPECIFIED
+Jalen Travis | T | Knee | FP | FP |  | UNSPECIFIED
+Charvarius Ward | CB | Knee | FP | FP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Dallas Goedert | TE | Shoulder | DNP | DNP |  | UNSPECIFIED
+Jonathan Jones | DB | Ankle | DNP | DNP |  | UNSPECIFIED
+Elijah Moore | WR | Illness | DNP | FP |  | UNSPECIFIED
+Kelee Ringo | CB | Hamstring | DNP | DNP |  | UNSPECIFIED
+Jeremiah Trotter Jr. | LB | Concussion/Elbow | DNP | DNP |  | UNSPECIFIED
+Riq Woolen | CB | Quad | DNP | DNP |  | UNSPECIFIED
+Jihaad Campbell | LB | Knee | LP | LP |  | UNSPECIFIED
+Marcus Epps | SAF | Foot | LP | LP |  | UNSPECIFIED
+Jalyx Hunt | LB | Shoulder/Ankle | LP | FP |  | UNSPECIFIED
+Drew Kendall | C | Heel | LP | LP |  | UNSPECIFIED
+Jordan Mailata | OT | Ankle | LP | FP |  | UNSPECIFIED
+Quinyon Mitchell | CB | Quad | LP | LP |  | UNSPECIFIED
+Kenny Moore II | CB | Foot | LP | LP |  | UNSPECIFIED
+DeVonta Smith | WR | Glute/Elbow | LP | LP |  | UNSPECIFIED
+Byron Young | DT | Knee/Groin | LP | LP |  | UNSPECIFIED
+Saquon Barkley | RB | Neck | FP | FP |  | UNSPECIFIED
+Tank Bigsby | RB | Abdomen | FP | FP |  | UNSPECIFIED
+Jalen Carter | DT | Hand/Neck | FP | FP |  | UNSPECIFIED
+Michael Carter II | CB | Abdomen | FP | FP |  | UNSPECIFIED
+Britain Covey | WR | Shoulder | FP | FP |  | UNSPECIFIED
+Arnold Ebiketie | LB | Oblique | FP | FP |  | UNSPECIFIED
+Jonathan Greenard | LB | Ankle | FP | FP |  | UNSPECIFIED
+Tanner McKee | QB | Rib | FP | FP |  | UNSPECIFIED
+Joe Milton III | QB | Quad | FP | FP |  | UNSPECIFIED
+Smael Mondon Jr. | LB | Ankle | FP | FP |  | UNSPECIFIED
+Will Shipley | RB | Foot | FP | FP |  | UNSPECIFIED
+Landon Dickerson | G | Knee |  | LP |  | UNSPECIFIED
+== ir-detroitlions.com.html 19
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Jahmyr Gibbs | RB | Ankle | DNP | DNP |  | UNSPECIFIED
+Tyler Lacy | DL | Shoulder | DNP | DNP |  | UNSPECIFIED
+Penei Sewell | T | Knee | DNP | DNP |  | UNSPECIFIED
+Joe Bachie | LB | Knee | (-) | LP |  | UNSPECIFIED
+Derrick Moore | EDGE | Ankle | LP | LP |  | UNSPECIFIED
+Ennis Rakestraw Jr. | CB | Shoulder | LP | LP |  | UNSPECIFIED
+Isiah Pacheco | RB | Back | FP | FP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Terrell Burgess | SAF | Knee | LP | FP |  | UNSPECIFIED
+John Franklin-Myers | DE | Back/Foot | DNP | LP |  | UNSPECIFIED
+Truman Jones | DE | Hamstring | DNP | DNP |  | UNSPECIFIED
+Dan Moore Jr. | OT | Bicep | DNP | DNP |  | UNSPECIFIED
+Jackson Slater | G | Foot | LP | FP |  | UNSPECIFIED
+Carnell Tate | WR | Shoulder | FP | FP |  | UNSPECIFIED
+Alontae Taylor | CB | Neck | FP | FP |  | UNSPECIFIED
+Chandler Zavala | G | Hamstring | LP | LP |  | UNSPECIFIED
+Cordale Flott | CB | Illness | (-) | DNP |  | UNSPECIFIED
+Tony Pollard | RB | Not Injury Related - Rest | (-) | DNP |  | UNSPECIFIED
+== ir-baltimoreravens.com.html 22
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Rashod Bateman | WR | Illness | DNP | DNP |  | UNSPECIFIED
+Calais Campbell | DL | NIR-Rest | DNP | FP |  | UNSPECIFIED
+Jaylinn Hawkins | S | Knee | LP | FP |  | UNSPECIFIED
+Trey Hendrickson | OLB | Elbow | DNP | DNP |  | UNSPECIFIED
+Olaivavega Ioane | G | Hand | LP | FP |  | UNSPECIFIED
+Bilhal Kone | CB | Quadriceps | LP | FP |  | UNSPECIFIED
+Tyler Loop | K | Right Groin | LP | LP |  | UNSPECIFIED
+Nnamdi Madubuike | DL | Hamstring | LP | LP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Ayden Garnes | CB | Personal | (-) | DNP |  | UNSPECIFIED
+Chris Godwin Jr. | WR | Shoulder | DNP | LP |  | UNSPECIFIED
+Bucky Irving | RB | Rest | (-) | DNP |  | UNSPECIFIED
+Calijah Kancey | DT | Ankle | LP | FP |  | UNSPECIFIED
+Ko Kieft | TE | Elbow | FP | FP |  | UNSPECIFIED
+Cody Mauch | G | Knee/Hamstring | DNP | LP |  | UNSPECIFIED
+Jalen McMillan | WR | Knee | FP | FP |  | UNSPECIFIED
+Cade Otton | TE | Thumb | FP | FP |  | UNSPECIFIED
+A'Shawn Robinson | DT | Rest | (-) | LP |  | UNSPECIFIED
+Christian Rozeboom | LB | Finger | FP | FP |  | UNSPECIFIED
+Justin Skule | OT | Calf | (-) | LP |  | UNSPECIFIED
+Antoine Winfield Jr. | SAF | Ankle | DNP | DNP |  | UNSPECIFIED
+== ir-raiders.com.html 25
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Brock Bowers | TE | Ankle | LP | LP |  | UNSPECIFIED
+Adam Butler | DT | Concussion | FP | FP |  | UNSPECIFIED
+Maxx Crosby | DE | Back | DNP | LP |  | UNSPECIFIED
+Nakobe Dean | LB | Elbow | FP | FP |  | UNSPECIFIED
+Tonka Hemingway | DT | Stinger | FP | FP |  | UNSPECIFIED
+Jermod McCoy | CB | Knee | LP | FP |  | UNSPECIFIED
+Darrell Luter Jr. | CB | Hamstring | DNP | DNP |  | UNSPECIFIED
+JJ Pegues | DT | Elbow | FP | DNP |  | UNSPECIFIED
+Quay Walker | LB | Hand | FP | FP |  | UNSPECIFIED
+Treydan Stukes | S | Calf | (-) | FP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Travis Burke | OT | Shoulder | LP | LP |  | UNSPECIFIED
+Derius Davis | WR | Concussion | DNP | FP |  | UNSPECIFIED
+Bud Dupree | OLB | NIR - Rest | (-) | DNP |  | UNSPECIFIED
+Tre Harris | WR | Back | DNP | LP |  | UNSPECIFIED
+Daiyan Henley | LB | Knee | DNP | DNP |  | UNSPECIFIED
+Tony Jefferson | S | NIR - Rest | DNP | FP |  | UNSPECIFIED
+Khalil Mack | OLB | NIR - Rest | DNP | FP |  | UNSPECIFIED
+David Njoku | TE | Shoulder | DNP | LP |  | UNSPECIFIED
+Teair Tart | DT | Illness | (-) | LP |  | UNSPECIFIED
+Logan Taylor | G | Concussion | LP | FP |  | UNSPECIFIED
+Dalvin Tomlinson | DE | NIR - Rest/Knee | DNP | FP |  | UNSPECIFIED
+Kimani Vidal | RB | Knee | DNP | DNP |  | UNSPECIFIED
+Theo Wease Jr. | WR | Groin | LP | DNP |  | UNSPECIFIED
+== ir-commanders.com.html 23
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Treylon Burks | WR | Hip | FP | FP |  | UNSPECIFIED
+Sam Cosmi | G | Knee | DNP | FP |  | UNSPECIFIED
+Jayden Daniels | QB | Ankle/Left Hand/Left Elbow | LP | FP |  | UNSPECIFIED
+Austin Ekeler | RB | Knee | FP | FP |  | UNSPECIFIED
+Frankie Luvu | LB | Illness | DNP | LP |  | UNSPECIFIED
+Jordan Magee | LB | Ankle | LP | DNP |  | UNSPECIFIED
+Luke McCaffrey | WR | Neck | DNP | DNP |  | UNSPECIFIED
+Lucas Patrick | G | Back | LP | FP |  | UNSPECIFIED
+Amik Robertson | CB | Ankle | DNP | LP |  | UNSPECIFIED
+Antonio Williams | WR | Knee | DNP | DNP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Kayshon Boutte | WR |  | DNP |  |  | UNSPECIFIED
+Trent Brown | OT |  | DNP |  |  | UNSPECIFIED
+Tank Dell | WR |  | DNP |  |  | UNSPECIFIED
+Aireontae Ersery | OT |  | DNP |  |  | UNSPECIFIED
+Blake Fisher | OT |  | FP |  |  | UNSPECIFIED
+Jake Hansen | LB |  | DNP |  |  | UNSPECIFIED
+Danielle Hunter | DE |  | DNP |  |  | UNSPECIFIED
+Brevin Jordan | TE |  | FP |  |  | UNSPECIFIED
+Kamari Lassiter | CB |  | FP |  |  | UNSPECIFIED
+Kayden McDonald | DT |  | LP |  |  | UNSPECIFIED
+Nikko Remigio | WR |  | LP |  |  | UNSPECIFIED
+== ir-atlantafalcons.com.html 29
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Matthew Bergeron | OL | Back | FP | LP |  | UNSPECIFIED
+Zachariah Branch | WR | Hamstring | LP | LP |  | UNSPECIFIED
+Sydney Brown | DB | Calf | LP | LP |  | UNSPECIFIED
+Gervon Dexter Sr. | DT | Knee | LP | DNP |  | UNSPECIFIED
+Jahan Dotson | WR | Hamstring | LP | LP |  | UNSPECIFIED
+Samson Ebukam | DE | Hamstring | LP | LP |  | UNSPECIFIED
+DeMarcco Hellams | S | Foot | LP | LP |  | UNSPECIFIED
+Kyle Pitts | TE | Foot | LP | DNP |  | UNSPECIFIED
+Billy Bowman Jr. | CB | Hamstring | DNP | DNP |  | UNSPECIFIED
+Beaux Collins | WR | Concussion | DNP | DNP |  | UNSPECIFIED
+LaCale London | DL | Hip | DNP | DNP |  | UNSPECIFIED
+Za'Darius Smith | DE | Not injury related - resting player | DNP | FP |  | UNSPECIFIED
+Jawaan Taylor | OT | Not injury related - resting player | (-) | DNP |  | UNSPECIFIED
+Cameron Williams | OT | Illness | (-) | DNP |  | UNSPECIFIED
+Player | Position | Injury | Wed | Thu | Fri | Game Status
+Derek Barnett | DE | Hamstring | LP | LP |  | UNSPECIFIED
+Denzel Boston | WR | Quad | LP | LP |  | UNSPECIFIED
+KC Concepcion | WR | Hamstring | LP | LP |  | UNSPECIFIED
+Malachi Corley | WR | Quad | LP | LP |  | UNSPECIFIED
+Harold Fannin Jr. | TE | Groin | DNP | LP |  | UNSPECIFIED
+Mason Graham | DT | Shoulder, Ankle | DNP | LP |  | UNSPECIFIED
+Mike Hall Jr. | DT | Ankle | LP | LP |  | UNSPECIFIED
+Tytus Howard | OT | Knee | DNP | LP |  | UNSPECIFIED
+Elgton Jenkins | C | Knee, Groin | DNP | LP |  | UNSPECIFIED
+Jerry Jeudy | WR | Hip | LP | LP |  | UNSPECIFIED
+Quinshon Judkins | RB | Concussion | DNP | DNP |  | UNSPECIFIED
+Toriano Pride Jr. | CB | Concussion | DNP | LP |  | UNSPECIFIED
+Quincy Williams | LB | Ankle | LP | LP |  | UNSPECIFIED
+
+## Not listed on own team's report (= no injury designation) — last-known Vaqueros: Caleb Williams, Odunze (CHI); Love (GB); Marks, Collins (HOU, Wed table + Thu beat lists); Downs (KC); McMillan (CAR); Warren (IND); LaPorta (DET); Henry (BAL); Gay, Mendoza (LV); Harvey, Nix, Pat Bryant (DEN; Wed table lists only Adkins/Uwazurike/Allen; Gabriel: all 53 FP Thu).
+## DUGASM (inferred W14 opp, 11/10 roster): Kyren Williams (LAR) Wed DNP, Thu not yet posted; Kelce (KC) not listed; Purdy (SF) not listed; Bijan (ATL) not listed (Penix IR); Pickens DAL bye.

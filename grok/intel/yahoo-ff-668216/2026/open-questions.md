@@ -464,3 +464,13 @@
   - Kyren Thu/Fri (opponent); Gibbs W14 status (league).
   - W14 opponent DUGASM verification; keeper rules.
 - Resolved: Caleb finger off the injury report (CHI Wed); Montgomery season over (IR); Penix IR (Dalton starts); Harvey/Nix/Bryant healthy (DEN all FP).
+
+## 2026-12-10 daily (~5 PM CT — PARTIAL, Yahoo 302 31st+)
+- Open:
+  - W14 waiver results (Pat Bryant; any Vaqueros claim), FAAB, IR fix/Worthy/K/Wan'Dale — still UNKNOWN (Yahoo).
+  - Judkins Friday game status (DNP Wed/Thu; protocol not cleared).
+  - Golden Friday participation + game status (LP Wed/Thu).
+  - Kyren Thu/Fri official participation (opponent); Gibbs Fri status (league).
+  - TNF MIN @ NE inactives (not out at cutoff; no known Vaqueros exposure).
+  - Who owns David Montgomery in Deeper Than; W14 opponent DUGASM verification; keeper rules.
+- Resolved: CMC (FP Thu — Wed was rest); Gay (LV report, not listed); Marks healthy (not on HOU Wed/Thu lists).

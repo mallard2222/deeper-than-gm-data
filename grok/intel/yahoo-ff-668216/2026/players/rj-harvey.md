@@ -8,3 +8,4 @@
 - **2026-12-07 daily:** Final W13: 4-17 rush, 5-49-1 rec (27-yd screen TD). Coleman 18-90-1 led. Snaps reported 19 vs 41 of 75 (unverified, quarantined). Timeshare; W14 @NYJ flex. Yahoo IR/BN UNKNOWN (28th+ failure).
 - **2026-12-08 daily:** Payton Mon presser (Mile High Sports): 'great receiving ball skills... good to have him back.' Denver Gazette (analysis): Coleman featured 15–20 carries; Harvey 'Joker' receiving back; Badie 3rd-down pass pro. W14 @NYJ noon CT, 53°F. PPR flex. Yahoo IR/BN UNKNOWN (29th+ failure).
 - **2026-12-09 daily:** Full practice Wed (entire DEN 53 FP — Gabriel 5:00 PM CT; DEN 'No Injuries Reported'). W14 @NYJ. With Judkins in protocol and Marks elevated, Harvey is the W/R alternate behind Marks. Yahoo IR/BN UNKNOWN (30th+).
+- **2026-12-10 daily:** DEN Thu: every 53-man player FP (Gabriel 4:13 PM CT). W/R alternate behind Marks; Yahoo IR/BN UNKNOWN (31st+).

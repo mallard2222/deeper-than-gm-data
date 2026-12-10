@@ -3,3 +3,4 @@
 - **2026-11-28 daily:** No designation; Bowers Q; SNF rain at CLE.
 - **2026-11-29 daily:** Bowers trending OUT (Rapoport "unlikely" 9:46 AM CT; Schefter "guess... no-go" 10:57 AM CT; official Q until ~5:50 PM CT inactives) → mild downgrade. Rain 98-99%, 45-46F. No QB alternative (Love played W12 Wed).
 - **2026-11-30 daily:** W12 final: 11/15, 174, 1 TD, 0 INT, 6 sacks; 8-10 rush (~12.0 computed). Bowers inactive. **LV bye W13** → QB2 Caleb (lean) or Nix.
+- **2026-12-10 daily:** Not on LV Thu report. QB depth only (Love/Caleb start).

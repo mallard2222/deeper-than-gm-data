@@ -8,3 +8,4 @@
 - **2026-12-05 daily:** No Sat change. RB2 vs CIN noon CT; Harvey now on BN as late-swap option (DEN 3:05 PM CT).
 - **2026-12-06 daily:** Final vs CIN: 12-57 rush, 2-27 rec (CLE won 27-10).
 - **2026-12-09 daily:** Concussion protocol — reported symptoms Mon (Monken); DNP Wed (official). Must clear before W14 vs ATL (noon CT, rain 51°F). Treat as not startable unless FP by Fri; Marks takes W/R.
+- **2026-12-10 daily:** Official CLE Thu report: concussion — DNP (2nd straight; Browns 4:36 PM CT). Protocol not cleared. Bench for W14 vs ATL; Marks takes W/R. Fri game status likely Out/Doubtful (inference).

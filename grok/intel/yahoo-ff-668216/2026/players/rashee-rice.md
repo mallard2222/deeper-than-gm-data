@@ -4,3 +4,4 @@
 - **2026-12-03 daily:** KC final TNF report: Knee FP x3, no game designation. Bench (Golden LP/LP, not DNP). Lock 7:15 PM CT tonight.
 - **2026-12-04 daily:** Played TNF KC 17-10 W: 4 rec / 52 yds on 7 tgts (ESPN box, secondary). FP x3, no designation. BN, locked; no longer a Golden fallback.
 - **2026-12-09 daily:** Official Wed report: knee — FULL. W14 @CIN (rain 47°F). Bench/WR fallback if Golden sits.
+- **2026-12-10 daily:** Official KC Thu report: knee — FP (FP/FP). W14 @CIN noon (rain 46°F). WR fallback if Golden sits (Odunze first).

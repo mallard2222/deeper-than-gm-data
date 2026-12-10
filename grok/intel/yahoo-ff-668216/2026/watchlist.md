@@ -474,3 +474,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **PREPARE (if FA) — Pat Bryant** FA add, drop Wan'Dale; your OK; before Sun noon CT.
 - **Opponent W14 DUGASM (inferred):** Kyren DNP Wed (toe, McVay); Bijan w/ Dalton (Penix IR); Kelce/Purdy not listed; Pickens bye.
 - **League:** Gibbs no walkthrough, Pacheco FP; Tyreek Hill suspended rest of 2026; Mixon SEA PS; Skattebo/Kamara/Hubbard DNP.
+
+## 2026-12-10 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 31st+ (plain fetch, no creds); public OK; W14 Thu reports)
+- **ACT — Yahoo check:** W14 waiver results (incl. Pat Bryant), IR fix, FAAB — all UNKNOWN. Before Sun 12/13 noon CT.
+- **PREPARE — W/R: Marks** (healthy, not on HOU report; lead back). **Judkins DNP Wed+Thu (concussion) → bench.** Deadline Sun noon CT.
+- **PREPARE — Golden:** LP Wed+Thu (Thu real practice; only change on GB report = Banks). Start unless Fri DNP/Doubtful/setback → then Odunze pre-noon (SNF, no late pivot). W13 precedent: Q after LP x3, played 6-136-1.
+- **CLEAR — CMC FP Thu** (Wed rest); Caleb not listed; Rice FP/FP; DEN all 53 FP (Harvey, Nix, Bryant); Gay/Mendoza not listed (LV); Love/Collins/Warren/LaPorta/Henry/McMillan/Odunze/Downs not listed. Tank Dell LP (mild Collins dilution).
+- **PREPARE (if FA) — Pat Bryant** FA add, drop Wan'Dale; your OK; before Sun noon CT.
+- **Opponent W14 DUGASM (inferred):** Kyren dressed/stretching Thu (official TBD); Penix Grade 2 AC, targets W18; Kelce/Purdy/Bijan not listed; Pickens bye.
+- **League:** Gibbs DNP x2, Pacheco FP x2 (IR-designated); Daniels FP; Deebo LP; Pitts DNP Thu; Stevenson → MIA; DEN waived Humphrey.

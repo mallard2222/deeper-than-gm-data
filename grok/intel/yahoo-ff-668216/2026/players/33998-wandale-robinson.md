@@ -18,3 +18,4 @@
 - **2026-12-06 daily:** Drop status UNKNOWN (Yahoo blocked).
 - **2026-12-08 daily:** Still the natural drop for a W14 claim (Pat Bryant), if still rostered. Yahoo status UNKNOWN.
 - **2026-12-09 daily:** Still the natural drop for any add (Pat Bryant if FA). Yahoo status UNKNOWN.
+- **2026-12-10 daily:** Still the natural drop for any add (Pat Bryant if FA). Yahoo status UNKNOWN.

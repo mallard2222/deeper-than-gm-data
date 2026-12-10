@@ -19,3 +19,4 @@
 - **2026-12-06 daily:** Final @NYG: 15-95 rush, 5-43-1 rec. Purdy played (Q removed Sat night), 4 TD.
 - **2026-12-07 daily:** No new injury news (search). W14 vs LAR.
 - **2026-12-09 daily:** Wed DNP = routine vet rest day (Barrows 3:33 PM CT; Wagoner 4:57 PM CT). W14 vs LAR 3:25 PM CT. Start.
+- **2026-12-10 daily:** 49ers.com: Wed DNP (not injury related – rest), **Thu FP**. Start @ LAR 3:25 PM CT. Inman: TD in 11 straight games; managed workload with Kaelon Black.

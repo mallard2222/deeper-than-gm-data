@@ -1,0 +1,11 @@
+# Quarantine — daily 2026-12-10 (unvalidated signals)
+- **W14 waiver results / Pat Bryant status / FAAB:** not observed (Yahoo 302). Do not treat any claim as won, lost or pending.
+- **"Watson/Golden upgraded to FULL Thursday" (DynastyAngleFF 2131148677230006328):** CONTRADICTED by packers.com table (Golden LP/LP), by_JBH and Demovsky. Discard.
+- **StatChasers "CMC DNP Thu" (checked 1:29 PM CT):** CONTRADICTED by 49ers.com (Thu FP; Wed DNP was rest). Discard.
+- **TheTexansWire headline "Woody Marks on Wednesday's injury report" (2130802461778608292):** Texans official Wed table and Thu beat lists do not include Marks; article fetch got HTTP 402. Unverified headline phrasing; no injury assumed.
+- **Kyren "back at practice" (Duarte) / "dressed and stretching" (Grosbard):** observation of open portion only; official LAR Thu participation not yet posted.
+- **Marks 18.8 touches / 80.3 yds per game without Montgomery (fantasyfocus, Mike Clay data):** secondary, not verified against box scores.
+- **ESPN "Questionable" labels (Judkins, Golden, Kyren, Gibbs, Dell, Bowers):** ESPN's own labels on Thursday; official game statuses come Friday.
+- **NFL.com league injury page:** lagging (Wednesday data at 5:05–5:06 PM CT); not used for Thursday participation.
+- **Montgomery's Deeper Than owner, W14 opponent DUGASM, opponent rosters (11/10):** unknown/inferred.
+- Ignored: NFLPredicted snap predictions, AI start/sit bots (rotobot_ai, FFIQ), prop/betting posts, fan arguments.
