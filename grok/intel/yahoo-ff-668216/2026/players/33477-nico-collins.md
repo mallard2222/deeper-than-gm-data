@@ -21,3 +21,4 @@
 - **2026-12-02 daily:** Not on Texans Wed report. SNF @PIT; NWS Pittsburgh rain Sun evening.
 - **2026-12-06 daily:** SNF @PIT 7:20 PM CT; no designation; HOU inactives after this report.
 - **2026-12-07 daily:** Final @PIT (L 10-13): 3-15 on 7 tgt; not injured. W14 @WSH (vs our WAS DEF) Sun noon CT.
+- **2026-12-11 daily:** Not on HOU Friday report. Tank Dell FP Fri, Questionable (mild target dilution). Start.

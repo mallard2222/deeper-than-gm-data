@@ -23,3 +23,4 @@
 - **2026-12-07 daily:** Final @PIT: 10-45 rush, 2-14 rec. W14 @WSH.
 - **2026-12-09 daily:** David Montgomery to season-ending IR (foot; Schefter 10:48 AM CT). Marks not on HOU report. Secondary: ~16 carries/g in 4 Montgomery absences; 449 yds on 124 car season. Now HOU lead RB: W14 @WAS noon CT → W/R lean over Judkins (protocol)/Harvey. ROS + keeper value up.
 - **2026-12-10 daily:** Not on HOU Wed/Thu reports (Texans PR 3:28 PM CT; Wilson lists). Lead back @WAS noon CT. Secondary (Mike Clay data via fantasyfocus): 18.8 touches, 80.3 yds/g in 4 full games without Montgomery; 8.4–12.5 fantasy pts. Start at W/R.
+- **2026-12-11 daily:** Not on HOU Friday report (houstontexans.com). Start at W/R @WAS noon CT (replaces OUT Judkins).

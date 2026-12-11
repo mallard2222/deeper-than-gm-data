@@ -14,3 +14,4 @@
 - **2026-11-28 daily:** McMillan cleared (no designation) → Warren is bench under the stated rule unless Andrew prefers the noon hedge. Indoor vs NYG.
 - **2026-11-29 daily:** 6-63 on 9 tgt (~9.3 computed) with Anthony Richardson starting at QB. Bench under 11/28 rule unless Andrew hedged (unknown).
 - **2026-11-30 daily:** **IND bye W13** (ESPN; colts.com 11/29). LaPorta is the TE fill. Richardson expected to stay starter after bye (CBS/RotoWire).
+- **2026-12-11 daily:** Not on IND Friday report (@PHI noon CT).

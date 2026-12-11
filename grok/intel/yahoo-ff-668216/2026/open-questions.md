@@ -474,3 +474,13 @@
   - TNF MIN @ NE inactives (not out at cutoff; no known Vaqueros exposure).
   - Who owns David Montgomery in Deeper Than; W14 opponent DUGASM verification; keeper rules.
 - Resolved: CMC (FP Thu — Wed was rest); Gay (LV report, not listed); Marks healthy (not on HOU Wed/Thu lists).
+
+## 2026-12-11 daily (~5 PM CT — PARTIAL, Yahoo 302 32nd+)
+- Open:
+  - W14 waiver results (Pat Bryant; any Vaqueros claim), FAAB, IR fix/Worthy/K/Wan'Dale — still UNKNOWN (Yahoo).
+  - Lineup actually set in Yahoo (Marks W/R for OUT Judkins) — UNKNOWN.
+  - Rice and CMC official Friday lines (team-site Friday columns blank at cutoff; beat/team posts used).
+  - Gibbs Sunday inactive status (league).
+  - Rice 2027 contract status (expires March per testimony) → keeper implications; keeper rules still unknown.
+  - Who owns David Montgomery in Deeper Than; W14 opponent DUGASM verification.
+- Resolved: Judkins Friday status (OUT); Golden Friday (LP, no designation); Kyren (FP, no designation); Gibbs (Q); TNF MIN 10–NE 9 (no Vaqueros exposure).

@@ -24,3 +24,4 @@
 - **2026-12-08 daily:** No new finger news Tue (mallet finger, taped 4–6 wk; HC unconcerned 12/7). CHI Wed report next. W14 @MIA noon CT, 78°F. Lean QB2 over Mendoza (LAC @ LV).
 - **2026-12-09 daily:** NOT on CHI Wed report (finger dropped; Jahns 4:34 PM CT). Wiederer (The Athletic): plays through mallet finger rest of season, no pain/full feeling. Start QB2 W14 @MIA (82°F).
 - **2026-12-10 daily:** Not listed on CHI Thu report (BearsPR 2:34 PM CT; report unchanged from Wed). Start QB2 @MIA (81°F cloudy).
+- **2026-12-11 daily:** Not on CHI Friday report (Loveland OUT). Start QB2 @MIA (82°F cloudy).

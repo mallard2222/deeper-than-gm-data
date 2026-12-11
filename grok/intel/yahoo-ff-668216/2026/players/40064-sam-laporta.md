@@ -8,3 +8,4 @@
 - **2026-11-30 daily:** TE fill for W13 (Warren IND bye). DET @ATL Sun noon CT (dome). No new injury news.
 - **2026-12-02 daily:** Not on DET Wed report. W13 TE start @ATL (dome). Pacheco practice window opened (DET RB).
 - **2026-12-06 daily:** Final @ATL: 3-23 on 7 tgt. Gibbs ankle (likely OK), Sewell MCL.
+- **2026-12-11 daily:** Lions and LaPorta agreed to 4-yr $76M extension ($37M gtd at signing, $43M total; Fowler 2:35 PM CT, agent announced). Not on DET Fri report. No weekly change; keeper security plus.

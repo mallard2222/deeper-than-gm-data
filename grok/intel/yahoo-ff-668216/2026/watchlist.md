@@ -483,3 +483,13 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **PREPARE (if FA) — Pat Bryant** FA add, drop Wan'Dale; your OK; before Sun noon CT.
 - **Opponent W14 DUGASM (inferred):** Kyren dressed/stretching Thu (official TBD); Penix Grade 2 AC, targets W18; Kelce/Purdy/Bijan not listed; Pickens bye.
 - **League:** Gibbs DNP x2, Pacheco FP x2 (IR-designated); Daniels FP; Deebo LP; Pitts DNP Thu; Stevenson → MIA; DEN waived Humphrey.
+
+## 2026-12-11 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 32nd+ (plain fetch, no creds); public OK; W14 Friday designations)
+- **ACT — Yahoo check:** W14 waiver results (incl. Pat Bryant), IR fix, FAAB — all UNKNOWN. Before Sun 12/13 noon CT.
+- **ACT (lineup) — Judkins OUT (concussion; official CLE Fri) → bench; Marks W/R.** Covered by your standing OUT-player rule; no Yahoo change made by this routine. Deadline Sun noon CT.
+- **START — Golden:** LP x3, **no game designation** (packers.com). Pivot to Odunze only on a Sat/Sun setback report, before noon CT.
+- **CLEAR — CMC** (not on SF Q list); Marks/Collins not listed (Dell Q); Caleb/Odunze, Henry, Warren, LaPorta, Mendoza, Gay, DEN (Harvey/Nix/Bryant) not listed; McMillan FP; Rice FP/FP + "100%" (KC Fri column blank).
+- **Keeper notes:** LaPorta 4-yr $76M DET extension (plus); Rice says contract expires March (2027 team uncertain).
+- **PREPARE (if FA) — Pat Bryant** FA add, drop Wan'Dale; your OK; before Sun noon CT.
+- **Opponent W14 DUGASM (inferred):** Kyren FP Fri, no designation (bone bruise); Kelce/Purdy/Bijan not listed; Penix IR; Pickens bye.
+- **League:** Gibbs Q (DNP/DNP/LP); Pacheco FP x3, Q; NYG healthy; Loveland OUT; Rousseau OUT; TNF MIN 10–NE 9.
