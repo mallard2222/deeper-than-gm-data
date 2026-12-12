@@ -493,3 +493,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **PREPARE (if FA) — Pat Bryant** FA add, drop Wan'Dale; your OK; before Sun noon CT.
 - **Opponent W14 DUGASM (inferred):** Kyren FP Fri, no designation (bone bruise); Kelce/Purdy/Bijan not listed; Penix IR; Pickens bye.
 - **League:** Gibbs Q (DNP/DNP/LP); Pacheco FP x3, Q; NYG healthy; Loveland OUT; Rousseau OUT; TNF MIN 10–NE 9.
+
+## 2026-12-12 (daily ~5 PM CT — PARTIAL: Yahoo 302 login, 33rd+ (plain fetch, no creds); public OK; Saturday moves/weather)
+- **ACT — Yahoo check:** W14 waiver results (incl. Pat Bryant), IR fix, FAAB — all UNKNOWN. Before Sun 12/13 noon CT.
+- **ACT (lineup) — Judkins OUT → bench; Marks W/R** (unchanged; HOU elevated Jawhar Jordan as depth — minor). Deadline Sun noon CT.
+- **START — Golden:** no Saturday change/setback; Odunze pivot only on Sun-morning setback before noon. Lambeau night clear, 20s.
+- **CLEAR — CMC** (49ers.com Fri now official: FP, no designation); Rice (KC Fri column still blank; no news) @CIN rain 96%.
+- **PREPARE (if FA) — Pat Bryant** FA add, drop Wan'Dale; your OK; before Sun noon CT.
+- **Opponent W14 DUGASM (inferred):** Kyren unchanged (FP, no designation).
+- **League:** Pacheco activated from IR (DET) as Gibbs insurance; Gibbs Q, no credible Sat update; Tracy/Bigsby activated; McCord starts for MIA.

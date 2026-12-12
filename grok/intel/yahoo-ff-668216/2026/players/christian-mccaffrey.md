@@ -21,3 +21,4 @@
 - **2026-12-09 daily:** Wed DNP = routine vet rest day (Barrows 3:33 PM CT; Wagoner 4:57 PM CT). W14 vs LAR 3:25 PM CT. Start.
 - **2026-12-10 daily:** 49ers.com: Wed DNP (not injury related – rest), **Thu FP**. Start @ LAR 3:25 PM CT. Inman: TD in 11 straight games; managed workload with Kaelon Black.
 - **2026-12-11 daily:** Not on SF Friday Q list (Puni, Deebo, Evans, Stout — Barrows 3:55 PM CT); Thu FP. Start @ LAR 3:25 PM CT. Myles Garrett expected to play (McVay via RapSheet).
+- **2026-12-12 daily:** 49ers.com Friday column now posted: DNP (rest)/FP/FP, no designation — official confirmation. Start vs LAR 3:25 PM CT.

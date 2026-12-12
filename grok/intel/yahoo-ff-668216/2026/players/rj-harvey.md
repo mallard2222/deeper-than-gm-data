@@ -10,3 +10,4 @@
 - **2026-12-09 daily:** Full practice Wed (entire DEN 53 FP — Gabriel 5:00 PM CT; DEN 'No Injuries Reported'). W14 @NYJ. With Judkins in protocol and Marks elevated, Harvey is the W/R alternate behind Marks. Yahoo IR/BN UNKNOWN (30th+).
 - **2026-12-10 daily:** DEN Thu: every 53-man player FP (Gabriel 4:13 PM CT). W/R alternate behind Marks; Yahoo IR/BN UNKNOWN (31st+).
 - **2026-12-11 daily:** Not on DEN Friday report. W/R alternate behind Marks; Yahoo IR/BN UNKNOWN (32nd+).
+- **2026-12-12 daily:** No change (not on DEN report). W/R alternate behind Marks; Yahoo slot UNKNOWN.

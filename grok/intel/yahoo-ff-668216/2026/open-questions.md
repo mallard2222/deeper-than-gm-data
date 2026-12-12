@@ -484,3 +484,13 @@
   - Rice 2027 contract status (expires March per testimony) → keeper implications; keeper rules still unknown.
   - Who owns David Montgomery in Deeper Than; W14 opponent DUGASM verification.
 - Resolved: Judkins Friday status (OUT); Golden Friday (LP, no designation); Kyren (FP, no designation); Gibbs (Q); TNF MIN 10–NE 9 (no Vaqueros exposure).
+
+## 2026-12-12 daily (~5 PM CT — PARTIAL, Yahoo 302 33rd+)
+- Open:
+  - W14 waiver results (Pat Bryant; any Vaqueros claim), FAAB, IR fix/Worthy/K/Wan'Dale — still UNKNOWN (Yahoo).
+  - Lineup actually set in Yahoo (Marks W/R for OUT Judkins) — UNKNOWN.
+  - Rice official Friday line (chiefs.com Friday column still blank).
+  - Gibbs Sunday inactive status (league); who owns Pacheco in Deeper Than.
+  - Rice 2027 contract status → keeper implications; keeper rules still unknown.
+  - Who owns David Montgomery in Deeper Than; W14 opponent DUGASM verification.
+- Resolved: CMC official Friday line (49ers.com: DNP rest/FP/FP, no designation). No Saturday status changes for any Vaqueros player.

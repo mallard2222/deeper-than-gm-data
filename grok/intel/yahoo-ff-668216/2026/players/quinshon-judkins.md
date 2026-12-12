@@ -10,3 +10,4 @@
 - **2026-12-09 daily:** Concussion protocol — reported symptoms Mon (Monken); DNP Wed (official). Must clear before W14 vs ATL (noon CT, rain 51°F). Treat as not startable unless FP by Fri; Marks takes W/R.
 - **2026-12-10 daily:** Official CLE Thu report: concussion — DNP (2nd straight; Browns 4:36 PM CT). Protocol not cleared. Bench for W14 vs ATL; Marks takes W/R. Fri game status likely Out/Doubtful (inference).
 - **2026-12-11 daily:** Official CLE Fri: concussion DNP x3 → **OUT** vs ATL (designation ~12:20 PM CT; ceasterlingABJ/Grossi; Schefter 2:03 PM CT). Bench; Marks W/R. Sampson/Sanders take CLE work. ROS depends on clearing protocol next week.
+- **2026-12-12 daily:** Still OUT (concussion; CLE page unchanged Sat). Fined $12,537 (chop block) + $14,397 (use of helmet) for W13 plays; NFLPA appealing (Pelissero 3:01 PM CT). CLE elevated RB Hassan Haskins. No fantasy impact beyond W14 zero; bench.

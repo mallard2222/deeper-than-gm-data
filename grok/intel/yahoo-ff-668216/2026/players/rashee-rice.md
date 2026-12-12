@@ -6,3 +6,4 @@
 - **2026-12-09 daily:** Official Wed report: knee — FULL. W14 @CIN (rain 47°F). Bench/WR fallback if Golden sits.
 - **2026-12-10 daily:** Official KC Thu report: knee — FP (FP/FP). W14 @CIN noon (rain 46°F). WR fallback if Golden sits (Odunze first).
 - **2026-12-11 daily:** KC Fri column blank at 4:59 PM CT (FP Wed/Thu); @Chiefs OUT only Sneed/Norman-Lott; Rice: 'I feel like I'm 100%' (2:33 PM CT). Start @CIN (rain 48°F). Off-field: bankruptcy creditors meeting testimony (Lerner 2:02 PM CT); said contract expires in March → 2027 team uncertain (keeper note).
+- **2026-12-12 daily:** No KC news in window; chiefs.com Friday column still blank (FP/FP). Start @CIN; NWS light rain 96%, ~51°F, light wind (mild passing minus).
