@@ -5,3 +5,4 @@
 - **2026-11-30 daily:** W12 final: 11/15, 174, 1 TD, 0 INT, 6 sacks; 8-10 rush (~12.0 computed). Bowers inactive. **LV bye W13** → QB2 Caleb (lean) or Nix.
 - **2026-12-10 daily:** Not on LV Thu report. QB depth only (Love/Caleb start).
 - **2026-12-11 daily:** Not on LV Friday report (vs LAC 3:05 PM CT).
+- 2026-12-13 daily: 13/25, 137, 0 TD/0 INT through 3rd Q vs LAC.

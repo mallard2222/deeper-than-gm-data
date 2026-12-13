@@ -25,3 +25,4 @@
 - **2026-12-10 daily:** Not on HOU Wed/Thu reports (Texans PR 3:28 PM CT; Wilson lists). Lead back @WAS noon CT. Secondary (Mike Clay data via fantasyfocus): 18.8 touches, 80.3 yds/g in 4 full games without Montgomery; 8.4–12.5 fantasy pts. Start at W/R.
 - **2026-12-11 daily:** Not on HOU Friday report (houstontexans.com). Start at W/R @WAS noon CT (replaces OUT Judkins).
 - **2026-12-12 daily:** HOU elevated RB Jawhar Jordan from PS for W14 (Schefter 11:52 AM CT) — depth with Demercado behind Marks (Montgomery IR). Not on HOU report. Start at W/R @WAS noon CT (replaces OUT Judkins); WSH forecast mostly sunny ~57°F.
+- 2026-12-13 daily: 13-40 rush, 3-15 rec (5 tgt) in HOU 19-22 OT loss @WSH. Whether he was in Vaqueros W/R is UNKNOWN (Yahoo).

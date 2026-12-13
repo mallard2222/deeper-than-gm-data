@@ -1,1 +1,2 @@
 - **2026-12-04 daily:** TNF 8 rec / 86 yds on 10 tgts (BN). Healthy.
+- 2026-12-13 daily: (now KC) 2-17 (5 tgt) @CIN; Mahomes hamstring scare — W15 watch.

@@ -23,3 +23,4 @@
 - **2026-12-07 daily:** Final @PIT (L 10-13): 3-15 on 7 tgt; not injured. W14 @WSH (vs our WAS DEF) Sun noon CT.
 - **2026-12-11 daily:** Not on HOU Friday report. Tank Dell FP Fri, Questionable (mild target dilution). Start.
 - **2026-12-12 daily:** No change (not on HOU report). WAS: no Aiyuk, Luke McCaffrey IR (opponent context only). Start.
+- 2026-12-13 daily: 7-83 (9 tgt) @WSH.

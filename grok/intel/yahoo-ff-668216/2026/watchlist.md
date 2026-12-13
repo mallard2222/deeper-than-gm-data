@@ -6,6 +6,14 @@ Last daily: **2026-11-07 ~5:00–5:10 PM CT** ([daily report](../../../daily/yah
 Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not reviewed.
 
 
+
+## WATCH — Sun Dec 13 daily (~5:01–5:08 PM CT) — [report](../../../daily/yahoo-ff-668216/2026/daily-report-2026-12-13.md)
+- **Yahoo 34th+ failure:** lineup that locked, W14 score, W14 waivers/Bryant, FAAB all UNKNOWN. Andrew to check before Tue 12/15 waivers.
+- **Golden:** no official news; SNF inactives ~6:50 PM CT (after cutoff). Locked in.
+- **Odunze:** in-game limp, returned; postgame "feels fine" (unofficial). Watch Wed 12/16 CHI report.
+- **Mahomes hamstring (Rice/Downs):** grabbed L hamstring (RapSheet 2:46 PM); says ready next week (secondary). Watch KC reports.
+- **W15 waivers PREPARE:** Pat Bryant (4-79-1) for Wan'Dale if FA; Pacheco (15-57, Gibbs inactive + Vaki OUT ribs/neck) speculative if FA. Needs Andrew OK.
+
 ## WATCH — Sat Nov 7 daily (~5:00 PM CT)
 
 - **RESOLVED — Henry NFL-trade risk:** Schefter — Ravens told Henry no trade; never considered; Giants asked only about Justice Hill. Fantasy sell/hold only (league Nov 28). Brissett on 53 (Reed waived); debut W10 MNF vs LAC Mon Nov 16.

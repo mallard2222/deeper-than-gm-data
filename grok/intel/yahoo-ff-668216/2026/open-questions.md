@@ -494,3 +494,10 @@
   - Rice 2027 contract status → keeper implications; keeper rules still unknown.
   - Who owns David Montgomery in Deeper Than; W14 opponent DUGASM verification.
 - Resolved: CMC official Friday line (49ers.com: DNP rest/FP/FP, no designation). No Saturday status changes for any Vaqueros player.
+
+## 2026-12-13 daily
+- Did Marks actually start in W/R over OUT Judkins in W14? (Yahoo unobserved)
+- W14 waiver outcome / Pat Bryant / FAAB still unknown (Yahoo 34th+ failure).
+- Pacheco's and Vaki's Deeper Than ownership unknown; Gibbs (ankle) / Vaki (ribs/neck) W15 status open.
+- Odunze in-game limp: any designation on Wed 12/16?
+- Mahomes hamstring: any limitation for W15 vs NE (Mon 12/21)?

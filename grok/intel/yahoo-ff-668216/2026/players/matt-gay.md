@@ -22,3 +22,4 @@
 - **2026-12-09 daily:** LV 'No Injuries Reported' on NFL.com at retrieval (may be unposted). W14 vs LAC 3:05 PM CT, dome. Check Thu LV report.
 - **2026-12-10 daily:** Not listed on LV Thu report (raiders.com; Raiders posted 5:03 PM CT). W14 vs LAC 3:05 PM CT, dome. Start.
 - **2026-12-11 daily:** Not on LV Friday report (vs LAC, dome).
+- 2026-12-13 daily: (LV per ESPN) 3/3 FG (long 38) through 3rd Q vs LAC.
