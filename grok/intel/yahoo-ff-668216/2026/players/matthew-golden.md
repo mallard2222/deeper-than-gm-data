@@ -13,3 +13,4 @@
 - **2026-12-11 daily:** Official GB Fri: ankle LP (LP/LP/LP) — **no game designation** for SNF vs BUF (packers.com; GBPackerSean 2:53 PM CT). Start. Bills DE Rousseau OUT. Pivot to Odunze before Sun noon CT only on setback news.
 - **2026-12-12 daily:** No Saturday change — packers.com still LP x3, no designation; GB Sat moves (Ford/Monk off IR, Riley released, Owen/Mazi Smith elevated) don't involve him; no beat setback reports. Start SNF vs BUF. NWS: Sun night clear, 20s, light wind (mild cold minus). Rival-fan 'blocking accounts' chatter = noise (quarantined).
 - 2026-12-13 daily: no official Sunday news; aggregators 'probable (ankle)'; SNF vs BUF after cutoff.
+- 2026-12-14 daily: SNF W14 4-94-2 TD (6 tgt; TDs 38 & 30 yds) in GB 37-40 loss to BUF; no injury news (ESPN Active). GB TE Kraft MCL, season over → slight target bump (inference). W15 vs MIA Sun noon.

@@ -27,3 +27,4 @@
 - **2026-12-11 daily:** Not on CHI Friday report (Loveland OUT). Start QB2 @MIA (82°F cloudy).
 - **2026-12-12 daily:** No change; MIA starting QB Kyle McCord (Willis not ready; RapSheet 2:56 PM CT) — slight plus for CHI @MIA.
 - 2026-12-13 daily: 13/25, 222, 2 TD, 1 INT; 5-20 rush; CHI W 29-23 @MIA.
+- 2026-12-14 daily: no injury news. W15 SATURDAY 12/19 7:20 PM CT @BUF (NWS: chance snow showers, 30s, light wind).

@@ -6,3 +6,4 @@
 - **2026-12-11 daily:** Not on DEN Friday report (only Adkins/Allen/Uwazurike listed). W14 waiver result/ownership UNKNOWN (Yahoo 32nd+). FA add (drop Wan'Dale) still an option before Sun noon CT with your OK.
 - **2026-12-12 daily:** No DEN news (DEN Sat move: Uwazurike off IR). Yahoo status UNKNOWN (33rd+). FA add/drop Wan'Dale option still open before Sun noon CT with your OK.
 - 2026-12-13 daily: 4-79-1 (6 tgt) @NYJ. Yahoo status UNKNOWN; W15 add candidate (for Wan'Dale) — needs Andrew OK.
+- 2026-12-14 daily: consensus top-5 W15 waiver add across fantasy outlets. Yahoo status UNKNOWN. Second to Raheim Sanders this week given Judkins's protocol (needs Andrew OK).

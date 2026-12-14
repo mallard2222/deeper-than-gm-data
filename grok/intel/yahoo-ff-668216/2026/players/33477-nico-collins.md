@@ -24,3 +24,4 @@
 - **2026-12-11 daily:** Not on HOU Friday report. Tank Dell FP Fri, Questionable (mild target dilution). Start.
 - **2026-12-12 daily:** No change (not on HOU report). WAS: no Aiyuk, Luke McCaffrey IR (opponent context only). Start.
 - 2026-12-13 daily: 7-83 (9 tgt) @WSH.
+- 2026-12-14 daily: no news. W15 vs JAX.

@@ -23,3 +23,4 @@
 - **2026-12-10 daily:** Not listed on LV Thu report (raiders.com; Raiders posted 5:03 PM CT). W14 vs LAC 3:05 PM CT, dome. Start.
 - **2026-12-11 daily:** Not on LV Friday report (vs LAC, dome).
 - 2026-12-13 daily: (LV per ESPN) 3/3 FG (long 38) through 3rd Q vs LAC.
+- 2026-12-14 daily: final W14 4/5 FG (38, 37, 34, 54; missed 49) in LV 18-41 loss. W15 vs DEN.

@@ -501,3 +501,15 @@
 - Pacheco's and Vaki's Deeper Than ownership unknown; Gibbs (ankle) / Vaki (ribs/neck) W15 status open.
 - Odunze in-game limp: any designation on Wed 12/16?
 - Mahomes hamstring: any limitation for W15 vs NE (Mon 12/21)?
+
+## 2026-12-14 daily (~5 PM CT — PARTIAL, Yahoo 302 35th+)
+- Open:
+  - **Did Vaqueros make the playoffs? W15 opponent (or consolation)?** Last verified 3-6 after W9; W10–W14 results never observed. Likely eliminated by math (inference only).
+  - W14 final score/result and the lineup that locked (Marks W/R?) — UNKNOWN.
+  - W14 waiver outcome / Pat Bryant / FAAB — UNKNOWN.
+  - Raheim Sanders, Pacheco, Vaki Deeper Than ownership (none on 11/10 last-known rosters).
+  - Judkins protocol clearance timing (CLE Wed–Fri reports; W15 at NYG Sun noon).
+  - Mahomes Thursday practice participation (W15 MNF vs NE).
+  - Odunze on CHI's first W15 report (CHI plays Sat 12/19 @BUF).
+  - Keeper rules (Sanders/Bryant 2027 value if Vaqueros are eliminated).
+- Resolved: Golden played SNF (4-94-2, no injury news); Odunze no Monday injury news; Mahomes says he expects to play; Vaki ribs cleared (but concussion protocol).

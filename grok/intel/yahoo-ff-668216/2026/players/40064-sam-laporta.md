@@ -10,3 +10,4 @@
 - **2026-12-06 daily:** Final @ATL: 3-23 on 7 tgt. Gibbs ankle (likely OK), Sewell MCL.
 - **2026-12-11 daily:** Lions and LaPorta agreed to 4-yr $76M extension ($37M gtd at signing, $43M total; Fowler 2:35 PM CT, agent announced). Not on DET Fri report. No weekly change; keeper security plus.
 - 2026-12-13 daily: 3-28 (4 tgt); DET W 31-24 vs TEN.
+- 2026-12-14 daily: no news. W15 @MIN (SNF).

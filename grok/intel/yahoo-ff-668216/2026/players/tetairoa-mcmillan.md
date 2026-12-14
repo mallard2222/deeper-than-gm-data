@@ -13,3 +13,4 @@
 - **2026-12-06 daily:** In progress @MIN: 1-17 (3 tgt) at half; CAR trails 0-20.
 - **2026-12-07 daily:** Final @MIN (L 17-30): 5-94-1 on 10 tgt. W14 vs NO.
 - 2026-12-13 daily: 5-71-1 (6 tgt); CAR W 52-35 vs NO.
+- 2026-12-14 daily: no news. W15 vs CIN.

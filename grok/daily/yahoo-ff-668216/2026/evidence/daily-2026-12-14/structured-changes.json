@@ -1,0 +1,24 @@
+{
+  "run": "deeper-than-daily-2026-12-14",
+  "league": "yahoo-ff-668216",
+  "team": "Vaqueros (8)",
+  "collection_status": "PARTIAL",
+  "yahoo": {"result": "302_login", "at_ct": "2026-12-14T17:01:20-06:00", "consecutive_failures": "35+"},
+  "changes": [
+    {"player": "Matthew Golden", "owner": "Vaqueros", "type": "stats", "fact": "W14 SNF 4-94-2 TD (6 tgt); no injury news", "confidence": "high"},
+    {"player": "Jordan Love", "owner": "Vaqueros", "type": "stats", "fact": "25/35, 282, 3 TD, 0 INT; 2-0-1 TD rush; GB L 37-40", "confidence": "high"},
+    {"player": "Christian McCaffrey", "owner": "Vaqueros", "type": "stats", "fact": "final 16-69 rush, 3-37 rec; W15 Thu @LAC", "confidence": "high"},
+    {"player": "Matt Gay", "owner": "Vaqueros", "type": "stats", "fact": "4/5 FG (38,37,34,54; 49 miss)", "confidence": "high"},
+    {"player": "Fernando Mendoza", "owner": "Vaqueros", "type": "stats+report", "fact": "17/33, 211, 0/0, 5 sacks; pulled late in blowout (not injury)", "confidence": "moderate"},
+    {"player": "WAS DEF", "owner": "Vaqueros", "type": "stats", "fact": "allowed 19; 1 sack; 1 INT; 0 FR", "confidence": "high"},
+    {"player": "Quinshon Judkins", "owner": "Vaqueros", "type": "injury", "status_before": "OUT W14 (concussion)", "status_after": "still in concussion protocol (Monken, Mon ~1:10 PM CT)", "confidence": "high"},
+    {"player": "Rashee Rice / Josh Downs", "owner": "Vaqueros", "type": "qb_injury_context", "fact": "Mahomes expects to play W15; KC practices Thu", "confidence": "moderate"},
+    {"player": "Rome Odunze", "owner": "Vaqueros", "type": "injury_followup", "fact": "no new news; ESPN Active; W15 Sat @BUF", "confidence": "moderate"},
+    {"player": "Raheim Sanders", "owner": "UNKNOWN", "type": "waiver_candidate", "fact": "24-107-2 W14 with Judkins out", "confidence": "moderate"},
+    {"player": "Pat Bryant", "owner": "UNKNOWN", "type": "waiver_candidate", "fact": "consensus top W15 add", "confidence": "moderate"},
+    {"player": "Tucker Kraft", "owner": "Good Strongs (11/10)", "type": "injury", "fact": "MCL tear; season-ending surgery expected", "confidence": "high"},
+    {"player": "Jahmyr Gibbs / Sione Vaki / Isiah Pacheco", "owner": "Gibbs Wet Serapas (11/10); others UNKNOWN", "type": "injury", "fact": "Gibbs may miss practice, target MIN; Vaki concussion protocol", "confidence": "moderate"}
+  ],
+  "unknown": ["W14 result", "W14 locked lineup", "playoff status", "W15 opponent", "W14 waiver results", "FAAB", "ownership"],
+  "yahoo_changes_made": "none"
+}

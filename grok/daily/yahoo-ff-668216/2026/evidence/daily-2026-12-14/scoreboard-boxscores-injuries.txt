@@ -1,0 +1,96 @@
+# raw facts (ESPN public APIs via box curl, HTTP 200, retrieved 5:01–5:03 PM CT 12/14)
+## Week 14 scoreboard (dates=20261213, 20261214)
+401873119 KC @ CIN Final CIN 30 KC 20
+401873110 ATL @ CLE Final CLE 27 ATL 13
+401873117 TEN @ DET Final DET 31 TEN 24
+401873111 CHI @ MIA Final MIA 23 CHI 29
+401873112 DEN @ NYJ Final NYJ 22 DEN 24
+401873114 IND @ PHI Final PHI 0 IND 27
+401873113 HOU @ WSH Final/OT WSH 22 HOU 19
+401873115 NO @ CAR Final CAR 52 NO 35
+401873116 TB @ BAL Final BAL 32 TB 33
+401873118 LAC @ LV Final LV 18 LAC 41
+401873120 LAR @ SF Final SF 27 LAR 12
+401873121 NYG @ SEA Final SEA 38 NYG 10
+401873122 BUF @ GB Final GB 37 BUF 40
+401873123 PIT @ JAX Mon, December 14th at 8:15 PM EST JAX 0 PIT 0
+
+## Late-game tracked lines (games in progress or after 12/13 cutoff)
+401873118 LV Fernando Mendoza passing: C/ATT=17/33 YDS=211 AVG=6.4 TD=0 INT=0 SACKS=5-26 QBR=40.8 RTG=71.7
+401873118 LV Aidan O'Connell passing: C/ATT=6/12 YDS=92 AVG=7.7 TD=1 INT=0 SACKS=2-15 QBR=53.9 RTG=103.5
+401873118 LV Fernando Mendoza rushing: CAR=2 YDS=19 AVG=9.5 TD=0 LONG=10
+401873118 LV Matt Gay kicking: FG=4/5 PCT=80.0 LONG=54 XP=0/0 PTS=12
+401873120 LAR Blake Corum rushing: CAR=11 YDS=93 AVG=8.5 TD=0 LONG=47
+401873120 LAR Kyren Williams rushing: CAR=6 YDS=35 AVG=5.8 TD=0 LONG=18
+401873120 LAR Blake Corum receiving: REC=1 YDS=18 AVG=18.0 TD=0 LONG=18 TGTS=1
+401873120 SF Christian McCaffrey rushing: CAR=16 YDS=69 AVG=4.3 TD=0 LONG=11
+401873120 SF Christian McCaffrey receiving: REC=3 YDS=37 AVG=12.3 TD=0 LONG=30 TGTS=4
+401873122 GB Jordan Love passing: C/ATT=25/35 YDS=282 AVG=8.1 TD=3 INT=0 SACKS=0-0 QBR=66.7 RTG=123.8
+401873122 GB Jordan Love rushing: CAR=2 YDS=0 AVG=0.0 TD=1 LONG=1
+401873122 GB Matthew Golden receiving: REC=4 YDS=94 AVG=23.5 TD=2 LONG=38 TGTS=6
+401873118 LV Matt Gay FG plays (ESPN PBP): 38 good, 37 good, 34 good, 54 good, 49 no good (wide right)
+
+## WAS DEF vs HOU (401873113, Final/OT WSH 22-19): WSH team defense SACKS=1, INT=1 (33 yds, 0 TD); HOU fumbles lost=0; HOU points=19
+
+## Week 15 schedule (ESPN scoreboard week=15; times CT)
+Thu 12-17 19:15 CT SF @ LAC SoFi Stadium
+Sat 12-19 16:00 CT SEA @ PHI Lincoln Financial Field
+Sat 12-19 19:20 CT CHI @ BUF Highmark Stadium
+Sun 12-20 12:00 CT MIA @ GB Lambeau Field
+Sun 12-20 12:00 CT IND @ TEN Nissan Stadium
+Sun 12-20 12:00 CT CLE @ NYG MetLife Stadium
+Sun 12-20 12:00 CT BAL @ PIT Acrisure Stadium
+Sun 12-20 12:00 CT NO @ TB Raymond James Stadium
+Sun 12-20 12:00 CT ATL @ WSH Northwest Stadium
+Sun 12-20 12:00 CT CIN @ CAR Bank of America Stadium
+Sun 12-20 12:00 CT JAX @ HOU Reliant Stadium
+Sun 12-20 15:05 CT NYJ @ ARI State Farm Stadium
+Sun 12-20 15:25 CT DEN @ LV Allegiant Stadium
+Sun 12-20 15:25 CT DAL @ LAR SoFi Stadium
+Sun 12-20 19:20 CT DET @ MIN U.S. Bank Stadium
+Mon 12-21 19:15 CT NE @ KC Arrowhead Stadium
+
+## ESPN injuries feed (site.api.espn.com/apis/site/v2/sports/football/nfl/injuries) — tracked players; status labels are ESPN/RotoWire, NOT official team designations
+- Derrick Henry | Active | 2026-12-13T22:45Z | Henry rushed 15 times for 26 yards and a touchdown and failed to bring in his only target in the Ravens' 33-32 loss to the Buccaneers on Sunday.
+- Tetairoa McMillan | Active | 2026-12-13T23:41Z | McMillan caught five of six targets for 71 yards and a touchdown in Sunday's 52-35 win over the Saints.
+- Caleb Williams | Active | 2026-12-14T01:28Z | Williams completed 13 of 25 passes for 222 yards with two touchdowns and one interception and rushed five times for 20 yards in the Bears' 29-23 win over the Dolphins on Sunday.
+- Rome Odunze | Active | 2026-12-14T01:23Z | Odunze brought in four of six targets for 63 yards in the Bears' 29-23 win over the Dolphins on Sunday.
+- Quinshon Judkins | Out | 2026-12-14T19:26Z | Browns head coach Todd Monken said Monday that Judkins (concussion) remains in concussion protocol, Scott Petrak of the Elyria Chronicle-Telegram reports.
+- Pat Bryant | Active | 2026-12-13T23:11Z | Bryant caught four of six targets for 79 yards and a touchdown in Sunday's 24-22 win over the Jets.
+- RJ Harvey | Active | 2026-12-13T23:09Z | Harvey rushed twice for 15 yards and caught all seven of his targets for 66 yards in Sunday's 24-22 win over the Jets.
+- Bo Nix | Active | 2026-12-13T22:45Z | Nix completed 24 of 37 passes for 314 yards, one touchdown and one interception in Sunday's 24-22 win over the Jets. He added five rushing attempts for six yards and threw a two-point conversion.
+- Sione Vaki | Questionable | 2026-12-14T19:16Z | Lions head coach Dan Campbell said that Vaki was cleared of a major rib injury following Sunday's 31-24 win over the Titans but has entered concussion protocol, Nolan Bianchi of The Detroit News reports.
+- Sam LaPorta | Active | 2026-12-14T01:17Z | LaPorta brought in three of four targets for 28 yards in the Lions' 31-24 win over the Titans on Sunday.
+- Isiah Pacheco | Active | 2026-12-14T00:05Z | Pacheco rushed 15 times for 57 yards and brought in his only target for 20 yards in the Lions' 31-24 win over the Titans on Sunday.
+- Jahmyr Gibbs | Out | 2026-12-13T21:41Z | Nolan Bianchi of the Detroit News notes that Gibbs (ankle) didn't play Sunday against the Titans because his ankle "did not feel as good" after he practiced on Friday.
+- Tucker Kraft | Out | 2026-12-14T21:25Z | Packers head coach Matt LaFleur said Monday that he expects Kraft to require season-ending surgery to address the MCL tear he sustained in Sunday's 40-37 loss to the Bills, Ryan Wood of USA Today reports.
+- Jordan Love | Active | 2026-12-14T05:02Z | Love completed 25 of 35 passes for 282 yards and three touchdowns in Sunday's 40-37 loss to the Bills. He added two rushing attempts for no gain and scored a rushing touchdown.
+- Matthew Golden | Active | 2026-12-14T05:00Z | Golden caught four of six targets for 94 yards and two touchdowns in Sunday's 40-37 loss to the Bills.
+- Woody Marks | Active | 2026-12-14T00:16Z | Marks carried the ball 13 times for 40 yards and caught three of five targets for 15 yards in Sunday's 22-19 overtime loss to the Commanders.
+- Nico Collins | Active | 2026-12-13T23:56Z | Collins caught seven of nine targets for 83 yards in Sunday's 22-19 overtime loss to the Commanders.
+- Tyler Warren | Active | 2026-12-13T21:37Z | Warren caught three of six targets for 34 yards in Sunday's 27-0 rout of the Eagles.
+- Patrick Mahomes | Questionable | 2026-12-14T13:47Z | Mahomes, who tweaked his left hamstring during Sunday's 30-20 loss to the Bengals, vowed afterward that he'll ready to play in next Monday's game against the Patriots, Ian Rapoport of NFL Network reports.
+- Josh Downs | Active | 2026-12-13T23:40Z | Downs brought in two of five targets for 17 yards in the Chiefs' 30-20 loss to the Bengals on Sunday.
+- Rashee Rice | Active | 2026-12-13T23:35Z | Rice secured three of four targets for 25 yards in the Chiefs' 30-20 loss to the Bengals on Sunday.
+- Matt Gay | Active | 2026-12-14T05:44Z | Gay went 4-for-5 on field-goal attempts during Sunday's 41-18 loss to the Chargers.
+- Fernando Mendoza | Active | 2026-12-14T02:25Z | Mendoza completed 17 of 33 passes for 211 yards, no touchdowns and no interceptions and rushed twice for 19 yards during Sunday's 41-18 loss to the Chargers.
+- Kyren Williams | Active | 2026-12-14T04:50Z | Williams rushed six times for 35 yards and wasn't targeted in the Rams' 27-12 loss to the 49ers on Sunday.
+- Blake Corum | Active | 2026-12-14T03:08Z | Corum rushed 11 times for 93 yards and brought in his only target for 18 yards in the Rams' 27-12 loss to the 49ers on Sunday.
+- Christian McCaffrey | Active | 2026-12-14T03:00Z | McCaffrey rushed 16 times for 69 yards and brought in three of four targets for 37 yards in the 49ers' 27-12 win over the Rams on Sunday.
+
+## NWS forecasts (api.weather.gov, retrieved ~5:03 PM CT 12/14)
+BUF updated 2026-12-14T22:12:39+00:00
+   Saturday | Chance Snow Showers 36 F 6 mph PoP 25
+   Saturday Night | Slight Chance Snow Showers 30 F 3 to 8 mph PoP 21
+   Sunday | Chance Snow Showers 40 F 10 mph PoP 43
+   Sunday Night | Chance Rain And Snow Showers 34 F 9 mph PoP 45
+GB updated 2026-12-14T22:21:23+00:00
+   Saturday | Partly Sunny then Slight Chance Light Snow 36 F 3 to 12 mph PoP 17
+   Saturday Night | Slight Chance Light Snow then Mostly Cloudy 30 F 6 to 10 mph PoP 15
+   Sunday | Partly Sunny 39 F 6 to 12 mph PoP 14
+   Sunday Night | Partly Cloudy 27 F 3 to 8 mph PoP 2
+PIT updated 2026-12-14T18:21:26+00:00
+   Saturday | Mostly Cloudy 36 F 2 to 7 mph PoP 2
+   Saturday Night | Mostly Cloudy then Slight Chance Light Snow 26 F 2 to 7 mph PoP 15
+   Sunday | Slight Chance Light Snow 42 F 7 to 14 mph PoP 15
+   Sunday Night | Mostly Cloudy 30 F 12 mph PoP 14

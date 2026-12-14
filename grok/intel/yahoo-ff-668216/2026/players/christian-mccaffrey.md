@@ -23,3 +23,4 @@
 - **2026-12-11 daily:** Not on SF Friday Q list (Puni, Deebo, Evans, Stout — Barrows 3:55 PM CT); Thu FP. Start @ LAR 3:25 PM CT. Myles Garrett expected to play (McVay via RapSheet).
 - **2026-12-12 daily:** 49ers.com Friday column now posted: DNP (rest)/FP/FP, no designation — official confirmation. Start vs LAR 3:25 PM CT.
 - 2026-12-13 daily: in progress at cutoff (3rd Q): 9-41 rush, 3-37 rec vs LAR.
+- 2026-12-14 daily: final W14 16-69 rush, 3-37 rec (4 tgt), SF W 27-12. W15 THURSDAY 12/17 7:15 PM CT @LAC (early lock).

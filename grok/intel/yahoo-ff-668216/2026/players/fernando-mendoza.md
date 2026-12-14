@@ -6,3 +6,4 @@
 - **2026-12-10 daily:** Not on LV Thu report. QB depth only (Love/Caleb start).
 - **2026-12-11 daily:** Not on LV Friday report (vs LAC 3:05 PM CT).
 - 2026-12-13 daily: 13/25, 137, 0 TD/0 INT through 3rd Q vs LAC.
+- 2026-12-14 daily: final W14 17/33, 211, 0 TD/0 INT, 2-19 rush, 5 sacks; pulled late in blowout for O'Connell (garbage time; no injury reported).

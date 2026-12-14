@@ -12,3 +12,4 @@
 - **2026-12-11 daily:** Not on DEN Friday report. W/R alternate behind Marks; Yahoo IR/BN UNKNOWN (32nd+).
 - **2026-12-12 daily:** No change (not on DEN report). W/R alternate behind Marks; Yahoo slot UNKNOWN.
 - 2026-12-13 daily: 2-15 rush, 7-66 rec (7 tgt); DEN W 24-22 @NYJ.
+- 2026-12-14 daily: no news. W15 @LV.

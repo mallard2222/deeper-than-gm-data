@@ -510,3 +510,13 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **PREPARE (if FA) — Pat Bryant** FA add, drop Wan'Dale; your OK; before Sun noon CT.
 - **Opponent W14 DUGASM (inferred):** Kyren unchanged (FP, no designation).
 - **League:** Pacheco activated from IR (DET) as Gibbs insurance; Gibbs Q, no credible Sat update; Tracy/Bigsby activated; McCord starts for MIA.
+
+## WATCH — Mon Dec 14 daily (~5:01–5:06 PM CT) — [report](../../../daily/yahoo-ff-668216/2026/daily-report-2026-12-14.md)
+- **Yahoo 35th+ failure:** playoff status, W15 opponent, W14 result, W14 waivers/Bryant, FAAB all UNKNOWN. Andrew to check before Tue 12/15 waivers (Game Time Tuesday).
+- **Judkins:** still in concussion protocol (Monken, Mon ~1:10 PM CT). Plan W15 without him unless cleared; Marks W/R fallback.
+- **W15 waivers PREPARE (if competing + FA; needs Andrew OK):** 1) Raheim Sanders (Judkins handcuff, 24-107-2) for Wan'Dale; 2) Pat Bryant (consensus top add). Pacheco speculative only (Gibbs targets MIN; Vaki in concussion protocol).
+- **Mahomes (Rice/Downs):** expects to play; KC practices Thu. Monitor.
+- **Odunze:** no news; CHI @BUF **Saturday 12/19 7:20 PM CT** (early lock with Caleb).
+- **CMC:** W15 **Thursday 12/17 7:15 PM CT** @LAC (early lock).
+- **Golden:** 4-94-2 SNF, healthy; Kraft (GB TE) out for season → slight target bump.
+- **League:** Kraft (Good Strongs, 11/10) season over; Gibbs (Wet Serapas) practice-limited risk.

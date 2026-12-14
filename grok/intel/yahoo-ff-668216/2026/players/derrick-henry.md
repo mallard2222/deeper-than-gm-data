@@ -33,3 +33,4 @@
 - **2026-11-29 daily:** Played, no injury: 20-83 rush, 1-3 rec on 3 tgt (~9.1 half-PPR, computed from ESPN box). HOU won 26-23 OT. Justice Hill 8-41-1.
 - **2026-11-30 daily:** **BAL bye W13** (ESPN week-13 teamsOnBye). Bench W13. No new injury news.
 - 2026-12-13 daily: 15-26-1 TD; BAL L 32-33 vs TB.
+- 2026-12-14 daily: no news (ESPN Active). W15 @PIT.

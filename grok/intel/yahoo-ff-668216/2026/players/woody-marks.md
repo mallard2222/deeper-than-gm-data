@@ -26,3 +26,4 @@
 - **2026-12-11 daily:** Not on HOU Friday report (houstontexans.com). Start at W/R @WAS noon CT (replaces OUT Judkins).
 - **2026-12-12 daily:** HOU elevated RB Jawhar Jordan from PS for W14 (Schefter 11:52 AM CT) — depth with Demercado behind Marks (Montgomery IR). Not on HOU report. Start at W/R @WAS noon CT (replaces OUT Judkins); WSH forecast mostly sunny ~57°F.
 - 2026-12-13 daily: 13-40 rush, 3-15 rec (5 tgt) in HOU 19-22 OT loss @WSH. Whether he was in Vaqueros W/R is UNKNOWN (Yahoo).
+- 2026-12-14 daily: secondary (PFF via TylerCarmona): 41 snaps, same as Jawhar Jordan. Judkins still in protocol → W/R fallback again for W15 (vs JAX).

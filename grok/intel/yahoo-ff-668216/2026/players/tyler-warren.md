@@ -16,3 +16,4 @@
 - **2026-11-30 daily:** **IND bye W13** (ESPN; colts.com 11/29). LaPorta is the TE fill. Richardson expected to stay starter after bye (CBS/RotoWire).
 - **2026-12-11 daily:** Not on IND Friday report (@PHI noon CT).
 - 2026-12-13 daily: 3-34 (6 tgt); IND W 27-0 @PHI.
+- 2026-12-14 daily: no news. W15 @TEN.
