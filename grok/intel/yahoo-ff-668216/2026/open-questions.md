@@ -513,3 +513,8 @@
   - Odunze on CHI's first W15 report (CHI plays Sat 12/19 @BUF).
   - Keeper rules (Sanders/Bryant 2027 value if Vaqueros are eliminated).
 - Resolved: Golden played SNF (4-94-2, no injury news); Odunze no Monday injury news; Mahomes says he expects to play; Vaki ribs cleared (but concussion protocol).
+
+## 2026-12-15 daily (~5 PM CT — PARTIAL, Yahoo 302 36th+)
+- Open (carried): playoff status/W15 opponent; W14 result; waiver results/FAAB; Sanders/Bryant ownership; Judkins clearance (Wed CLE report); Mahomes Thu practice; Odunze first CHI W15 report; keeper rules.
+- New open: Is ESPN's Judkins "Questionable" label backed by any team/reporter source? (quarantined)
+- Resolved: Gibbs — Campbell says early plan is to play W15 (Pacheco speculative idea dropped).

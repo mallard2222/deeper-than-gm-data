@@ -13,3 +13,6 @@
 - **2026-12-12 daily:** Still OUT (concussion; CLE page unchanged Sat). Fined $12,537 (chop block) + $14,397 (use of helmet) for W13 plays; NFLPA appealing (Pelissero 3:01 PM CT). CLE elevated RB Hassan Haskins. No fantasy impact beyond W14 zero; bench.
 - 2026-12-13 daily: OUT (concussion) as designated; did not play.
 - 2026-12-14 daily: Monken Mon (~1:10 PM CT): still in concussion protocol; rotation to be decided once he clears. Raheim Sanders 24-107-2 in his place. W15 at NYG Sun noon — plan without him unless cleared.
+
+## 2026-12-15 (daily, ~5 PM CT)
+- No new confirmed news. ESPN feed label "Questionable" (6:03 AM CT, no source) quarantined. Last confirmed: in concussion protocol (Monken, Mon). W15 at NYG Sun noon CT; Raheim Sanders is consensus top add.

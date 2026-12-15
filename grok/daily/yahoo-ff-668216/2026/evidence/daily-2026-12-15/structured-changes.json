@@ -1,0 +1,65 @@
+{
+  "run": "deeper-than-daily-2026-12-15",
+  "league": "yahoo-ff-668216",
+  "team": "Vaqueros (8)",
+  "collection_status": "PARTIAL",
+  "yahoo": {
+    "result": "302_login",
+    "at_ct": "2026-12-15T16:55:54-06:00",
+    "consecutive_failures": "36+"
+  },
+  "changes": [
+    {
+      "player": "Jahmyr Gibbs",
+      "owner": "Wet Serapas (11/10)",
+      "type": "injury",
+      "status_before": "may miss practice, target MIN (Mon)",
+      "status_after": "early plan is to return W15 (Campbell Tue via Justin Rogers)",
+      "confidence": "moderate-high"
+    },
+    {
+      "player": "Isiah Pacheco",
+      "owner": "UNKNOWN",
+      "type": "waiver_candidate",
+      "fact": "downgraded: Gibbs expected back",
+      "confidence": "moderate"
+    },
+    {
+      "player": "Quinshon Judkins",
+      "owner": "Vaqueros",
+      "type": "quarantined_signal",
+      "fact": "ESPN feed label Out->Questionable, no comment; last confirmed: in concussion protocol (Mon)",
+      "confidence": "low"
+    },
+    {
+      "player": "Raheim Sanders",
+      "owner": "UNKNOWN",
+      "type": "waiver_candidate",
+      "fact": "consensus #1 W15 RB add",
+      "confidence": "moderate"
+    },
+    {
+      "player": "Patrick Mahomes (Rice/Downs context)",
+      "owner": "Rice, Downs Vaqueros",
+      "type": "no_change",
+      "fact": "no new official info; KC Mon 12/21",
+      "confidence": "moderate"
+    },
+    {
+      "player": "MNF",
+      "owner": "n/a",
+      "type": "score",
+      "fact": "JAX 27 PIT 9 final",
+      "confidence": "high"
+    }
+  ],
+  "unknown": [
+    "W14 result",
+    "playoff status",
+    "W15 opponent",
+    "waiver results",
+    "FAAB",
+    "ownership"
+  ],
+  "yahoo_changes_made": "none"
+}

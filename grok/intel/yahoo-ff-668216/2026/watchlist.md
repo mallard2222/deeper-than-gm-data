@@ -520,3 +520,10 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **CMC:** W15 **Thursday 12/17 7:15 PM CT** @LAC (early lock).
 - **Golden:** 4-94-2 SNF, healthy; Kraft (GB TE) out for season → slight target bump.
 - **League:** Kraft (Good Strongs, 11/10) season over; Gibbs (Wet Serapas) practice-limited risk.
+
+## WATCH — Tue Dec 15 daily (~4:55–5:05 PM CT) — [report](../../../daily/yahoo-ff-668216/2026/daily-report-2026-12-15.md)
+- **Yahoo 36th+ failure:** playoff status, W15 opponent, waivers, FAAB all UNKNOWN.
+- **Gibbs expected back W15** (Campbell Tue "early plan", via Justin Rogers) → **Pacheco removed from add list.**
+- **Judkins:** no new official news; ESPN label "Questionable" quarantined (no source). Wed CLE report next.
+- **W15 add order (if competing + FA; Andrew's OK):** 1) Raheim Sanders (drop Wan'Dale), 2) Pat Bryant.
+- **Locks:** CMC Thu 7:15 PM; Caleb/Odunze Sat 7:20 PM; Judkins Sun noon; Rice/Downs Mon (KC vs NE).
