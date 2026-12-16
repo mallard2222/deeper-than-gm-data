@@ -1,0 +1,28 @@
+{
+  "schema": "run-metadata.schema.json",
+  "routine": "deeper-than-daily-intelligence-report",
+  "league_id": "yahoo-ff-668216",
+  "team_id": 8,
+  "season": 2026,
+  "nfl_week": 15,
+  "run_at_ct": "2026-12-16T16:57:30-06:00",
+  "status": "partial",
+  "yahoo_access": "failed_302_login_public_get_no_credentials (37+ consecutive daily runs)",
+  "transactions_executed": false,
+  "previous_daily_commit": "87ab769d9f988304b32fb02a05ccd15fd69e3a08",
+  "commit_sha": "pending",
+  "artifacts": [
+    "grok/daily/yahoo-ff-668216/2026/daily-report-2026-12-16.md",
+    "grok/daily/yahoo-ff-668216/2026/evidence/daily-2026-12-16/",
+    "grok/intel/yahoo-ff-668216/2026/watchlist.md",
+    "grok/intel/yahoo-ff-668216/2026/open-questions.md",
+    "grok/intel/yahoo-ff-668216/2026/players/quinshon-judkins.md",
+    "grok/intel/yahoo-ff-668216/2026/players/christian-mccaffrey.md",
+    "grok/intel/yahoo-ff-668216/2026/players/caleb-williams.md",
+    "grok/intel/yahoo-ff-668216/2026/players/rashee-rice.md",
+    "grok/intel/yahoo-ff-668216/2026/quarantine/2026-12-15-judkins-espn-label.md",
+    "grok/intel/yahoo-ff-668216/2026/quarantine/2026-12-16-daily-unvalidated.md",
+    "grok/intel/yahoo-ff-668216/2026/runs/2026-12-16-daily-intelligence-report.json"
+  ],
+  "notes": "Daily run manifests lapsed after 2026-11-07; resumed here. Public collector (ESPN + X read-only) ~4:57-5:02 PM CT. Judkins DNP Wed (official) -> ESPN label quarantine closed, lean OUT W15; CMC no designation (Thu lock); Odunze/Caleb not on CHI report; Gibbs LP Wed; Mahomes no news."
+}

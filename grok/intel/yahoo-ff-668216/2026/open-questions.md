@@ -527,3 +527,8 @@
   - League-wide W15 winning claims, competing bids, newly dropped players, waiver-clear timing — not collected.
   - Carried: playoff status/W15 opponent; W14 result; Sanders/Bryant ownership; Judkins clearance (Wed CLE report).
 - See `grok/waivers/yahoo-ff-668216/2026/W15-2026-12-15/waiver-reconciliation-2026-12-16-0754CT.md`.
+
+## 2026-12-16 daily (~5 PM CT — PARTIAL, Yahoo 302 37th+ daily)
+- Open (carried): playoff status/W15 opponent; W14 result; W15 waiver results/FAAB; Sanders/Bryant ownership; Mahomes Thu practice; keeper rules.
+- Open (updated): Judkins — DNP Wed, still in protocol; will he practice Thu/Fri, and what is his Fri designation?
+- Resolved: ESPN Judkins "Questionable" label (quarantined 12/15) — NOT validated; official Wed = DNP. CMC — no designation for Thu @LAC. Odunze — not on CHI Tue/Wed reports. Gibbs — LP Wed (estimate), expected to play.

@@ -16,3 +16,6 @@
 
 ## 2026-12-15 (daily, ~5 PM CT)
 - No new confirmed news. ESPN feed label "Questionable" (6:03 AM CT, no source) quarantined. Last confirmed: in concussion protocol (Monken, Mon). W15 at NYG Sun noon CT; Raheim Sanders is consensus top add.
+
+## 2026-12-16 (daily, ~5 PM CT)
+- **DNP Wed** on official CLE report (Easterling/ABJ via ESPN feed 3:22 PM CT; NFL.com 4:06 PM CT); still in concussion protocol. Monken (presser relay 11:35 AM CT): "difficult for a running back if he doesn't practice this week to be able to play, against this defense." 12/15 ESPN "Questionable" label not validated (quarantine closed). Lean: OUT W15 @NYG Sun noon CT — plan to bench; watch Thu/Fri.

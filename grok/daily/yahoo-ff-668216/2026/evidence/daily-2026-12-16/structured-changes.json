@@ -1,0 +1,92 @@
+{
+  "run": "deeper-than-daily-2026-12-16",
+  "league": "yahoo-ff-668216",
+  "team": "Vaqueros (8)",
+  "collection_status": "PARTIAL",
+  "window_ct": ["2026-12-15T17:05:00-06:00", "2026-12-16T17:05:00-06:00"],
+  "yahoo": {
+    "result": "302_login",
+    "at_ct": "2026-12-16T16:57:30-06:00",
+    "consecutive_failures": "37+ daily runs (38+ attempts incl. 2026-12-16 8:03 AM CT W15 reconciliation)"
+  },
+  "changes": [
+    {
+      "player": "Quinshon Judkins",
+      "owner": "Vaqueros",
+      "type": "injury",
+      "status_before": "in concussion protocol (Monken Mon); ESPN label 'Questionable' quarantined",
+      "status_after": "DNP Wed (official CLE report via Chris Easterling 3:22 PM CT; NFL.com 4:06 PM CT); still in protocol; Monken: 'difficult for a back to play if he doesn't practice this week'",
+      "fact_or_report": "fact (official participation) + report (coach quote via presser relay)",
+      "quarantine": "2026-12-15 ESPN-label signal NOT validated; resolved as non-upgrade",
+      "confidence": "high"
+    },
+    {
+      "player": "Raheim Sanders",
+      "owner": "UNKNOWN",
+      "type": "waiver_candidate",
+      "fact": "value up: Judkins DNP Wed; likely CLE lead back W15 @NYG if Judkins sits",
+      "confidence": "moderate-high"
+    },
+    {
+      "player": "Jahmyr Gibbs",
+      "owner": "Wet Serapas (11/10)",
+      "type": "injury",
+      "status_before": "Campbell 'early plan' to return W15",
+      "status_after": "LP Wed (estimated; walkthrough) per Lions official report; Brad Galli: expected to play Sunday",
+      "fact_or_report": "fact (official estimate) + report",
+      "confidence": "moderate-high"
+    },
+    {
+      "player": "Isiah Pacheco",
+      "owner": "UNKNOWN",
+      "type": "waiver_candidate",
+      "fact": "remains off add list (Gibbs LP, trending to play)",
+      "confidence": "moderate"
+    },
+    {
+      "player": "Christian McCaffrey",
+      "owner": "Vaqueros",
+      "type": "no_designation",
+      "fact": "Not on SF final injury report for Thu @LAC (Out: Lenoir; Q: Evans, Greenlaw, Puni, Deebo) per Nick Wagoner 3:34 PM CT; Mac Jones no designation (Barrows)",
+      "confidence": "high"
+    },
+    {
+      "player": "Rome Odunze / Caleb Williams",
+      "owner": "Vaqueros",
+      "type": "no_designation",
+      "fact": "Not listed on CHI Tue (estimated) or Wed reports; Wed report same as Tue except Coby Bryant LP (H. Graham 2:33 PM CT). Loveland DNP (out per Johnson Tue).",
+      "confidence": "high"
+    },
+    {
+      "player": "Patrick Mahomes (Rice/Downs context)",
+      "owner": "Rice, Downs Vaqueros",
+      "type": "no_change",
+      "fact": "No new official info; KC first practice Thu; KC signed K Justin Tucker Wed (Garafolo) - reason not collected",
+      "confidence": "moderate"
+    },
+    {
+      "player": "Tucker Kraft",
+      "owner": "Good Strongs (11/10)",
+      "type": "transaction",
+      "fact": "Placed on IR Wed (GB)",
+      "confidence": "high"
+    },
+    {
+      "player": "CHI@BUF weather",
+      "owner": "n/a",
+      "type": "weather",
+      "fact": "ESPN/AccuWeather Sat: cloudy 31F; BUF -3",
+      "confidence": "low-moderate (4 days out)"
+    }
+  ],
+  "unknown": [
+    "W14 result",
+    "playoff status",
+    "W15 opponent",
+    "W15 waiver results",
+    "FAAB",
+    "ownership",
+    "Wan'Dale Robinson/Henry/Collins/Marks/Warren/Golden/Love/LaPorta/Mendoza/Gay participation (none appeared in collected Wed report coverage)"
+  ],
+  "yahoo_changes_made": "none"
+}

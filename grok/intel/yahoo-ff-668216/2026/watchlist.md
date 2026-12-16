@@ -527,3 +527,12 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **Judkins:** no new official news; ESPN label "Questionable" quarantined (no source). Wed CLE report next.
 - **W15 add order (if competing + FA; Andrew's OK):** 1) Raheim Sanders (drop Wan'Dale), 2) Pat Bryant.
 - **Locks:** CMC Thu 7:15 PM; Caleb/Odunze Sat 7:20 PM; Judkins Sun noon; Rice/Downs Mon (KC vs NE).
+
+## WATCH — Wed Dec 16 daily (~4:57–5:05 PM CT) — [report](../../../daily/yahoo-ff-668216/2026/daily-report-2026-12-16.md)
+- **Yahoo 37th+ daily failure:** playoff status, W15 opponent, waivers, FAAB all UNKNOWN.
+- **Judkins DNP Wed** (official; still in protocol; Monken: hard to play without practice) → plan to bench W15; ESPN "Questionable" label quarantine closed (not validated).
+- **CMC no designation** (SF final report) → start; locks Thu 12/17 7:15 PM CT.
+- **Odunze/Caleb not on CHI Tue/Wed reports.** Sat 7:20 PM @BUF, cloudy 31°F forecast.
+- **Gibbs LP Wed** (estimate), expected to play → Pacheco stays off list.
+- **W15 add order (if competing + FA; Andrew's OK):** 1) Raheim Sanders (drop Wan'Dale), 2) Pat Bryant. Before Sun noon CT.
+- **Next:** Judkins Thu/Fri participation + Fri designation; Mahomes Thu practice.

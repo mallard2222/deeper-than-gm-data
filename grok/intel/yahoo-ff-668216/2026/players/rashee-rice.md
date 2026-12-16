@@ -9,3 +9,4 @@
 - **2026-12-12 daily:** No KC news in window; chiefs.com Friday column still blank (FP/FP). Start @CIN; NWS light rain 96%, ~51°F, light wind (mild passing minus).
 - 2026-12-13 daily: 3-25 (4 tgt) in KC 20-30 loss @CIN (rain); Mahomes L hamstring scare (RapSheet 2:46 PM CT) — W15 watch.
 - 2026-12-14 daily: Mahomes (L hamstring) expects to play W15 (RapSheet/Rotoworld AM); KC practices Thu; MNF vs NE 12/21.
+- 2026-12-16 daily: No new Mahomes (hamstring) info; KC first practice Thu. KC signed K Justin Tucker Wed (reason not collected). Mon 12/21 vs NE (KC −10.5).
