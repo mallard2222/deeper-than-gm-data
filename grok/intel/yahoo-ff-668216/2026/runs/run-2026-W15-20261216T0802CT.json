@@ -1,0 +1,27 @@
+{
+ "run_id": "outcome-yahoo-ff-668216-2026-W15-2026-12-16-001",
+ "routine": "Deeper Than Wednesday waiver reconciliation",
+ "automation_id": "a7ca1e13-ea7a-5a46-8e0d-5d8e2bef007b",
+ "fired_at_utc": "2026-12-16T14:02:39Z",
+ "checked_at_ct": "2026-12-16T08:03-06:00",
+ "league": "yahoo-ff-668216",
+ "team_id": 8,
+ "nfl_week": 15,
+ "status": "PENDING",
+ "yahoo_access": "plain GET ended on login.yahoo.com; no league data",
+ "execution_record": "none for W15",
+ "claims": {
+  "recommended": "Raheim Sanders, drop Wan'Dale Robinson; backup Pat Bryant (daily 2026-12-15; needs Andrew OK)",
+  "submitted": "none on record",
+  "processed_successfully": "none verified",
+  "failed": "none verified",
+  "pending": "unknown"
+ },
+ "faab_remaining_last_known": "$34 (2026-11-14, unverified)",
+ "yahoo_actions_taken": [],
+ "bounded_later_retry": "daily intelligence report 2026-12-16 4:54 PM CT",
+ "package": "grok/waivers/yahoo-ff-668216/2026/W15-2026-12-15/",
+ "commit_sha": "a2429d13623b28eacdf2fdfec7a4d0504327d088",
+ "push": "confirmed 87ab769..a2429d1 main",
+ "sha_note": "SHA is the reconciliation commit. This manifest update is a follow-up commit."
+}
