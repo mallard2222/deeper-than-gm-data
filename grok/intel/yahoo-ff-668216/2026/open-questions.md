@@ -518,3 +518,12 @@
 - Open (carried): playoff status/W15 opponent; W14 result; waiver results/FAAB; Sanders/Bryant ownership; Judkins clearance (Wed CLE report); Mahomes Thu practice; Odunze first CHI W15 report; keeper rules.
 - New open: Is ESPN's Judkins "Questionable" label backed by any team/reporter source? (quarantined)
 - Resolved: Gibbs — Campbell says early plan is to play W15 (Pacheco speculative idea dropped).
+
+## 2026-12-16 W15 Wednesday waiver reconciliation (~8:03 AM CT — PENDING, Yahoo login wall)
+- Open:
+  - W15 waiver results: did Vaqueros have any claim (Sanders / Pat Bryant)? Submitted claims unknown; processed/failed/pending unknown.
+  - W14 waiver outcome / Pat Bryant — still UNKNOWN.
+  - Vaqueros FAAB — last known $34 (11/14), unverified.
+  - League-wide W15 winning claims, competing bids, newly dropped players, waiver-clear timing — not collected.
+  - Carried: playoff status/W15 opponent; W14 result; Sanders/Bryant ownership; Judkins clearance (Wed CLE report).
+- See `grok/waivers/yahoo-ff-668216/2026/W15-2026-12-15/waiver-reconciliation-2026-12-16-0754CT.md`.

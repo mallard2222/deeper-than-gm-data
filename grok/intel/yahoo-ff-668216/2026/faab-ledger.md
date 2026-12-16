@@ -55,3 +55,8 @@ All changes match visible winning prices. Details: [W10 reconciliation](../../..
 - Yahoo plain GET ended on the login page (~7:57 AM CT). No FAAB column read.
 - Vaqueros: last known **$34** (2026-11-14). Unverified. No Vaqueros spend is known since then; unknown is not $0.
 - League: last full snapshot remains the W10 table (2026-11-11). W11–W14 spends unknown.
+
+## 2026-12-16 W15 Wednesday waiver reconciliation — NO NEW SNAPSHOT
+- Yahoo plain GET ended on the login page (8:03 AM CT). No FAAB column read.
+- Vaqueros: last known **$34** (2026-11-14). Unverified. No Vaqueros spend is known since then; unknown is not $0.
+- League: last full snapshot remains the W10 table (2026-11-11). W11–W15 spends unknown.
