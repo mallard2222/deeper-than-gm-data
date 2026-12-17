@@ -1,0 +1,28 @@
+{
+  "schema": "run-metadata.schema.json",
+  "routine": "deeper-than-daily-intelligence-report",
+  "league_id": "yahoo-ff-668216",
+  "team_id": 8,
+  "season": 2026,
+  "nfl_week": 15,
+  "run_at_ct": "2026-12-17T17:02:28-06:00",
+  "status": "partial",
+  "yahoo_access": "failed_302_login_public_get_no_credentials (38+ consecutive daily runs)",
+  "transactions_executed": false,
+  "previous_daily_commit": "06d63119262d74ba581bb495ca321c5d6b3bd360",
+  "commit_sha": "PENDING",
+  "artifacts": [
+    "grok/daily/yahoo-ff-668216/2026/daily-report-2026-12-17.md",
+    "grok/daily/yahoo-ff-668216/2026/evidence/daily-2026-12-17/",
+    "grok/intel/yahoo-ff-668216/2026/watchlist.md",
+    "grok/intel/yahoo-ff-668216/2026/open-questions.md",
+    "grok/intel/yahoo-ff-668216/2026/players/quinshon-judkins.md",
+    "grok/intel/yahoo-ff-668216/2026/players/christian-mccaffrey.md",
+    "grok/intel/yahoo-ff-668216/2026/players/rashee-rice.md",
+    "grok/intel/yahoo-ff-668216/2026/players/caleb-williams.md",
+    "grok/intel/yahoo-ff-668216/2026/players/woody-marks.md",
+    "grok/intel/yahoo-ff-668216/2026/quarantine/2026-12-17-daily-unvalidated.md",
+    "grok/intel/yahoo-ff-668216/2026/runs/2026-12-17-daily-intelligence-report.json"
+  ],
+  "notes": "Public collector (ESPN scoreboard/news/injuries + X read-only) ~5:02-5:08 PM CT. Judkins DNP Thu (2nd straight, concussion) -> strongly trending OUT W15; Sanders #1 RB add; Bucky Irving DNP Thu/expected out -> Sean Tucker #2 RB add; Mahomes FP Thu (knee/hamstring) -> Rice/Downs relief; Caleb/Odunze clean on CHI final report (Sat @BUF); CMC clear for TNF tonight @LAC (Derwin James activated); Gibbs LP Thu ('90-95%'); Caley balance quote on Marks/Jordan."
+}

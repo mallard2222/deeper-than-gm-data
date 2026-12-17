@@ -1,0 +1,7 @@
+# Quarantined / unvalidated signals — 2026-12-17 daily (~5 PM CT)
+- **Jahmyr Gibbs "Fully Practiced" (`@bizzlebeeeee` 3:48 PM CT, status 2133680706186293347):** CONTRADICTED by official Lions Thursday report (Tim Twentyman / Lions official site 3:28 PM CT; `@AroundTheNFL` 4:03 PM CT; `@FantasyProsNFL` 4:36 PM CT), which lists Gibbs as **Limited (LP)**. Quarantined/rejected.
+- **Patrick Mahomes Thursday practice "10/10/10 non-contact session" caveat (`@CrownBeatsv1we` 5:00 PM CT, status 2133698945801183290):** unverified account; official Chiefs participation is **FP** (Pete Sweeney / ESPN feed). Kept quarantined as unverified color; Friday report remains standard monitor item regardless.
+- **Deebo Samuel Sr. & Mike Evans "expected to play tonight per Ian Rapoport" (`@playwithallen` 4:55 PM CT, `@SportsNSocial2` 4:31 PM CT):** secondary fan/aggregator relays; direct Rapoport post not returned in search. Official SF/LAC inactives (~5:45 PM CT) govern.
+- **BAL @ PIT "wind + rain" weather claim (`@LETSCASHSLIPS` 2:49 PM CT, betting slip account):** unverified; ESPN scoreboard/AccuWeather lists "Intermittent clouds 45°F." Quarantined pending Friday/Saturday weather check.
+- **Bucky Irving Instagram Live / retirement chatter (`@Maysonzs47`):** sensationalized framing; rely only on Greg Auman (`@gregauman`), `@PewterReport`, Scott Smith (Bucs official site), and ESPN preview for official DNP and team expectation.
+- Ignored: prop/betting parlays, AI start/sit bots (`@rotobot_ai`), Pro Bowl vote memes (Caleb Williams), eBay card listings, fan takes.

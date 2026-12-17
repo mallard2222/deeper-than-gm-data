@@ -1,0 +1,108 @@
+{
+  "run": "deeper-than-daily-2026-12-17",
+  "league": "yahoo-ff-668216",
+  "team": "Vaqueros (8)",
+  "collection_status": "PARTIAL",
+  "window_ct": ["2026-12-16T17:05:00-06:00", "2026-12-17T17:08:00-06:00"],
+  "yahoo": {
+    "result": "302_login",
+    "at_ct": "2026-12-17T17:02:28-06:00",
+    "consecutive_failures": "38+ daily runs (39+ attempts incl. 2026-12-16 8:03 AM CT W15 reconciliation)"
+  },
+  "changes": [
+    {
+      "player": "Quinshon Judkins",
+      "owner": "Vaqueros",
+      "type": "injury",
+      "status_before": "DNP Wed (official CLE report); still in concussion protocol; lean OUT W15",
+      "status_after": "DNP Thu (2nd straight day) on official CLE report (Scott Petrak via ESPN feed 12:07 PM CT; @dan_labbe 3:27 PM CT; @AroundTheNFL 3:35 PM CT; @rotoworld_fb 3:48 PM CT); still in concussion protocol",
+      "fact_or_report": "fact (official participation)",
+      "confidence": "high (DNP) / high (W15 OUT lean)"
+    },
+    {
+      "player": "Raheim Sanders",
+      "owner": "UNKNOWN",
+      "type": "waiver_candidate",
+      "fact": "Value reinforced as #1 W15 RB add after Judkins DNP Thu (2nd straight day); likely CLE lead back Sun @NYG if Judkins sits",
+      "confidence": "moderate-high"
+    },
+    {
+      "player": "Patrick Mahomes (Rashee Rice / Josh Downs context)",
+      "owner": "Rice, Downs Vaqueros",
+      "type": "injury",
+      "status_before": "L hamstring scare in W14; no W15 practice data yet",
+      "status_after": "Full participant (knee/hamstring) on Chiefs' first W15 injury report Thu (Pete Sweeney 3:46 PM CT; ESPN feed 3:35 PM CT; @rotoworld_fb 3:49 PM CT). Neither Rice nor Downs listed.",
+      "fact_or_report": "fact (official participation)",
+      "confidence": "high"
+    },
+    {
+      "player": "Caleb Williams / Rome Odunze",
+      "owner": "Vaqueros",
+      "type": "no_designation",
+      "status_before": "Not listed on CHI Tue/Wed reports",
+      "status_after": "No injury designation on CHI FINAL W15 injury report Thu for Sat 7:20 PM CT @BUF (Chris Emma 1:26 PM CT; Adam Hoge 1:26 PM CT; Harrison Graham 1:28 PM CT). Loveland (TE) & Trapilo (OT) ruled OUT; D'Andre Swift cleared.",
+      "fact_or_report": "fact (official final report)",
+      "confidence": "high"
+    },
+    {
+      "player": "Christian McCaffrey",
+      "owner": "Vaqueros",
+      "type": "no_designation_and_opponent_context",
+      "status_before": "No designation for TNF @LAC (7:15 PM CT tonight)",
+      "status_after": "Still clear; SF elevated only S Jalen Stroman (Wagoner/Maiocco). LAC activated star S Derwin James Jr. from IR (expected to play tonight; Schefter/Rapoport ~3:05-3:08 PM CT) and waived RB Jaleel McLaughlin; LAC LB Daiyan Henley & RB Kimani Vidal OUT.",
+      "fact_or_report": "fact (roster moves) + report (James expected to play)",
+      "confidence": "high"
+    },
+    {
+      "player": "Bucky Irving / Sean Tucker",
+      "owner": "UNKNOWN",
+      "type": "league_wide_waiver_candidate",
+      "status_before": "Irving DNP Wed (ankle/personal)",
+      "status_after": "Irving DNP Thu (2nd straight, away from team; Scott Smith/Bucs official site 3:22 PM CT; @AroundTheNFL 3:37 PM CT); ESPN preview (4:54 PM CT) says Bucs don't expect Irving Sun vs NO; Irving said 'I'm not a football player no more' on IG Live (Greg Auman/Pewter Report). With Gainwell on IR, Sean Tucker & Josh Williams set to lead TB backfield vs NO (29th rush D).",
+      "fact_or_report": "fact (official DNP) + report (expected absence / backfield outlook)",
+      "confidence": "high (Irving DNP) / moderate-high (Tucker W15 volume)"
+    },
+    {
+      "player": "Jahmyr Gibbs / Isiah Pacheco",
+      "owner": "Gibbs Wet Serapas (11/10); Pacheco UNKNOWN",
+      "type": "injury",
+      "status_before": "Gibbs LP Wed (walkthrough estimate), expected to play",
+      "status_after": "Gibbs (ankle) officially LP Thu (Tim Twentyman/Lions site 3:28 PM CT; @AroundTheNFL 4:03 PM CT); told ESPN ankle feels '90-95%,' trending toward return Sun @MIN (4:44 PM CT). Pacheco (ankle) also LP Thu; Vaki (concussion) DNP Thu.",
+      "fact_or_report": "fact (official participation) + report (player quote)",
+      "confidence": "high"
+    },
+    {
+      "player": "Woody Marks",
+      "owner": "Vaqueros",
+      "type": "workload_note",
+      "fact": "Texans OC Nick Caley on splitting carries between Jawhar Jordan and Marks: 'give some balance is, I think, always good' (@nflpresserwire_ 2:35 PM CT). Jordan reverted to PS Mon. Marks not on HOU Thu injury list; remains W/R fallback if Judkins sits.",
+      "fact_or_report": "report (coach presser relay)",
+      "confidence": "moderate"
+    },
+    {
+      "player": "Zach Charbonnet",
+      "owner": "UNKNOWN",
+      "type": "league_wide_injury",
+      "fact": "Listed Questionable (knee) on SEA final Thu report for Sat @PHI, but HC Mike Macdonald says 'nothing particularly serious' and expected to play (ESPN 5:00 PM CT; @AroundTheNFL 4:54 PM CT).",
+      "fact_or_report": "fact (official status) + report (expected to play)",
+      "confidence": "high"
+    },
+    {
+      "player": "CHI@BUF weather",
+      "owner": "n/a",
+      "type": "weather",
+      "fact": "ESPN/AccuWeather Sat 7:20 PM CT: Cloudy 31F; BUF -3 (unchanged from Wed).",
+      "confidence": "moderate (2 days out)"
+    }
+  ],
+  "unknown": [
+    "W14 result",
+    "playoff status",
+    "W15 opponent",
+    "W15 waiver results",
+    "FAAB",
+    "ownership (incl. Sanders, Bryant, Sean Tucker, Irving, Charbonnet)",
+    "Henry/Collins/Marks/Warren/Golden/Love/LaPorta/Mendoza/Gay/Wan'Dale full participation confirmation (none appeared on Thu injury updates in ESPN feed or X)"
+  ],
+  "yahoo_changes_made": "none"
+}

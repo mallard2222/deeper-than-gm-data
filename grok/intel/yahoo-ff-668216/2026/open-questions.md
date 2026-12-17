@@ -532,3 +532,8 @@
 - Open (carried): playoff status/W15 opponent; W14 result; W15 waiver results/FAAB; Sanders/Bryant ownership; Mahomes Thu practice; keeper rules.
 - Open (updated): Judkins — DNP Wed, still in protocol; will he practice Thu/Fri, and what is his Fri designation?
 - Resolved: ESPN Judkins "Questionable" label (quarantined 12/15) — NOT validated; official Wed = DNP. CMC — no designation for Thu @LAC. Odunze — not on CHI Tue/Wed reports. Gibbs — LP Wed (estimate), expected to play.
+
+## 2026-12-17 daily (~5 PM CT — PARTIAL, Yahoo 302 38th+ daily)
+- Open (carried): playoff status/W15 opponent; W14 result; W15 waiver results/FAAB; Sanders/Tucker/Bryant ownership; keeper rules.
+- Open (updated): Judkins — DNP Thu (2nd straight), still in protocol; Friday CLE game status (likely OUT). Mahomes — FP Thu (knee/hamstring); confirm Fri/Sat clean for Rice/Downs. Marks — watch Sat HOU PS elevation for Jawhar Jordan after Caley's "balance" quote.
+- Resolved: Caleb Williams & Rome Odunze — clean on CHI final W15 report for Sat @BUF. Gibbs — officially LP Thu, "90–95%," trending to play (Pacheco off add list).

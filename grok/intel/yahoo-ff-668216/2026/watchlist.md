@@ -536,3 +536,13 @@ Prior daily: 2026-11-06; Wed recon 2026-11-04 AM. Oct 5–31 news still not revi
 - **Gibbs LP Wed** (estimate), expected to play → Pacheco stays off list.
 - **W15 add order (if competing + FA; Andrew's OK):** 1) Raheim Sanders (drop Wan'Dale), 2) Pat Bryant. Before Sun noon CT.
 - **Next:** Judkins Thu/Fri participation + Fri designation; Mahomes Thu practice.
+
+## WATCH — Thu Dec 17 daily (~5:02–5:08 PM CT) — [report](../../../daily/yahoo-ff-668216/2026/daily-report-2026-12-17.md)
+- **Yahoo 38th+ daily failure:** playoff status, W15 opponent, W14 result, W15 waivers, FAAB, ownership all UNKNOWN.
+- **CMC TNF TONIGHT (Thu 12/17 7:15 PM CT @LAC):** no designation, auto-start. LAC activated S Derwin James Jr. (expected to play); Henley/Vidal OUT.
+- **Judkins DNP Thu (2nd straight; official CLE report):** still in concussion protocol → strongly trending OUT W15 @NYG; plan to bench (Marks W/R fallback).
+- **Mahomes FP Thu (official KC first report, knee/hamstring):** major relief for Rice/Downs (neither listed) ahead of MNF vs NE; monitor Fri/Sat.
+- **Caleb Williams & Rome Odunze clean on CHI FINAL report** for Sat 12/19 7:20 PM CT @BUF (Loveland/Trapilo OUT; Swift cleared; Cloudy 31°F). Start both.
+- **Gibbs officially LP Thu** (tells ESPN ankle "90–95%," trending toward return); Pacheco LP Thu → Pacheco stays off add list.
+- **W15 add order (if competing + FA; needs Andrew OK, drop Wan'Dale):** 1) Raheim Sanders (CLE RB, Judkins handcuff), 2) Sean Tucker (TB RB — Bucky Irving DNP Wed/Thu, expected out vs NO, Gainwell IR), 3) Pat Bryant (DEN WR). Deadline before Sun 12/20 noon CT.
+- **Next:** SF/LAC TNF inactives (~5:45 PM CT); CLE Fri game status (Judkins); KC Fri/Sat reports (Mahomes); HOU Sat PS elevation (Jawhar Jordan); TB Fri report (Irving).

@@ -10,3 +10,4 @@
 - 2026-12-13 daily: 3-25 (4 tgt) in KC 20-30 loss @CIN (rain); Mahomes L hamstring scare (RapSheet 2:46 PM CT) — W15 watch.
 - 2026-12-14 daily: Mahomes (L hamstring) expects to play W15 (RapSheet/Rotoworld AM); KC practices Thu; MNF vs NE 12/21.
 - 2026-12-16 daily: No new Mahomes (hamstring) info; KC first practice Thu. KC signed K Justin Tucker Wed (reason not collected). Mon 12/21 vs NE (KC −10.5).
+- 2026-12-17 daily: **Patrick Mahomes (knee/hamstring) was a FULL participant Thursday** on KC's first W15 report (Pete Sweeney 3:46 PM CT; ESPN feed 3:35 PM CT; `@rotoworld_fb` 3:49 PM CT). Neither Rice nor Josh Downs is listed. Major relief ahead of MNF vs NE (Mon 12/21 7:15 PM CT, KC −10.5); monitor Fri/Sat reports.

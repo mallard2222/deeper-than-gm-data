@@ -25,3 +25,4 @@
 - 2026-12-13 daily: in progress at cutoff (3rd Q): 9-41 rush, 3-37 rec vs LAR.
 - 2026-12-14 daily: final W14 16-69 rush, 3-37 rec (4 tgt), SF W 27-12. W15 THURSDAY 12/17 7:15 PM CT @LAC (early lock).
 - 2026-12-16 daily: **No designation** on SF final report for Thu @LAC (Out: Lenoir; Q: Evans, Greenlaw, Puni, Deebo — Nick Wagoner 3:34 PM CT; Maiocco/NBCS). Start; locks Thu 12/17 7:15 PM CT (SF −10.5, SoFi indoor).
+- 2026-12-17 daily: Still no designation for TNF **tonight** (Thu 12/17 7:15 PM CT @LAC, SF −10, SoFi). SF elevated only S Jalen Stroman (Wagoner/Maiocco). LAC activated star S Derwin James Jr. from IR (expected to play; Schefter/Rapoport ~3:05–3:08 PM CT), while LB Daiyan Henley & RB Kimani Vidal remain OUT. Auto-start; locks 7:15 PM CT.

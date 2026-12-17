@@ -3,3 +3,4 @@
 - **2026-12-06 daily:** Final vs JAX (rain): 17/34, 234, 3 TD, 0 INT; 3 rush -2.
 - **2026-12-07 daily:** Mallet finger (R middle, throwing hand), hurt Thanksgiving; 4–6 wk taped/splint; no pain; FP all last week. Ben Johnson Mon: unconcerned, Sunday inaccuracy = rain (ESPN 50717005, 4:29 PM CT). W14 @MIA.
 - 2026-12-16 daily: Not on CHI Tue (estimated) or Wed report; Odunze also not listed. Loveland DNP (out per Johnson). Sat 12/19 7:20 PM CT @BUF (BUF −3); forecast cloudy 31°F (AccuWeather via ESPN). Start.
+- 2026-12-17 daily: **Clean on CHI FINAL W15 injury report** for Sat 12/19 7:20 PM CT @BUF (BUF −3); Rome Odunze also clean (Chris Emma 1:26 PM CT; Adam Hoge 1:26 PM CT; Harrison Graham 1:28 PM CT). Loveland (TE) & Trapilo (OT) ruled OUT; D'Andre Swift cleared. Forecast Cloudy 31°F (ESPN/AccuWeather). Start both Caleb and Odunze.
