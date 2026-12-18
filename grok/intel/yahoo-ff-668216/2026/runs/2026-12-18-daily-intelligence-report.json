@@ -1,0 +1,35 @@
+{
+  "routine": "deeper-than-daily-intelligence-report",
+  "date_ct": "2026-12-18",
+  "started_ct": "2026-12-18T16:57:00-06:00",
+  "cutoff_ct": "2026-12-18T17:02:00-06:00",
+  "league": "yahoo-ff-668216",
+  "team_id": 8,
+  "status": "partial",
+  "yahoo_access": "failed_http_302_login",
+  "yahoo_consecutive_daily_failures": 39,
+  "public_sources_ok": [
+    "espn_scoreboard_w15",
+    "espn_summary_sf_lac_tnf",
+    "espn_nfl_news",
+    "espn_nfl_injuries",
+    "x_search_posts_all"
+  ],
+  "files_written": [
+    "grok/daily/yahoo-ff-668216/2026/daily-report-2026-12-18.md",
+    "grok/daily/yahoo-ff-668216/2026/evidence/daily-2026-12-18/yahoo-access-attempt.txt",
+    "grok/daily/yahoo-ff-668216/2026/evidence/daily-2026-12-18/scoreboard-injuries.txt",
+    "grok/daily/yahoo-ff-668216/2026/evidence/daily-2026-12-18/x-search-extract.txt",
+    "grok/daily/yahoo-ff-668216/2026/evidence/daily-2026-12-18/sources.md",
+    "grok/daily/yahoo-ff-668216/2026/evidence/daily-2026-12-18/structured-changes.json",
+    "grok/intel/yahoo-ff-668216/2026/quarantine/2026-12-18-daily-unvalidated.md",
+    "grok/intel/yahoo-ff-668216/2026/watchlist.md",
+    "grok/intel/yahoo-ff-668216/2026/open-questions.md",
+    "grok/intel/yahoo-ff-668216/2026/players/quinshon-judkins.md",
+    "grok/intel/yahoo-ff-668216/2026/players/christian-mccaffrey.md",
+    "grok/intel/yahoo-ff-668216/2026/players/rashee-rice.md",
+    "grok/intel/yahoo-ff-668216/2026/players/woody-marks.md",
+    "grok/intel/yahoo-ff-668216/2026/players/tyler-warren.md"
+  ],
+  "notes": "Public collector (ESPN scoreboard/TNF box/news/injuries + X read-only) ~4:57-5:02 PM CT. Judkins officially OUT W15 (concussion) -> bench, Raheim Sanders #1A RB add; Bucky Irving officially OUT -> Sean Tucker starts (#1B/#2 RB add); CMC healthy monster TNF (15-39 rush, 7/7-113-1 rec = 24.7 Half-PPR); Mahomes Fri FP (Thu FP/Fri FP) -> green light for Rice/Downs; Gibbs cleared & Pacheco/Vaki OUT; Trevor Lawrence OUT vs HOU (Marks script boost); IND backup TEs OUT (Warren)."
+}

@@ -1,0 +1,23 @@
+timestamp_ct: 2026-12-18 16:57:39 CST
+url: https://football.fantasysports.yahoo.com/f1/668216/8
+method: plain public GET (curl -sI, no cookies, no credentials, no login)
+---
+HTTP/2 302 
+date: Fri, 18 Dec 2026 22:57:39 GMT
+p3p: policyref="https://policies.yahoo.com/w3c/p3p.xml", CP="CAO DSP COR CUR ADM DEV TAI PSA PSD IVAi IVDi CONi TELo OTPi OUR DELi SAMi OTRi UNRi PUBi IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC GOV"
+vary: Y-PATH
+x-yahoo-request-id: 1mln20tlibej3
+location: https://login.yahoo.com/config/login?.src=Fantasy&.intl=us&.pd=c%3Dkcs6vdu72ejHy2fVOliEIYwScg--&.done=https%3A%2F%2Ffootball.fantasysports.yahoo.com%2Ff1%2F668216%2F8&specId=usernameRegWithName
+x-frame-options: SAMEORIGIN
+content-type: text/html; charset=UTF-8
+x-envoy-upstream-service-time: 27
+server: ATS
+x-envoy-decorator-operation: fantasy-sports-fe--canary-production-use1.fantasy--sports-prod:80/*
+cache-control: max-age=0, private
+expires: -1
+age: 0
+strict-transport-security: max-age=31536000
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+

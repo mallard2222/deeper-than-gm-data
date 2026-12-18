@@ -22,3 +22,6 @@
 
 ## 2026-12-17 (daily, ~5 PM CT)
 - **DNP Thu (2nd straight day)** on official CLE report (Scott Petrak via ESPN feed 12:07 PM CT; `@dan_labbe` 3:27 PM CT; `@AroundTheNFL` 3:35 PM CT; `@rotoworld_fb` 3:48 PM CT); still in concussion protocol. Strongly trending **OUT** for W15 @ NYG (Sun noon CT). Plan to bench; Woody Marks is W/R fallback unless Raheim Sanders (or Sean Tucker) is added. Watch Friday CLE game status.
+
+## 2026-12-18 (W15 Fri)
+- **FACT:** Officially ruled OUT for W15 @ NYG (concussion, 2nd straight missed game; Browns final Fri report via @ScottPetrak, @MaryKayCabot, @AdamSchefter, ESPN 50819938). Bench before Sun noon CT; Raheim Sanders expected lead back.

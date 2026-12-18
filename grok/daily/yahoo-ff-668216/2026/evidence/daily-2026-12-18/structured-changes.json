@@ -1,0 +1,143 @@
+{
+  "date_ct": "2026-12-18",
+  "cutoff_ct": "2026-12-18T17:02:00-06:00",
+  "league": "yahoo-ff-668216",
+  "team": "Vaqueros (team 8)",
+  "collection_status": "partial",
+  "yahoo_status": "failed_302_login",
+  "yahoo_consecutive_daily_failures": "39+",
+  "yahoo_last_success_ct": "2026-11-15T11:27:00-06:00",
+  "items": [
+    {
+      "id": "judkins-out-w15",
+      "priority": 1,
+      "status_type": "confirmed_fact",
+      "players": [
+        "Quinshon Judkins (CLE RB)",
+        "Raheim Sanders (CLE RB)"
+      ],
+      "ownership": "Judkins: Vaqueros (last known 11/15); Sanders: UNKNOWN",
+      "summary": "Browns officially ruled Quinshon Judkins OUT for Week 15 @ NYG (concussion, 2nd straight missed game). Raheim Sanders expected to handle lead-back duties alongside Dylan Sampson.",
+      "sources": [
+        "https://x.com/ScottPetrak/status/2133990998145683896",
+        "https://x.com/MaryKayCabot/status/2133991013484298327",
+        "https://x.com/AdamSchefter/status/2133991119608504377",
+        "https://www.espn.com/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion"
+      ],
+      "recommended_response": "act",
+      "deadline_ct": "2026-12-20T12:00:00-06:00",
+      "confidence": "high"
+    },
+    {
+      "id": "cmc-tnf-final",
+      "priority": 1,
+      "status_type": "confirmed_fact",
+      "players": [
+        "Christian McCaffrey (SF RB)"
+      ],
+      "ownership": "Vaqueros (last known 11/15)",
+      "summary": "CMC finished TNF (SF 31, LAC 21) healthy with 15 car, 39 rush yds + 7/7 rec, 113 rec yds, 1 rec TD (152 scrimmage yds, 24.7 Half-PPR pts). Mike Evans & Deebo Samuel banged up but Shanahan optimistic neither is out long term.",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873124",
+        "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term"
+      ],
+      "recommended_response": "no_action",
+      "deadline_ct": null,
+      "confidence": "high"
+    },
+    {
+      "id": "mahomes-fri-fp",
+      "priority": 1,
+      "status_type": "confirmed_fact",
+      "players": [
+        "Patrick Mahomes (KC QB)",
+        "Rashee Rice (KC WR)",
+        "Josh Downs (KC WR)"
+      ],
+      "ownership": "Rice & Downs: Vaqueros (last known 11/15); Mahomes: opponent/UNKNOWN",
+      "summary": "Mahomes (knee/hamstring) logged a second straight FULL practice Friday ahead of MNF vs NE (KC -10.5). Rice and Downs have no injury designation. Patriots QB Drake Maye (fibula) remained DNP.",
+      "sources": [
+        "https://x.com/ArrowheadPride/status/2134055832455200864",
+        "https://x.com/mwiggins92/status/2134052617336553833"
+      ],
+      "recommended_response": "monitor",
+      "deadline_ct": "2026-12-20T12:00:00-06:00",
+      "confidence": "high"
+    },
+    {
+      "id": "irving-out-tucker-start",
+      "priority": 2,
+      "status_type": "confirmed_fact",
+      "players": [
+        "Bucky Irving (TB RB)",
+        "Sean Tucker (TB RB)"
+      ],
+      "ownership": "UNKNOWN",
+      "summary": "Bucs officially ruled Bucky Irving OUT vs NO (ankle/personal); Todd Bowles prioritized his personal well-being with no return timetable. With Gainwell on IR, Sean Tucker is slated to start vs Saints.",
+      "sources": [
+        "https://x.com/AdamSchefter/status/2133963625731600543",
+        "https://x.com/gregauman/status/2133974889023390002",
+        "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being"
+      ],
+      "recommended_response": "prepare",
+      "deadline_ct": "2026-12-20T12:00:00-06:00",
+      "confidence": "high"
+    },
+    {
+      "id": "gibbs-cleared-pacheco-out",
+      "priority": 2,
+      "status_type": "confirmed_fact",
+      "players": [
+        "Jahmyr Gibbs (DET RB)",
+        "Isiah Pacheco (DET RB)",
+        "Sione Vaki (DET RB)"
+      ],
+      "ownership": "UNKNOWN",
+      "summary": "Lions cleared Jahmyr Gibbs (ankle, no designation) for SNF @ MIN and ruled out both Isiah Pacheco and Sione Vaki. Closes speculative Pacheco W15 watchlist item.",
+      "sources": [
+        "https://x.com/RapSheet/status/2134029410676138426",
+        "https://x.com/rotoworld_fb/status/2134029022531330317"
+      ],
+      "recommended_response": "no_action",
+      "deadline_ct": null,
+      "confidence": "high"
+    },
+    {
+      "id": "vaqueros-sunday-depth-script",
+      "priority": 1,
+      "status_type": "confirmed_fact",
+      "players": [
+        "Woody Marks (HOU RB)",
+        "Nico Collins (HOU WR)",
+        "Tyler Warren (IND TE)",
+        "Wan'Dale Robinson (NYG WR)"
+      ],
+      "ownership": "Vaqueros (last known 11/15)",
+      "summary": "JAX QB Trevor Lawrence (concussion) ruled OUT vs HOU (Quinn Ewers starts; positive run script for Marks, HOU -3.5, Rain 56F). IND ruled out backup TEs Drew Ogletree & Will Mallory (locks in Warren snap share). NYG ruled out WR Darnell Mooney (slight target floor bump for Wan'Dale).",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"
+      ],
+      "recommended_response": "monitor",
+      "deadline_ct": "2026-12-20T12:00:00-06:00",
+      "confidence": "high"
+    },
+    {
+      "id": "bears-sat-weather",
+      "priority": 1,
+      "status_type": "forecast",
+      "players": [
+        "Caleb Williams (CHI QB)",
+        "Rome Odunze (CHI WR)"
+      ],
+      "ownership": "Vaqueros (last known 11/15)",
+      "summary": "CHI @ BUF locks tomorrow (Sat 12/19, 7:20 PM CT, BUF -3). Both Williams and Odunze clean on final report; forecast unchanged (Cloudy, 31F).",
+      "sources": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"
+      ],
+      "recommended_response": "monitor",
+      "deadline_ct": "2026-12-19T19:20:00-06:00",
+      "confidence": "moderate"
+    }
+  ]
+}

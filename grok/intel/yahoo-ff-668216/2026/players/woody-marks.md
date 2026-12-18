@@ -28,3 +28,6 @@
 - 2026-12-13 daily: 13-40 rush, 3-15 rec (5 tgt) in HOU 19-22 OT loss @WSH. Whether he was in Vaqueros W/R is UNKNOWN (Yahoo).
 - 2026-12-14 daily: secondary (PFF via TylerCarmona): 41 snaps, same as Jawhar Jordan. Judkins still in protocol → W/R fallback again for W15 (vs JAX).
 - 2026-12-17 daily: Not on HOU Thu injury updates. Texans OC Nick Caley on splitting carries between Jawhar Jordan and Marks: "give some balance is, I think, always good" (`@nflpresserwire_` 2:35 PM CT, presser relay). Jordan reverted to PS Mon; watch Sat PS elevations. Remains Vaqueros W/R fallback for Sun noon vs JAX with Judkins DNP x2 (concussion).
+
+## 2026-12-18 (W15 Fri)
+- **FACT:** Clean on Texans Friday report. With Quinshon Judkins ruled OUT, Marks is the internal W/R fallback vs JAX (Sun noon CT, HOU −3.5, Rain 56°F), with a favorable run-script boost after Jaguars QB Trevor Lawrence (concussion) was ruled OUT.

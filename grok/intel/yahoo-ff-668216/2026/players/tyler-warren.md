@@ -17,3 +17,6 @@
 - **2026-12-11 daily:** Not on IND Friday report (@PHI noon CT).
 - 2026-12-13 daily: 3-34 (6 tgt); IND W 27-0 @PHI.
 - 2026-12-14 daily: no news. W15 @TEN.
+
+## 2026-12-18 (W15 Fri)
+- **FACT:** Clean on Colts Friday report. Colts ruled out both backup TEs Drew Ogletree (knee) and Will Mallory (hamstring) for Sun @ TEN (ESPN feed 4:23–4:28 PM CT), cementing Warren's every-down TE snap share.
